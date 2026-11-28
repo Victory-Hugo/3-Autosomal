@@ -1,0 +1,9 @@
+hpAsia2	D
+hpAsia2_Eco	D
+hpNorthAsia	D
+hpSahul	D
+hpSiberia	D
+hspIndigenousNAmerica	D
+hspIndigenousSAmerica	D
+hspUral	D
+R	R
