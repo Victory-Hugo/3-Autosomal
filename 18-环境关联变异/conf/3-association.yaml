@@ -1,0 +1,29 @@
+# 3-association — 区域内逐变异的 LFMM 2 关联检验
+# 关联检验使用上游全基因组拟合的潜在因子，以保证统计量与原始项目可比；
+# 同一批统计量另由 lfmm 官方 lfmm_test() 重算一遍，用于核对分块实现
+
+project:
+  region_genotype:    "input/02-region_genotype.bed"
+  environment_matrix: "temp/1-environment/environment_matrix.tsv"
+  latent_factor_dir:  "input/04-latent_factor"
+  estimates:          "input/05-upstream_estimates.tsv"
+
+paths:
+  output_result: "output/result/3-association"
+  temp:          "temp/3-association"
+
+settings:
+  block_size:         1000   # 每次读入的变异数
+  tolerance:          1e-6   # 与官方实现的最大相对差容许上限
+
+tools:
+  conda_sh:    "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:   "BigLin"
+  python_bin:  "python"
+  rscript_bin: "/usr/bin/Rscript"
+  r_libs:      "lib/R"
+
+runtime:
+  blas_threads: 8
+  jobs:         1
+  overwrite:    false

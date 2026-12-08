@@ -1,0 +1,28 @@
+# 2-finemapping_SuSiE — 多因果变异精细定位
+# 连锁不平衡矩阵与关联统计量取自同一批个体、同一计数等位基因与同一组协变量：
+# 基因型先对截距与潜在因子回归取残差，再求相关矩阵
+
+project:
+  finemapping_variants: "output/result/1-finemapping_ABF/⭐1-1-finemapping_variants.tsv"
+  dosage:               "input/03-region_genotype_dosage.tsv.gz"
+  latent_factor:        "input/04-latent_factor_environmental_PC1.tsv"
+  estimates:            "input/06-upstream_estimates.tsv"
+
+paths:
+  output_result: "output/result/2-finemapping_SuSiE"
+  temp:          "temp/2-finemapping_SuSiE"
+
+settings:
+  single_effects:      10
+  coverage:            0.95
+  minimum_correlation: 0.5
+  random_seed:         20261202
+
+tools:
+  conda_sh:    "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:   "GWAS"
+  rscript_bin: "Rscript"
+
+runtime:
+  jobs:      1
+  overwrite: false

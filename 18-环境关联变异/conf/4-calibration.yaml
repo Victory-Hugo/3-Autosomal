@@ -1,0 +1,25 @@
+# 4-calibration — 膨胀因子校准、显著性判定与候选区域
+# 膨胀因子与多重检验阈值都是全基因组量，由上游估计量提供，不能在一个窗口内重算
+
+project:
+  association_npz: "temp/3-association/region.association.npz"
+  estimates:       "input/05-upstream_estimates.tsv"
+  genes:           "input/06-region_protein_coding_genes.tsv"
+
+paths:
+  output_result: "output/result/4-calibration"
+  temp:          "temp/4-calibration"
+
+settings:
+  genome_wide_threshold: 5e-8     # 全基因组参考阈值
+  region_window:         250000   # 显著变异合并为候选区域的最大间距，单位为碱基对
+  gene_flank:            100000   # 候选区域两侧检索基因的范围，单位为碱基对
+
+tools:
+  conda_sh:   "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:  "BigLin"
+  python_bin: "python"
+
+runtime:
+  jobs:      1
+  overwrite: false

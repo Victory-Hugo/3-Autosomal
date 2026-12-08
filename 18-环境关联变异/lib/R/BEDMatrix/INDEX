@@ -1,0 +1,6 @@
+BEDMatrix               Create a BEDMatrix Object from a PLINK .bed
+                        File
+BEDMatrix-class         A Class to Extract Genotypes from a PLINK .bed
+                        File
+BEDMatrix-package       A Package to Extract Genotypes from a PLINK
+                        .bed File

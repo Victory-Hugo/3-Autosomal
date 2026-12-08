@@ -1,0 +1,23 @@
+comparison	quantity	number_of_entries_compared	number_in_agreement	maximum_absolute_difference	maximum_relative_difference	verdict	largest_cosine_of_the_principal_angles	smallest_cosine_of_the_principal_angles
+environmental variables	value	18384	18384	4.2521541843143495e-14	3.6148157724476214e-13	consistent		
+environmental principal components	value	17	17	8.412825991399586e-12	1.2477181286038404e-10	consistent		
+variant level association statistics	minor allele frequency	28232	28232	0.0	0.0	consistent		
+variant level association statistics	degrees of freedom	28232	28232	0.0	0.0	consistent		
+variant level association statistics	effect size on allele dosage	28232	28232	7.49747486317176e-15	6.897875619380364e-10	consistent		
+variant level association statistics	standard error on allele dosage	28232	28232	2.0122792321330962e-16	1.53239488533352e-14	consistent		
+variant level association statistics	effect size on environment	28232	28232	3.960026750959855e-14	6.897866621588393e-10	consistent		
+variant level association statistics	standard error on environment	28232	28232	5.967448757360216e-16	8.586014049410553e-15	consistent		
+variant level association statistics	partial correlation	28232	28232	1.64998223417534e-14	6.897872711006271e-10	consistent		
+variant level association statistics	test statistic	28232	28232	5.565964356080144e-13	6.897872607642811e-10	consistent		
+variant level association statistics	unadjusted p value	28232	28232	4.43312053732825e-13	2.094393830409452e-12	consistent		
+variant level association statistics	calibrated p value	28232	28232	2.7255975254547593e-13	1.1918265007071584e-12	consistent		
+variant level association statistics	reference allele	28232	28232	0.0	0.0	consistent		
+variant level association statistics	alternate allele	28232	28232	0.0	0.0	consistent		
+latent factor subspace	Elevation: cosine of the principal angles	3	3			diagnostic	0.9963612266045156	0.9774747689654821
+latent factor subspace	Environmental PC1: cosine of the principal angles	3	3			diagnostic	0.9963106545518269	0.9697938112594594
+latent factor subspace	Environmental PC2: cosine of the principal angles	3	3			diagnostic	0.9964823011472479	0.975505702735812
+latent factor subspace	Latitude: cosine of the principal angles	3	3			diagnostic	0.9964625138735601	0.9666379068297567
+latent factor subspace	Longitude: cosine of the principal angles	3	3			diagnostic	0.9943397731368919	0.9715021440223448
+latent factor subspace	Precipitation: cosine of the principal angles	3	3			diagnostic	0.9966310822919968	0.9731523482632688
+latent factor subspace	Radiation: cosine of the principal angles	3	3			diagnostic	0.9964210462943834	0.9730327176786465
+latent factor subspace	Temperature: cosine of the principal angles	3	3			diagnostic	0.9964253387001701	0.9714645983468786

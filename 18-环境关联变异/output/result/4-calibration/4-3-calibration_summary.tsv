@@ -1,0 +1,57 @@
+variable	metric	value
+Elevation	genomic inflation factor applied	1.7893574309076088
+Elevation	number of variants in the window	3529.0
+Elevation	number of variants tested genome wide	5499935.0
+Elevation	largest calibrated p-value passing the false discovery rate threshold	1.114533727661989e-05
+Elevation	number of variants below the false discovery rate threshold	373.0
+Elevation	number of variants below the genome-wide threshold	314.0
+Elevation	smallest calibrated p-value	5.081080135127896e-35
+Longitude	genomic inflation factor applied	3.448926178780297
+Longitude	number of variants in the window	3529.0
+Longitude	number of variants tested genome wide	5499935.0
+Longitude	largest calibrated p-value passing the false discovery rate threshold	1.7754438872983565e-05
+Longitude	number of variants below the false discovery rate threshold	284.0
+Longitude	number of variants below the genome-wide threshold	177.0
+Longitude	smallest calibrated p-value	3.757049117074265e-14
+Latitude	genomic inflation factor applied	2.6501899377763056
+Latitude	number of variants in the window	3529.0
+Latitude	number of variants tested genome wide	5499935.0
+Latitude	largest calibrated p-value passing the false discovery rate threshold	8.096889356127849e-05
+Latitude	number of variants below the false discovery rate threshold	3.0
+Latitude	number of variants below the genome-wide threshold	2.0
+Latitude	smallest calibrated p-value	2.720961256159205e-13
+Temperature	genomic inflation factor applied	1.623427466152753
+Temperature	number of variants in the window	3529.0
+Temperature	number of variants tested genome wide	5499935.0
+Temperature	largest calibrated p-value passing the false discovery rate threshold	2.048095708574116e-05
+Temperature	number of variants below the false discovery rate threshold	339.0
+Temperature	number of variants below the genome-wide threshold	217.0
+Temperature	smallest calibrated p-value	5.8667151857170034e-24
+Radiation	genomic inflation factor applied	1.7797965946245589
+Radiation	number of variants in the window	3529.0
+Radiation	number of variants tested genome wide	5499935.0
+Radiation	largest calibrated p-value passing the false discovery rate threshold	7.306603090380906e-05
+Radiation	number of variants below the false discovery rate threshold	234.0
+Radiation	number of variants below the genome-wide threshold	128.0
+Radiation	smallest calibrated p-value	4.385938366147432e-14
+Precipitation	genomic inflation factor applied	1.9228821007371877
+Precipitation	number of variants in the window	3529.0
+Precipitation	number of variants tested genome wide	5499935.0
+Precipitation	largest calibrated p-value passing the false discovery rate threshold	5.795174859349312e-05
+Precipitation	number of variants below the false discovery rate threshold	327.0
+Precipitation	number of variants below the genome-wide threshold	202.0
+Precipitation	smallest calibrated p-value	8.054683568916192e-27
+Environmental PC1	genomic inflation factor applied	1.7978806420347817
+Environmental PC1	number of variants in the window	3529.0
+Environmental PC1	number of variants tested genome wide	5499935.0
+Environmental PC1	largest calibrated p-value passing the false discovery rate threshold	3.384231840100211e-05
+Environmental PC1	number of variants below the false discovery rate threshold	441.0
+Environmental PC1	number of variants below the genome-wide threshold	342.0
+Environmental PC1	smallest calibrated p-value	1.4311275249363298e-40
+Environmental PC2	genomic inflation factor applied	2.005577758780338
+Environmental PC2	number of variants in the window	3529.0
+Environmental PC2	number of variants tested genome wide	5499935.0
+Environmental PC2	largest calibrated p-value passing the false discovery rate threshold	9.4701931362402e-05
+Environmental PC2	number of variants below the false discovery rate threshold	5.0
+Environmental PC2	number of variants below the genome-wide threshold	3.0
+Environmental PC2	smallest calibrated p-value	9.333243739913043e-09

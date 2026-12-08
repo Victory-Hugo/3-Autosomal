@@ -1,0 +1,5 @@
+quantity	value	source	note
+estimated standard deviation of the response variable	0.7297897416780523	statistics validation of the upstream environmental scan	the residual standard deviation of the environmental-scale regression; dividing the effect size and the standard error by it puts the likelihood on a unit-variance response
+genomic inflation factor	1.7978806420347815	calibration summary of the upstream environmental scan	the standard error is multiplied by its square root so that the Bayes factors sit on the same scale as the calibrated p values
+number of individuals in the environmental association	1149	the analysis genotype dataset	the sample size handed to the sum of single effects model
+number of individuals in the external study	984	the median number of individuals across variants of the external study	the sample size handed to the colocalisation for the external dataset

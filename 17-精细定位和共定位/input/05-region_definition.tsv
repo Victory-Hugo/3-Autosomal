@@ -1,0 +1,2 @@
+component	locus_identifier	chromosome	window_start	window_end	central_start	central_end	top_lead_variant	top_lead_calibrated_p_value	number_of_lead_variants	lead_variants	nearest_protein_coding_gene	protein_coding_genes_in_the_window
+Environmental PC1	PC1_chr2_46023655_47480061	2	46023655	47480061	46523655	46980061	2_46597756_A_C	1.4311275249372751e-40	6	2_46526572_A_C;2_46558432_A_G;2_46578398_T_C;2_46597756_A_C;2_46813037_C_T;2_46854708_A_G	ATP6V1E2	ATP6V1E2;CALM2;CRIPT;ENSG00000273269;EPAS1;MCFD2;PIGF;PRKCE;RHOQ;SOCS5;STPG4;TMEM247;TTC7A

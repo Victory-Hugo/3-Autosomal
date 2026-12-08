@@ -1,0 +1,35 @@
+# 4-visualization — 区域关联图
+# 五个纵向排列的面板共用同一条横轴：叠加面板、环境关联、外部研究关联、
+# 多因果变异后验概率与蛋白编码基因轨道
+
+project:
+  finemapping_variants:    "output/result/1-finemapping_ABF/⭐1-1-finemapping_variants.tsv"
+  susie_variants:          "output/result/2-finemapping_SuSiE/⭐2-1-susie_variants.tsv"
+  colocalization_summary:  "output/result/3-colocalization_ABF/⭐3-1-colocalization_summary.tsv"
+  colocalization_variants: "output/result/3-colocalization_ABF/⭐3-2-colocalization_variants.tsv"
+  genes:                   "input/07-region_protein_coding_genes.tsv"
+  region:                  "input/05-region_definition.tsv"
+
+paths:
+  output_figure: "output/figure/4-visualization"
+  afm:           "conf/afm"
+
+style:
+  colour_external:    "#6BAED6"
+  colour_environment: "#C62828"
+  colour_highlight:   "#111111"
+  # A4 纸张宽度，单位为英寸
+  page_width:         8.27
+  page_height:        11.69
+  point_size:         0.9
+  base_size:          8
+
+settings:
+  genome_wide_threshold: 5e-8
+
+tools:
+  rscript_bin: "/usr/bin/Rscript"
+
+runtime:
+  jobs:      1
+  overwrite: false

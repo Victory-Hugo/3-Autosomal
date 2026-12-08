@@ -1,0 +1,38 @@
+# 5-visualization — 区域关联图
+# 四个面板共用同一条横轴：各环境变量的区域关联、先导变异的后验信号、
+# 先导变异的环境梯度与蛋白编码基因轨道
+
+project:
+  association:       "output/result/4-calibration/⭐4-1-region_association.tsv.gz"
+  summary:           "output/result/4-calibration/4-3-calibration_summary.tsv"
+  regions:           "output/result/4-calibration/⭐4-4-candidate_regions.tsv"
+  genes:             "input/06-region_protein_coding_genes.tsv"
+  region_genotype:   "input/02-region_genotype.bed"
+  environment_matrix: "temp/1-environment/environment_matrix.tsv"
+  sample_site:       "temp/1-environment/sample_site.tsv"
+
+paths:
+  output_figure: "output/figure/5-visualization"
+  temp:          "temp/5-visualization"
+  afm:           "conf/afm"
+
+style:
+  colour_leading:   "#B4442E"
+  colour_other:     "#8EA9D8"
+  colour_highlight: "#111111"
+  # A4 纸张尺寸，单位为英寸
+  page_width:       8.27
+  page_height:      11.0
+  point_size:       0.9
+  base_size:        8
+
+settings:
+  genome_wide_threshold: 5e-8
+
+tools:
+  rscript_bin: "/usr/bin/Rscript"
+  r_libs:      "lib/R"
+
+runtime:
+  jobs:      1
+  overwrite: false

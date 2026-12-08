@@ -1,0 +1,2 @@
+component	locus_identifier	chromosome	window_start	window_end	central_start	central_end	top_lead_variant	top_lead_calibrated_p_value
+Environmental PC1	PC1_chr16_33073990_34073990	16	33073990	34073990	33573990	33573990	16_33573990_T_C	1.7221187904510412e-08

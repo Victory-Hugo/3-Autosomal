@@ -1,0 +1,18 @@
+component	metric	reference	value
+Environmental PC1	eigenvalue		3650.7148228856518
+Environmental PC2	eigenvalue		1632.9394805526442
+Environmental PC1	proportion of variance explained		0.6909220688352855
+Environmental PC2	proportion of variance explained		0.3090446608191801
+Environmental PC1	correlation with environmental variable	Elevation	-0.925593739730439
+Environmental PC1	correlation with environmental variable	Longitude	0.577826885736514
+Environmental PC1	correlation with environmental variable	Latitude	-0.5935779691498231
+Environmental PC1	correlation with environmental variable	Temperature	0.9549378660340936
+Environmental PC1	correlation with environmental variable	Radiation	-0.37117997656649704
+Environmental PC1	correlation with environmental variable	Precipitation	0.775219292326491
+Environmental PC2	correlation with environmental variable	Elevation	-0.23890231526146546
+Environmental PC2	correlation with environmental variable	Longitude	0.28034653269748594
+Environmental PC2	correlation with environmental variable	Latitude	0.6226811304329817
+Environmental PC2	correlation with environmental variable	Temperature	-0.18674300168880417
+Environmental PC2	correlation with environmental variable	Radiation	-0.8925824701974943
+Environmental PC2	correlation with environmental variable	Precipitation	-0.4825806455726251
+all	maximum distance reconstruction error		0.00015628529424183135

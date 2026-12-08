@@ -1,0 +1,34 @@
+# 2-latent_factor — 潜在因子数目确定与 Ridge LFMM 2 拟合
+# 潜在因子只在 LD 剪枝后的全基因组子集上拟合，交叉验证用矩阵补全的预测误差确定数目
+
+project:
+  pruned_genotype:    "input/03-pruned_genotype.bed"
+  environment_matrix: "temp/1-environment/environment_matrix.tsv"
+
+paths:
+  output_result: "output/result/2-latent_factor"
+  output_figure: "output/figure/2-latent_factor"
+  temp:          "temp/2-latent_factor"
+  afm:           "conf/afm"
+
+settings:
+  k_minimum:        1        # 潜在因子数目下限
+  k_maximum:        12       # 潜在因子数目上限
+  lambda_ridge:     1e-5     # Ridge 正则化参数，取 lfmm 软件默认值
+  cross_validation_folds: 5  # 交叉验证折数
+  cross_validation_mask:  0.05    # 每折随机遮蔽的基因型比例
+  cross_validation_variants: 8000 # 交叉验证抽取的剪枝变异数
+  selection_rule:   "one standard error"  # 由交叉验证确定 K 的规则，可选 minimum
+  random_seed:      20261208
+
+tools:
+  conda_sh:    "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:   "BigLin"
+  python_bin:  "python"
+  rscript_bin: "/usr/bin/Rscript"
+  r_libs:      "lib/R"
+
+runtime:
+  blas_threads: 8
+  jobs:         1
+  overwrite:    false

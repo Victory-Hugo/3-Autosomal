@@ -1,0 +1,25 @@
+variable	number_of_latent_factors	regularisation_parameter	metric	reference	value
+Elevation	3	1e-05	variance of latent factor	latent_factor_1	68.0684496959435
+Elevation	3	1e-05	variance of latent factor	latent_factor_2	43.9594144006253
+Elevation	3	1e-05	variance of latent factor	latent_factor_3	22.6194093376159
+Longitude	3	1e-05	variance of latent factor	latent_factor_1	46.6411210581488
+Longitude	3	1e-05	variance of latent factor	latent_factor_2	46.7658625646127
+Longitude	3	1e-05	variance of latent factor	latent_factor_3	22.0663991955032
+Latitude	3	1e-05	variance of latent factor	latent_factor_1	63.0781854209246
+Latitude	3	1e-05	variance of latent factor	latent_factor_2	47.4508450021972
+Latitude	3	1e-05	variance of latent factor	latent_factor_3	21.5168514313329
+Temperature	3	1e-05	variance of latent factor	latent_factor_1	64.7202986163189
+Temperature	3	1e-05	variance of latent factor	latent_factor_2	44.1155671786107
+Temperature	3	1e-05	variance of latent factor	latent_factor_3	22.8206141598487
+Radiation	3	1e-05	variance of latent factor	latent_factor_1	72.3138719253123
+Radiation	3	1e-05	variance of latent factor	latent_factor_2	45.5114761523759
+Radiation	3	1e-05	variance of latent factor	latent_factor_3	22.1321884258305
+Precipitation	3	1e-05	variance of latent factor	latent_factor_1	68.2918731490408
+Precipitation	3	1e-05	variance of latent factor	latent_factor_2	44.9431425694796
+Precipitation	3	1e-05	variance of latent factor	latent_factor_3	21.1742325810383
+Environmental PC1	3	1e-05	variance of latent factor	latent_factor_1	65.1870243477153
+Environmental PC1	3	1e-05	variance of latent factor	latent_factor_2	43.806849658343
+Environmental PC1	3	1e-05	variance of latent factor	latent_factor_3	23.3069646638213
+Environmental PC2	3	1e-05	variance of latent factor	latent_factor_1	72.995991457998
+Environmental PC2	3	1e-05	variance of latent factor	latent_factor_2	45.7993058916704
+Environmental PC2	3	1e-05	variance of latent factor	latent_factor_3	21.7095660565855

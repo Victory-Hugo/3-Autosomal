@@ -1,0 +1,4 @@
+dataset	trait_id	trait_label	trait_type	sample_size	statistics_file
+jeong2018	TIBETN_OxHb_all_160509	Oxygenated hemoglobin concentration	quantitative	984	TIBETN_OxHb_all_160509.tsv.gz
+jeong2018	TIBETN_Hb_all_Sat_160509	Hemoglobin concentration, oxygen saturation of hemoglobin as a covariate	quantitative	984	TIBETN_Hb_all_Sat_160509.tsv.gz
+jeong2018	TIBETN_Hb_all_noSat_160509	Hemoglobin concentration, no oxygen saturation of hemoglobin as a covariate	quantitative	984	TIBETN_Hb_all_noSat_160509.tsv.gz

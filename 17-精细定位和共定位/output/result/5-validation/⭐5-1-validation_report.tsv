@@ -1,0 +1,29 @@
+comparison	analysis	trait_id	metric	number_of_items_compared	number_in_agreement	number_disagreeing	largest_absolute_difference	largest_relative_difference	verdict
+region level	single causal variant fine mapping		all region level metrics	16	16	0	2.9976021664879227e-15	1.621647691586905e-14	identical
+region level	colocalisation	TIBETN_OxHb_all_160509	all region level metrics	15	15	0	2.0095036745715333e-14	1.8550938542773509e-13	identical
+region level	allele harmonisation	TIBETN_OxHb_all_160509	all region level metrics	10	10	0	0.0	0.0	identical
+region level	colocalisation	TIBETN_Hb_all_Sat_160509	all region level metrics	15	15	0	3.697042672001771e-14	1.2933264193895298e-13	identical
+region level	allele harmonisation	TIBETN_Hb_all_Sat_160509	all region level metrics	10	10	0	0.0	0.0	identical
+region level	colocalisation	TIBETN_Hb_all_noSat_160509	all region level metrics	15	15	0	3.297362383136715e-14	1.459856901371268e-13	identical
+region level	allele harmonisation	TIBETN_Hb_all_noSat_160509	all region level metrics	10	10	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_OxHb_all_160509	number of variants	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_OxHb_all_160509	reference and alternate alleles	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_OxHb_all_160509	conditional_probability_of_a_shared_causal_variant	2303	2303	0	2.0095036745715333e-14	4.697995702050978e-13	identical
+variant level	colocalisation	TIBETN_OxHb_all_160509	joint_posterior_probability	2303	2303	0	1.9984014443252818e-14	4.683056643257063e-13	identical
+variant level	colocalisation	TIBETN_OxHb_all_160509	orientation	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_Hb_all_Sat_160509	number of variants	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_Hb_all_Sat_160509	reference and alternate alleles	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_Hb_all_Sat_160509	conditional_probability_of_a_shared_causal_variant	2303	2303	0	2.8976820942716586e-14	4.543702268986163e-13	identical
+variant level	colocalisation	TIBETN_Hb_all_Sat_160509	joint_posterior_probability	2303	2303	0	3.697042672001771e-14	4.3990860215660005e-13	identical
+variant level	colocalisation	TIBETN_Hb_all_Sat_160509	orientation	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_Hb_all_noSat_160509	number of variants	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_Hb_all_noSat_160509	reference and alternate alleles	2303	2303	0	0.0	0.0	identical
+variant level	colocalisation	TIBETN_Hb_all_noSat_160509	conditional_probability_of_a_shared_causal_variant	2303	2303	0	3.297362383136715e-14	4.394633700927382e-13	identical
+variant level	colocalisation	TIBETN_Hb_all_noSat_160509	joint_posterior_probability	2303	2303	0	3.197442310920451e-14	4.4022695002185464e-13	identical
+variant level	colocalisation	TIBETN_Hb_all_noSat_160509	orientation	2303	2303	0	0.0	0.0	identical
+variant level	single causal variant fine mapping		number of variants	3529	3529	0	0.0	0.0	identical
+variant level	single causal variant fine mapping		reference and alternate alleles	3529	3529	0	0.0	0.0	identical
+variant level	single causal variant fine mapping		log_approximate_bayes_factor	3529	3529	0	1.0302869668521453e-13	1.549292447727376e-13	identical
+variant level	single causal variant fine mapping		posterior_inclusion_probability	3529	3529	0	4.9960036108132044e-15	5.721349648883113e-14	identical
+variant level	single causal variant fine mapping		in_credible_set	3529	3529	0	0.0	0.0	identical
+multiple causal variant fine mapping	sum of single effects model		credible set 1: 17 variants, leading variant 2_46597756_A_C	0	0	0			no reference value in the original project

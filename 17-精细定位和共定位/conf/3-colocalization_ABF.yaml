@@ -1,0 +1,29 @@
+# 3-colocalization_ABF — 环境关联与外部人群关联研究的共定位
+# 等位基因按位置与等位基因对协调，顺序相反的变异翻转效应方向
+# 清单中的每个外部表型独立运行一次，先验与阈值完全相同，结果互相可比
+
+project:
+  finemapping_variants: "output/result/1-finemapping_ABF/⭐1-1-finemapping_variants.tsv"
+  trait_manifest:       "input/02-highland_GWAS_region_statistics/00-trait_manifest.tsv"
+  region:               "input/05-region_definition.tsv"
+  estimates:            "input/06-upstream_estimates.tsv"
+
+paths:
+  output_result: "output/result/3-colocalization_ABF"
+  temp:          "temp/3-colocalization_ABF"
+
+settings:
+  prior_one:               1e-3
+  prior_two:               1e-4
+  prior_shared:            5e-5
+  screening_threshold:     5e-7
+  variant_store_threshold: 0.5
+
+tools:
+  conda_sh:    "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:   "GWAS"
+  rscript_bin: "Rscript"
+
+runtime:
+  jobs:      1
+  overwrite: false

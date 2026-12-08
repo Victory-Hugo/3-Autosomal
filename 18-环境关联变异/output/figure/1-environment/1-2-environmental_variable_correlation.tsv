@@ -1,0 +1,65 @@
+variable_1	variable_2	correlation
+Elevation	Elevation	1
+Longitude	Elevation	-0.644884711402419
+Latitude	Elevation	0.278674495881566
+Temperature	Elevation	-0.864124317001571
+Solar radiation	Elevation	0.540297768814928
+Precipitation	Elevation	-0.498902379784454
+Environmental principal component 1	Elevation	-0.92931852981216
+Environmental principal component 2	Elevation	-0.307378656167371
+Elevation	Longitude	-0.644884711402419
+Longitude	Longitude	1
+Latitude	Longitude	-0.295253974136392
+Temperature	Longitude	0.552612738737877
+Solar radiation	Longitude	-0.444113392890189
+Precipitation	Longitude	0.279150721244564
+Environmental principal component 1	Longitude	0.599433926940865
+Environmental principal component 2	Longitude	0.295054845443871
+Elevation	Latitude	0.278674495881566
+Longitude	Latitude	-0.295253974136392
+Latitude	Latitude	1
+Temperature	Latitude	-0.679683139295408
+Solar radiation	Latitude	-0.24075438869032
+Precipitation	Latitude	-0.826118025387525
+Environmental principal component 1	Latitude	-0.570188236640296
+Environmental principal component 2	Latitude	0.592286156022324
+Elevation	Temperature	-0.864124317001571
+Longitude	Temperature	0.552612738737877
+Latitude	Temperature	-0.679683139295408
+Temperature	Temperature	1
+Solar radiation	Temperature	-0.205613736069831
+Precipitation	Temperature	0.745821518915443
+Environmental principal component 1	Temperature	0.95275196497417
+Environmental principal component 2	Temperature	-0.120692391100515
+Elevation	Solar radiation	0.540297768814928
+Longitude	Solar radiation	-0.444113392890189
+Latitude	Solar radiation	-0.24075438869032
+Temperature	Solar radiation	-0.205613736069831
+Solar radiation	Solar radiation	1
+Precipitation	Solar radiation	-0.00382730318173329
+Environmental principal component 1	Solar radiation	-0.432346605714271
+Environmental principal component 2	Solar radiation	-0.899380932384394
+Elevation	Precipitation	-0.498902379784454
+Longitude	Precipitation	0.279150721244564
+Latitude	Precipitation	-0.826118025387525
+Temperature	Precipitation	0.745821518915443
+Solar radiation	Precipitation	-0.00382730318173329
+Precipitation	Precipitation	1
+Environmental principal component 1	Precipitation	0.766409679969808
+Environmental principal component 2	Precipitation	-0.427896000244539
+Elevation	Environmental principal component 1	-0.92931852981216
+Longitude	Environmental principal component 1	0.599433926940865
+Latitude	Environmental principal component 1	-0.570188236640296
+Temperature	Environmental principal component 1	0.95275196497417
+Solar radiation	Environmental principal component 1	-0.432346605714271
+Precipitation	Environmental principal component 1	0.766409679969808
+Environmental principal component 1	Environmental principal component 1	1
+Environmental principal component 2	Environmental principal component 1	0.0781982351504914
+Elevation	Environmental principal component 2	-0.307378656167371
+Longitude	Environmental principal component 2	0.295054845443871
+Latitude	Environmental principal component 2	0.592286156022324
+Temperature	Environmental principal component 2	-0.120692391100515
+Solar radiation	Environmental principal component 2	-0.899380932384394
+Precipitation	Environmental principal component 2	-0.427896000244539
+Environmental principal component 1	Environmental principal component 2	0.0781982351504914
+Environmental principal component 2	Environmental principal component 2	1

@@ -1,0 +1,29 @@
+# 5-validation — 与原始项目同一案例逐项比较
+# 区域级与变异级的数值差异超过容许范围即判为不一致
+
+project:
+  finemapping_variants:    "output/result/1-finemapping_ABF/⭐1-1-finemapping_variants.tsv"
+  finemapping_region:      "output/result/1-finemapping_ABF/⭐1-2-region_summary.tsv"
+  colocalization_summary:  "output/result/3-colocalization_ABF/⭐3-1-colocalization_summary.tsv"
+  colocalization_variants: "output/result/3-colocalization_ABF/⭐3-2-colocalization_variants.tsv"
+  harmonisation:           "output/result/3-colocalization_ABF/3-3-harmonisation_quality_control.tsv"
+  susie_credible_sets:     "output/result/2-finemapping_SuSiE/⭐2-2-susie_credible_sets.tsv"
+  reference_region:        "input/08-reference_results_region.tsv"
+  reference_variant:       "input/09-reference_results_variant.tsv.gz"
+
+paths:
+  output_result: "output/result/5-validation"
+  temp:          "temp/5-validation"
+
+settings:
+  relative_tolerance: 1e-6
+  absolute_tolerance: 1e-9
+
+tools:
+  conda_sh:   "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:  "BigLin"
+  python_bin: "python"
+
+runtime:
+  jobs:      1
+  overwrite: false

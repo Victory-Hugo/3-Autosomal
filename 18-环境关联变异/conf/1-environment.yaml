@@ -1,0 +1,31 @@
+# 1-environment — 环境变量矩阵与环境主成分
+# 逐样本环境变量直接取自总表；环境主成分由总表中的距离矩阵经经典多维标度反解，
+# 全部变量按 Z 分数标准化，并严格按基因型文件的样本顺序排列
+
+project:
+  environment_table: "input/01-environment_source_table.xlsx"
+  sample_order:      "input/02-region_genotype.fam"
+
+paths:
+  output_result: "output/result/1-environment"
+  output_figure: "output/figure/1-environment"
+  temp:          "temp/1-environment"
+  afm:           "conf/afm"
+
+settings:
+  sheet_main:       "总表"
+  sheet_distance:   "PCA距离"
+  variables:        "Elevation Longitude Latitude Temperature Radiation Precipitation"
+  component_prefix: "Environmental PC"
+  component_minimum_variance: 0.01   # 环境主成分保留的最低方差贡献，低于此值的轴为数值噪声
+
+tools:
+  conda_sh:    "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:   "BigLin"
+  python_bin:  "python"
+  rscript_bin: "/usr/bin/Rscript"
+  r_libs:      "lib/R"
+
+runtime:
+  jobs:      1
+  overwrite: false

@@ -1,0 +1,26 @@
+# 1-finemapping_ABF — 单因果变异近似贝叶斯因子精细定位
+# 似然输入为环境尺度的效应量与标准误：先按膨胀因子的平方根放大标准误，
+# 再同除以响应标准差，使响应方差为一
+
+project:
+  statistics: "input/01-environmental_PC1_region_statistics.tsv.gz"
+  region:     "input/05-region_definition.tsv"
+  estimates:  "input/06-upstream_estimates.tsv"
+
+paths:
+  output_result: "output/result/1-finemapping_ABF"
+  temp:          "temp/1-finemapping_ABF"
+
+settings:
+  prior_causal:     1e-3
+  coverage:         0.95
+  calibration_mode: "standard error"
+
+tools:
+  conda_sh:    "/home/luolintao/miniconda3/etc/profile.d/conda.sh"
+  conda_env:   "GWAS"
+  rscript_bin: "Rscript"
+
+runtime:
+  jobs:      1
+  overwrite: false
