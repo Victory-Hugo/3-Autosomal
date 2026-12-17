@@ -1,0 +1,3 @@
+locus	trait	source	sample_size	PP_H4_custom_prior	PP_H4_default_prior	SNP_PP_H4	shared_variant	number_of_shared_variants
+EGLN1	Red blood cell count	BBJ	153512	0.957360844740382	0.928526303386276	1	rs186996510	3292
+EPAS1	Oxygenated hemoglobin	Jeong et al. 2018	984	0.981638652401714	0.968041129554779	0.736397792010602	rs372272284	2303

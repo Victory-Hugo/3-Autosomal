@@ -1,0 +1,186 @@
+block	dataset_short	cell_type	cell_type_label
+target	FUSION	Type_1	Type 1
+target	FUSION	Type_2a	Type 2a
+target	FUSION	Type_2x	Type 2x
+target	FUSION	Satellite_Cell	Satellite
+target	FUSION	FAP	FAP
+target	FUSION	Adipocyte	Adipocyte
+target	FUSION	Smooth_Muscle	Smooth muscle
+target	FUSION	Endothelial	Endothelial
+target	FUSION	NMJ	NMJ
+target	FUSION	Neuronal	Neuronal
+target	FUSION	Macrophage	Macrophage
+target	FUSION	T_cell	T cell
+target	CASCADE	l1.PBMC	PBMC
+target	CASCADE	l1.B	B
+target	CASCADE	l1.CD4_T	CD4 T
+target	CASCADE	l1.CD8_T	CD8 T
+target	CASCADE	l1.other_T	Other T
+target	CASCADE	l1.NK	NK
+target	CASCADE	l1.Mono	Mono
+target	CASCADE	l1.DC	DC
+eqtl	CIMA	Transitional_B_MME	Transitional B MME
+eqtl	CIMA	Bn_TCL1A	Bn TCL1A
+eqtl	CIMA	Bn_IFIT3	Bn IFIT3
+eqtl	CIMA	Bn_IL6	Bn IL6
+eqtl	CIMA	Unswitched_Bm_CD1C	Unswitched Bm CD1C
+eqtl	CIMA	Unswitched_Bm_IL6	Unswitched Bm IL6
+eqtl	CIMA	pre-Switched_Bm_JAM3	pre-Switched Bm JAM3
+eqtl	CIMA	Switched_Bm_IGHDneg	Switched Bm IGHDneg
+eqtl	CIMA	Switched_Bm_IGHE	Switched Bm IGHE
+eqtl	CIMA	Switched_activated_Bm_CD86	Switched activated Bm CD86
+eqtl	CIMA	Atypical_Bm_ITGAX	Atypical Bm ITGAX
+eqtl	CIMA	Plasmablast_MKI67	Plasmablast MKI67
+eqtl	CIMA	Plasma_IGHA1	Plasma IGHA1
+eqtl	CIMA	Plasma_IGHG1	Plasma IGHG1
+eqtl	CIMA	CD4_Tn_CCR7	CD4 Tn CCR7
+eqtl	CIMA	CD4_Tn_CXCR5	CD4 Tn CXCR5
+eqtl	CIMA	CD4_Tn_LIMS1	CD4 Tn LIMS1
+eqtl	CIMA	CD4_Tn_SOX4	CD4 Tn SOX4
+eqtl	CIMA	CD4_Tcm_CXCR5	CD4 Tcm CXCR5
+eqtl	CIMA	CD4_Tcm_IFI44L	CD4 Tcm IFI44L
+eqtl	CIMA	CD4_Th_CCR4	CD4 Th CCR4
+eqtl	CIMA	CD4_Th_CR1	CD4 Th CR1
+eqtl	CIMA	CD4_Th_LMNA	CD4 Th LMNA
+eqtl	CIMA	CD4_Th_TNFRSF11A	CD4 Th TNFRSF11A
+eqtl	CIMA	CD4_Th1-like_GZMK	CD4 Th1-like GZMK
+eqtl	CIMA	CD4_Th17-like_RORC	CD4 Th17-like RORC
+eqtl	CIMA	CD4_Th22-like_CCR10	CD4 Th22-like CCR10
+eqtl	CIMA	CD4_Tfh-like_CXCR5	CD4 Tfh-like CXCR5
+eqtl	CIMA	CD4_Tem_CCR7neg	CD4 Tem CCR7neg
+eqtl	CIMA	CD4_CTL_GZMH	CD4 CTL GZMH
+eqtl	CIMA	CD4_Treg_FOXP3	CD4 Treg FOXP3
+eqtl	CIMA	CD4_Treg_FCRL3	CD4 Treg FCRL3
+eqtl	CIMA	CD4_Tr1_IL10	CD4 Tr1 IL10
+eqtl	CIMA	CD8_Tn_CCR7	CD8 Tn CCR7
+eqtl	CIMA	CD8_Tn_SOX4	CD8 Tn SOX4
+eqtl	CIMA	CD8_Tcm_IFI44L	CD8 Tcm IFI44L
+eqtl	CIMA	CD8_Tem_CCR7neg	CD8 Tem CCR7neg
+eqtl	CIMA	CD8_CTL_GZMK	CD8 CTL GZMK
+eqtl	CIMA	CD8_CTL_GZMB	CD8 CTL GZMB
+eqtl	CIMA	CD8_CTL_IFI44L	CD8 CTL IFI44L
+eqtl	CIMA	MAIT_SLC4A10	MAIT SLC4A10
+eqtl	CIMA	gdT1_TRDV1	gdT1 TRDV1
+eqtl	CIMA	gdT2_GZMK	gdT2 GZMK
+eqtl	CIMA	gdT2_GZMH	gdT2 GZMH
+eqtl	CIMA	gdT2_IL12RB2	gdT2 IL12RB2
+eqtl	CIMA	NKT_NCR1	NKT NCR1
+eqtl	CIMA	NKT_IFNG	NKT IFNG
+eqtl	CIMA	Immature_T_CABP4	Immature T CABP4
+eqtl	CIMA	Proliferative_T_MKI67	Proliferative T MKI67
+eqtl	CIMA	NK_bright_XCL1	NK bright XCL1
+eqtl	CIMA	Transitional_NK_GZMK	Transitional NK GZMK
+eqtl	CIMA	Mature_NK_dim_FCGR3A	Mature NK dim FCGR3A
+eqtl	CIMA	Terminal_NK_dim_CD160neg	Terminal NK dim CD160neg
+eqtl	CIMA	Proliferative_NK_MKI67	Proliferative NK MKI67
+eqtl	CIMA	ILC2_IL2RA	ILC2 IL2RA
+eqtl	CIMA	cMono_CD14	cMono CD14
+eqtl	CIMA	cMono_IL1B	cMono IL1B
+eqtl	CIMA	cMono_IFI44L	cMono IFI44L
+eqtl	CIMA	cMono_CXCL10	cMono CXCL10
+eqtl	CIMA	intMono_GFRA2	intMono GFRA2
+eqtl	CIMA	ncMono_FCGR3A	ncMono FCGR3A
+eqtl	CIMA	ncMono_C1QA	ncMono C1QA
+eqtl	CIMA	ncMono_IFIT1	ncMono IFIT1
+eqtl	CIMA	DC1_CLEC9A	DC1 CLEC9A
+eqtl	CIMA	DC2_CD1C	DC2 CD1C
+eqtl	CIMA	DC_CSF2RA	DC CSF2RA
+eqtl	CIMA	pDC_IRF4	pDC IRF4
+eqtl	CIMA	HSPC_CD34	HSPC CD34
+eqtl	CIMA	MK_GP9	MK GP9
+eqtl	OneK1K	B_naive	B naive
+eqtl	OneK1K	B_intermediate	B interm.
+eqtl	OneK1K	B_memory	B memory
+eqtl	OneK1K	CD4_Naive	CD4 naive
+eqtl	OneK1K	CD4_TCM	CD4 TCM
+eqtl	OneK1K	CD4_TEM	CD4 TEM
+eqtl	OneK1K	CD4_CTL	CD4 CTL
+eqtl	OneK1K	Treg	Treg
+eqtl	OneK1K	CD8_Naive	CD8 naive
+eqtl	OneK1K	CD8_TCM	CD8 TCM
+eqtl	OneK1K	CD8_TEM	CD8 TEM
+eqtl	OneK1K	MAIT	MAIT
+eqtl	OneK1K	gdT	gdT
+eqtl	OneK1K	NK	NK
+eqtl	OneK1K	NK_CD56bright	NK CD56br
+eqtl	OneK1K	CD14_Mono	CD14 Mono
+eqtl	OneK1K	CD16_Mono	CD16 Mono
+eqtl	FUSION	Type_1	Type 1
+eqtl	FUSION	Type_2a	Type 2a
+eqtl	FUSION	Type_2x	Type 2x
+eqtl	FUSION	Satellite_Cell	Satellite
+eqtl	FUSION	FAP	FAP
+eqtl	FUSION	Smooth_Muscle	Smooth muscle
+eqtl	FUSION	Endothelial	Endothelial
+eqtl	FUSION	NMJ	NMJ
+eqtl	FUSION	Macrophage	Macrophage
+eqtl	CASCADE	l1.PBMC	PBMC
+eqtl	CASCADE	l1.B	B
+eqtl	CASCADE	l1.CD4_T	CD4 T
+eqtl	CASCADE	l1.CD8_T	CD8 T
+eqtl	CASCADE	l1.other_T	Other T
+eqtl	CASCADE	l1.NK	NK
+eqtl	CASCADE	l1.Mono	Mono
+eqtl	CASCADE	l1.DC	DC
+caqtl	CIMA	Transitional_B_MME	Transitional B MME
+caqtl	CIMA	Bn_TCL1A	Bn TCL1A
+caqtl	CIMA	Unswitched_Bm_CD1C	Unswitched Bm CD1C
+caqtl	CIMA	pre-Switched_Bm_JAM3	pre-Switched Bm JAM3
+caqtl	CIMA	Switched_Bm_IGHDneg	Switched Bm IGHDneg
+caqtl	CIMA	Switched_Bm_IGHE	Switched Bm IGHE
+caqtl	CIMA	Switched_activated_Bm_CD86	Switched activated Bm CD86
+caqtl	CIMA	Atypical_Bm_ITGAX	Atypical Bm ITGAX
+caqtl	CIMA	Plasma_IGHA1	Plasma IGHA1
+caqtl	CIMA	CD4_Tn_CCR7	CD4 Tn CCR7
+caqtl	CIMA	CD4_Tcm_CXCR5	CD4 Tcm CXCR5
+caqtl	CIMA	CD4_Tcm_IFI44L	CD4 Tcm IFI44L
+caqtl	CIMA	CD4_Th_LMNA	CD4 Th LMNA
+caqtl	CIMA	CD4_Th_TNFRSF11A	CD4 Th TNFRSF11A
+caqtl	CIMA	CD4_Th1-like_GZMK	CD4 Th1-like GZMK
+caqtl	CIMA	CD4_Th17-like_RORC	CD4 Th17-like RORC
+caqtl	CIMA	CD4_Tfh-like_CXCR5	CD4 Tfh-like CXCR5
+caqtl	CIMA	CD4_Tem_CCR7neg	CD4 Tem CCR7neg
+caqtl	CIMA	CD4_CTL_GZMH	CD4 CTL GZMH
+caqtl	CIMA	CD4_Treg_FOXP3	CD4 Treg FOXP3
+caqtl	CIMA	CD4_Treg_FCRL3	CD4 Treg FCRL3
+caqtl	CIMA	CD4_Tr1_IL10	CD4 Tr1 IL10
+caqtl	CIMA	CD8_Tn_CCR7	CD8 Tn CCR7
+caqtl	CIMA	CD8_Tem_CCR7neg	CD8 Tem CCR7neg
+caqtl	CIMA	CD8_CTL_GZMB	CD8 CTL GZMB
+caqtl	CIMA	MAIT_SLC4A10	MAIT SLC4A10
+caqtl	CIMA	gdT2_GZMH	gdT2 GZMH
+caqtl	CIMA	gdT2_IL12RB2	gdT2 IL12RB2
+caqtl	CIMA	NKT_NCR1	NKT NCR1
+caqtl	CIMA	Proliferative_T_MKI67	Proliferative T MKI67
+caqtl	CIMA	NK_bright_XCL1	NK bright XCL1
+caqtl	CIMA	Transitional_NK_GZMK	Transitional NK GZMK
+caqtl	CIMA	Mature_NK_dim_FCGR3A	Mature NK dim FCGR3A
+caqtl	CIMA	cMono_CD14	cMono CD14
+caqtl	CIMA	cMono_IL1B	cMono IL1B
+caqtl	CIMA	cMono_IFI44L	cMono IFI44L
+caqtl	CIMA	intMono_GFRA2	intMono GFRA2
+caqtl	CIMA	ncMono_FCGR3A	ncMono FCGR3A
+caqtl	CIMA	ncMono_C1QA	ncMono C1QA
+caqtl	CIMA	DC2_CD1C	DC2 CD1C
+caqtl	CIMA	pDC_IRF4	pDC IRF4
+caqtl	CIMA	MK_GP9	MK GP9
+caqtl	FUSION	Type_1	Type 1
+caqtl	FUSION	Type_2a	Type 2a
+caqtl	FUSION	Type_2x	Type 2x
+caqtl	FUSION	Satellite_Cell	Satellite
+caqtl	FUSION	FAP	FAP
+caqtl	FUSION	Adipocyte	Adipocyte
+caqtl	FUSION	Smooth_Muscle	Smooth muscle
+caqtl	FUSION	Endothelial	Endothelial
+caqtl	FUSION	NMJ	NMJ
+caqtl	FUSION	Neuronal	Neuronal
+caqtl	FUSION	Macrophage	Macrophage
+caqtl	FUSION	T_cell	T cell
+caqtl	CASCADE	l1.PBMC	PBMC
+caqtl	CASCADE	l1.B	B
+caqtl	CASCADE	l1.CD4_T	CD4 T
+caqtl	CASCADE	l1.CD8_T	CD8 T
+caqtl	CASCADE	l1.other_T	Other T
+caqtl	CASCADE	l1.NK	NK
+caqtl	CASCADE	l1.Mono	Mono
+caqtl	CASCADE	l1.DC	DC

@@ -1,0 +1,2961 @@
+block	signal_id	dataset_short	cell_type	value	status	has_nominal_eqtl_support
+target	S01	FUSION	Type_1		no target found	FALSE
+target	S01	FUSION	Type_2a		no colocalization	FALSE
+target	S01	FUSION	Type_2x		no colocalization	FALSE
+target	S01	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S01	FUSION	FAP		no colocalization	FALSE
+target	S01	FUSION	Adipocyte		no colocalization	FALSE
+target	S01	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S01	FUSION	Endothelial		no colocalization	FALSE
+target	S01	FUSION	NMJ		no colocalization	FALSE
+target	S01	FUSION	Neuronal		no colocalization	FALSE
+target	S01	FUSION	Macrophage		no colocalization	FALSE
+target	S01	FUSION	T_cell		no colocalization	FALSE
+target	S01	CASCADE	l1.PBMC		target search not possible	FALSE
+target	S01	CASCADE	l1.B		no colocalization	FALSE
+target	S01	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S01	CASCADE	l1.CD8_T		target search not possible	FALSE
+target	S01	CASCADE	l1.other_T		no colocalization	FALSE
+target	S01	CASCADE	l1.NK		no colocalization	FALSE
+target	S01	CASCADE	l1.Mono		no colocalization	FALSE
+target	S01	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S01	CIMA	Transitional_B_MME	0.0747979042807192	tested, below threshold	FALSE
+eqtl	S01	CIMA	Bn_TCL1A	0.0768317193446784	tested, below threshold	FALSE
+eqtl	S01	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S01	CIMA	Bn_IL6	0.0647487707540649	tested, below threshold	FALSE
+eqtl	S01	CIMA	Unswitched_Bm_CD1C	0.0717801924466498	tested, below threshold	FALSE
+eqtl	S01	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S01	CIMA	pre-Switched_Bm_JAM3	0.154411351712866	tested, below threshold	FALSE
+eqtl	S01	CIMA	Switched_Bm_IGHDneg	0.178600774009001	tested, below threshold	FALSE
+eqtl	S01	CIMA	Switched_Bm_IGHE	0.0829470571622257	tested, below threshold	FALSE
+eqtl	S01	CIMA	Switched_activated_Bm_CD86	0.083086436504703	tested, below threshold	FALSE
+eqtl	S01	CIMA	Atypical_Bm_ITGAX	0.109713791711767	tested, below threshold	FALSE
+eqtl	S01	CIMA	Plasmablast_MKI67	0.0636833657582432	tested, below threshold	FALSE
+eqtl	S01	CIMA	Plasma_IGHA1	0.07562202575666	tested, below threshold	FALSE
+eqtl	S01	CIMA	Plasma_IGHG1	0.105726927849181	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tn_CCR7	0.385858402211285	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tn_CXCR5	0.133690456766197	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tn_LIMS1	0.167005825680156	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tn_SOX4	0.0630005634385543	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tcm_CXCR5	0.667710094344421	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tcm_IFI44L	0.182785268602652	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th_CCR4	0.204475217219891	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th_CR1	0.0557501009912957	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th_LMNA	0.129305784339629	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th_TNFRSF11A	0.131492263482012	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th1-like_GZMK	0.177134729367276	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th17-like_RORC	0.0692176531946148	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Th22-like_CCR10	0.129660134419624	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tfh-like_CXCR5	0.102256529172084	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tem_CCR7neg	0.0701598613032052	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_CTL_GZMH	0.25088139525101	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Treg_FOXP3	0.947298968314697	colocalized	FALSE
+eqtl	S01	CIMA	CD4_Treg_FCRL3	0.0800375154362699	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD4_Tr1_IL10	0.0728376800028444	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_Tn_CCR7	0.128781852378247	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_Tn_SOX4	0.0541594467896545	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_Tcm_IFI44L	0.119359159050621	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_Tem_CCR7neg	0.653459232383447	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_CTL_GZMK	0.0894070913543698	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_CTL_GZMB	0.108096951155109	tested, below threshold	FALSE
+eqtl	S01	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S01	CIMA	MAIT_SLC4A10	0.196580461691236	tested, below threshold	FALSE
+eqtl	S01	CIMA	gdT1_TRDV1	0.0749674101365412	tested, below threshold	FALSE
+eqtl	S01	CIMA	gdT2_GZMK	0.0509951044758946	tested, below threshold	FALSE
+eqtl	S01	CIMA	gdT2_GZMH	0.174822479778809	tested, below threshold	FALSE
+eqtl	S01	CIMA	gdT2_IL12RB2	0.630889404134851	tested, below threshold	FALSE
+eqtl	S01	CIMA	NKT_NCR1	0.0818971367950944	tested, below threshold	FALSE
+eqtl	S01	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S01	CIMA	Immature_T_CABP4	0.0669322365089374	tested, below threshold	FALSE
+eqtl	S01	CIMA	Proliferative_T_MKI67	0.084458719059498	tested, below threshold	FALSE
+eqtl	S01	CIMA	NK_bright_XCL1	0.0494823297934225	tested, below threshold	FALSE
+eqtl	S01	CIMA	Transitional_NK_GZMK	0.0773335333339745	tested, below threshold	FALSE
+eqtl	S01	CIMA	Mature_NK_dim_FCGR3A	0.110463407960839	tested, below threshold	FALSE
+eqtl	S01	CIMA	Terminal_NK_dim_CD160neg	0.088136299873535	tested, below threshold	FALSE
+eqtl	S01	CIMA	Proliferative_NK_MKI67	0.0903550686158693	tested, below threshold	FALSE
+eqtl	S01	CIMA	ILC2_IL2RA	0.0660888750052396	tested, below threshold	FALSE
+eqtl	S01	CIMA	cMono_CD14	0.144412628675804	tested, below threshold	FALSE
+eqtl	S01	CIMA	cMono_IL1B	0.0507347424617466	tested, below threshold	FALSE
+eqtl	S01	CIMA	cMono_IFI44L	0.118115678370607	tested, below threshold	FALSE
+eqtl	S01	CIMA	cMono_CXCL10	0.0610935721119661	tested, below threshold	FALSE
+eqtl	S01	CIMA	intMono_GFRA2	0.0634479238769421	tested, below threshold	FALSE
+eqtl	S01	CIMA	ncMono_FCGR3A	0.183086986866341	tested, below threshold	FALSE
+eqtl	S01	CIMA	ncMono_C1QA	0.253764404773013	tested, below threshold	FALSE
+eqtl	S01	CIMA	ncMono_IFIT1	0.0790775466374617	tested, below threshold	FALSE
+eqtl	S01	CIMA	DC1_CLEC9A	0.241411904332316	tested, below threshold	FALSE
+eqtl	S01	CIMA	DC2_CD1C	0.645255267784612	tested, below threshold	FALSE
+eqtl	S01	CIMA	DC_CSF2RA	0.0485854467249132	tested, below threshold	FALSE
+eqtl	S01	CIMA	pDC_IRF4	0.0871824712944895	tested, below threshold	FALSE
+eqtl	S01	CIMA	HSPC_CD34	0.0727670306553658	tested, below threshold	FALSE
+eqtl	S01	CIMA	MK_GP9	0.0585266000597969	tested, below threshold	FALSE
+eqtl	S01	OneK1K	B_naive	0.124142932142643	tested, below threshold	FALSE
+eqtl	S01	OneK1K	B_intermediate	0.155144370464298	tested, below threshold	FALSE
+eqtl	S01	OneK1K	B_memory	0.0933781843208017	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD4_Naive	0.107856944580848	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD4_TCM	0.137975726411787	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD4_TEM	0.106680328128815	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD4_CTL	0.0835826334162404	tested, below threshold	FALSE
+eqtl	S01	OneK1K	Treg	0.147103697984722	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD8_Naive	0.0913833833572229	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD8_TCM	0.091270944159999	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD8_TEM	0.295729435369341	tested, below threshold	FALSE
+eqtl	S01	OneK1K	MAIT		no data	FALSE
+eqtl	S01	OneK1K	gdT	0.084674616465802	tested, below threshold	FALSE
+eqtl	S01	OneK1K	NK	0.117525769174509	tested, below threshold	FALSE
+eqtl	S01	OneK1K	NK_CD56bright	0.0553994940063345	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD14_Mono	0.120123938801701	tested, below threshold	FALSE
+eqtl	S01	OneK1K	CD16_Mono	0.199641156301345	tested, below threshold	FALSE
+eqtl	S01	FUSION	Type_1	0.156397478164792	tested, below threshold	FALSE
+eqtl	S01	FUSION	Type_2a	0.114673054353521	tested, below threshold	FALSE
+eqtl	S01	FUSION	Type_2x	0.0908401935574262	tested, below threshold	FALSE
+eqtl	S01	FUSION	Satellite_Cell	0.0788653490851879	tested, below threshold	FALSE
+eqtl	S01	FUSION	FAP	0.0673655567388791	tested, below threshold	FALSE
+eqtl	S01	FUSION	Smooth_Muscle	0.147640797195379	tested, below threshold	FALSE
+eqtl	S01	FUSION	Endothelial	0.351986240076341	tested, below threshold	FALSE
+eqtl	S01	FUSION	NMJ	0.111004855601764	tested, below threshold	FALSE
+eqtl	S01	FUSION	Macrophage	0.102207216456574	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.PBMC	0.293762003170364	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.B	0.126128381609113	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.CD4_T	0.182835561536982	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.CD8_T	0.0733672531770946	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.other_T	0.128887608224371	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.NK	0.132487774431704	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.Mono	0.0702106913409983	tested, below threshold	FALSE
+eqtl	S01	CASCADE	l1.DC	0.0896292896885815	tested, below threshold	FALSE
+caqtl	S01	CIMA	Transitional_B_MME	0.0881401597820013	tested, below threshold	FALSE
+caqtl	S01	CIMA	Bn_TCL1A	0.201787460312787	tested, below threshold	FALSE
+caqtl	S01	CIMA	Unswitched_Bm_CD1C	0.347580085953197	tested, below threshold	FALSE
+caqtl	S01	CIMA	pre-Switched_Bm_JAM3	0.071334016939379	tested, below threshold	FALSE
+caqtl	S01	CIMA	Switched_Bm_IGHDneg	0.112921549956501	tested, below threshold	FALSE
+caqtl	S01	CIMA	Switched_Bm_IGHE	0.215835127156268	tested, below threshold	FALSE
+caqtl	S01	CIMA	Switched_activated_Bm_CD86	0.0507123386292697	tested, below threshold	FALSE
+caqtl	S01	CIMA	Atypical_Bm_ITGAX	0.0871601955904198	tested, below threshold	FALSE
+caqtl	S01	CIMA	Plasma_IGHA1	0.23492775548044	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Tn_CCR7	0.368544589669465	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Tcm_CXCR5	0.0730271600760807	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Tcm_IFI44L	0.0565255433033628	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Th_LMNA	0.124479241292388	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Th_TNFRSF11A	0.0972240572799922	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Th1-like_GZMK	0.551946289404471	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Th17-like_RORC	0.156545342628054	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Tfh-like_CXCR5	0.0821541628900127	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Tem_CCR7neg	0.38756147903698	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_CTL_GZMH	0.0613043813972759	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Treg_FOXP3	0.115473148741127	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Treg_FCRL3	0.0660849141168601	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD4_Tr1_IL10	0.139283550419767	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD8_Tn_CCR7	0.233475758895273	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD8_Tem_CCR7neg	0.234005069952944	tested, below threshold	FALSE
+caqtl	S01	CIMA	CD8_CTL_GZMB	0.223943226782979	tested, below threshold	FALSE
+caqtl	S01	CIMA	MAIT_SLC4A10	0.144829474959292	tested, below threshold	FALSE
+caqtl	S01	CIMA	gdT2_GZMH	0.312162468728899	tested, below threshold	FALSE
+caqtl	S01	CIMA	gdT2_IL12RB2	0.129715608982523	tested, below threshold	FALSE
+caqtl	S01	CIMA	NKT_NCR1	0.308089545968045	tested, below threshold	FALSE
+caqtl	S01	CIMA	Proliferative_T_MKI67	0.0547934649872854	tested, below threshold	FALSE
+caqtl	S01	CIMA	NK_bright_XCL1	0.0964088977876654	tested, below threshold	FALSE
+caqtl	S01	CIMA	Transitional_NK_GZMK	0.208031036865628	tested, below threshold	FALSE
+caqtl	S01	CIMA	Mature_NK_dim_FCGR3A	0.188843891863381	tested, below threshold	FALSE
+caqtl	S01	CIMA	cMono_CD14	0.370041376763106	tested, below threshold	FALSE
+caqtl	S01	CIMA	cMono_IL1B	0.0621949082183255	tested, below threshold	FALSE
+caqtl	S01	CIMA	cMono_IFI44L	0.257202238615871	tested, below threshold	FALSE
+caqtl	S01	CIMA	intMono_GFRA2	0.396598851075804	tested, below threshold	FALSE
+caqtl	S01	CIMA	ncMono_FCGR3A	0.268984752766377	tested, below threshold	FALSE
+caqtl	S01	CIMA	ncMono_C1QA	0.30023527086084	tested, below threshold	FALSE
+caqtl	S01	CIMA	DC2_CD1C	0.383952555908923	tested, below threshold	FALSE
+caqtl	S01	CIMA	pDC_IRF4	0.111737263698373	tested, below threshold	FALSE
+caqtl	S01	CIMA	MK_GP9	0.0828320613021818	tested, below threshold	FALSE
+caqtl	S01	FUSION	Type_1	0.943355043427627	colocalized	FALSE
+caqtl	S01	FUSION	Type_2a	0.311732726131897	tested, below threshold	FALSE
+caqtl	S01	FUSION	Type_2x	0.555440626216647	tested, below threshold	FALSE
+caqtl	S01	FUSION	Satellite_Cell	0.601223975853422	tested, below threshold	FALSE
+caqtl	S01	FUSION	FAP	0.231177369383107	tested, below threshold	FALSE
+caqtl	S01	FUSION	Adipocyte	0.15831476110735	tested, below threshold	FALSE
+caqtl	S01	FUSION	Smooth_Muscle	0.21257950253462	tested, below threshold	FALSE
+caqtl	S01	FUSION	Endothelial	0.729654112269413	tested, below threshold	FALSE
+caqtl	S01	FUSION	NMJ	0.741726342107009	tested, below threshold	FALSE
+caqtl	S01	FUSION	Neuronal	0.161990459818191	tested, below threshold	FALSE
+caqtl	S01	FUSION	Macrophage	0.183295233595382	tested, below threshold	FALSE
+caqtl	S01	FUSION	T_cell	0.21598843555537	tested, below threshold	FALSE
+caqtl	S01	CASCADE	l1.PBMC	0.807587389590076	colocalized	FALSE
+caqtl	S01	CASCADE	l1.B	0.436692313925531	tested, below threshold	FALSE
+caqtl	S01	CASCADE	l1.CD4_T	0.744891633912365	tested, below threshold	FALSE
+caqtl	S01	CASCADE	l1.CD8_T	0.867371423073471	colocalized	FALSE
+caqtl	S01	CASCADE	l1.other_T	0.332713444597745	tested, below threshold	FALSE
+caqtl	S01	CASCADE	l1.NK	0.193450125432459	tested, below threshold	FALSE
+caqtl	S01	CASCADE	l1.Mono	0.605424623982831	tested, below threshold	FALSE
+caqtl	S01	CASCADE	l1.DC	0.297374651477741	tested, below threshold	FALSE
+target	S02	FUSION	Type_1		no colocalization	FALSE
+target	S02	FUSION	Type_2a		no colocalization	FALSE
+target	S02	FUSION	Type_2x		target by promoter proximity only	FALSE
+target	S02	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S02	FUSION	FAP		no target found	FALSE
+target	S02	FUSION	Adipocyte		no colocalization	FALSE
+target	S02	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S02	FUSION	Endothelial		no colocalization	FALSE
+target	S02	FUSION	NMJ		no colocalization	FALSE
+target	S02	FUSION	Neuronal		no colocalization	FALSE
+target	S02	FUSION	Macrophage		no colocalization	FALSE
+target	S02	FUSION	T_cell		no colocalization	FALSE
+target	S02	CASCADE	l1.PBMC		target with a functional link	TRUE
+target	S02	CASCADE	l1.B		target with a functional link	TRUE
+target	S02	CASCADE	l1.CD4_T		target with a functional link	TRUE
+target	S02	CASCADE	l1.CD8_T		target search not possible	FALSE
+target	S02	CASCADE	l1.other_T		no colocalization	FALSE
+target	S02	CASCADE	l1.NK		target by promoter proximity only	TRUE
+target	S02	CASCADE	l1.Mono		target with a functional link	TRUE
+target	S02	CASCADE	l1.DC		target search not possible	FALSE
+eqtl	S02	CIMA	Transitional_B_MME	0.157759380816897	tested, below threshold	FALSE
+eqtl	S02	CIMA	Bn_TCL1A	0.125746453917738	tested, below threshold	FALSE
+eqtl	S02	CIMA	Bn_IFIT3	0.0561108466008927	tested, below threshold	FALSE
+eqtl	S02	CIMA	Bn_IL6	0.343680766243448	tested, below threshold	FALSE
+eqtl	S02	CIMA	Unswitched_Bm_CD1C	0.148316158851407	tested, below threshold	FALSE
+eqtl	S02	CIMA	Unswitched_Bm_IL6	0.101292138621134	tested, below threshold	FALSE
+eqtl	S02	CIMA	pre-Switched_Bm_JAM3	0.244347678516617	tested, below threshold	FALSE
+eqtl	S02	CIMA	Switched_Bm_IGHDneg	0.0917930518592615	tested, below threshold	FALSE
+eqtl	S02	CIMA	Switched_Bm_IGHE	0.169052371617507	tested, below threshold	FALSE
+eqtl	S02	CIMA	Switched_activated_Bm_CD86	0.0731747466324612	tested, below threshold	FALSE
+eqtl	S02	CIMA	Atypical_Bm_ITGAX	0.0825531472715663	tested, below threshold	FALSE
+eqtl	S02	CIMA	Plasmablast_MKI67	0.101827463526579	tested, below threshold	FALSE
+eqtl	S02	CIMA	Plasma_IGHA1	0.264101401712291	tested, below threshold	FALSE
+eqtl	S02	CIMA	Plasma_IGHG1	0.0612043348862199	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tn_CCR7	0.196727909365362	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tn_CXCR5	0.102598301141602	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tn_LIMS1	0.0739537811129696	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tn_SOX4	0.158554080113351	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tcm_CXCR5	0.225064435841144	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tcm_IFI44L	0.120122814863981	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th_CCR4	0.0617172523641906	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th_CR1	0.095816365579304	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th_LMNA	0.12341457399606	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th_TNFRSF11A	0.143452108476612	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th1-like_GZMK	0.136835220365418	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th17-like_RORC	0.083407089296832	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Th22-like_CCR10	0.066548938809435	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tfh-like_CXCR5	0.1166653829959	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tem_CCR7neg	0.0714231577039764	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_CTL_GZMH	0.336588247377008	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Treg_FOXP3	0.0615074663492589	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Treg_FCRL3	0.0781157853462258	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD4_Tr1_IL10	0.104749583432996	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_Tn_CCR7	0.0785355344085192	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_Tn_SOX4	0.0561758416558801	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_Tcm_IFI44L	0.0577338147559103	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_Tem_CCR7neg	0.119424955417169	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_CTL_GZMK	0.312771402757313	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_CTL_GZMB	0.124140419588032	tested, below threshold	FALSE
+eqtl	S02	CIMA	CD8_CTL_IFI44L	0.0570785595817924	tested, below threshold	FALSE
+eqtl	S02	CIMA	MAIT_SLC4A10	0.117654222186601	tested, below threshold	FALSE
+eqtl	S02	CIMA	gdT1_TRDV1	0.162008911065432	tested, below threshold	FALSE
+eqtl	S02	CIMA	gdT2_GZMK	0.0627292184796449	tested, below threshold	FALSE
+eqtl	S02	CIMA	gdT2_GZMH	0.166043023309783	tested, below threshold	FALSE
+eqtl	S02	CIMA	gdT2_IL12RB2	0.122010596457432	tested, below threshold	FALSE
+eqtl	S02	CIMA	NKT_NCR1	0.170585444708788	tested, below threshold	FALSE
+eqtl	S02	CIMA	NKT_IFNG	0.0624250654106222	tested, below threshold	FALSE
+eqtl	S02	CIMA	Immature_T_CABP4	0.0804484255413354	tested, below threshold	FALSE
+eqtl	S02	CIMA	Proliferative_T_MKI67	0.644469787092131	tested, below threshold	FALSE
+eqtl	S02	CIMA	NK_bright_XCL1	0.0630864343405301	tested, below threshold	FALSE
+eqtl	S02	CIMA	Transitional_NK_GZMK	0.084824327734106	tested, below threshold	FALSE
+eqtl	S02	CIMA	Mature_NK_dim_FCGR3A	0.193577979334153	tested, below threshold	FALSE
+eqtl	S02	CIMA	Terminal_NK_dim_CD160neg	0.0514165302678137	tested, below threshold	FALSE
+eqtl	S02	CIMA	Proliferative_NK_MKI67	0.0984286599661927	tested, below threshold	FALSE
+eqtl	S02	CIMA	ILC2_IL2RA	0.0986304542612479	tested, below threshold	FALSE
+eqtl	S02	CIMA	cMono_CD14	0.866277455377429	colocalized	FALSE
+eqtl	S02	CIMA	cMono_IL1B	0.0807571761045553	tested, below threshold	FALSE
+eqtl	S02	CIMA	cMono_IFI44L	0.133343174583804	tested, below threshold	FALSE
+eqtl	S02	CIMA	cMono_CXCL10	0.152562257420854	tested, below threshold	FALSE
+eqtl	S02	CIMA	intMono_GFRA2	0.0604831668155743	tested, below threshold	FALSE
+eqtl	S02	CIMA	ncMono_FCGR3A	0.0728011185129225	tested, below threshold	FALSE
+eqtl	S02	CIMA	ncMono_C1QA	0.207552341047412	tested, below threshold	FALSE
+eqtl	S02	CIMA	ncMono_IFIT1	0.0578285616636383	tested, below threshold	FALSE
+eqtl	S02	CIMA	DC1_CLEC9A	0.0748106572828518	tested, below threshold	FALSE
+eqtl	S02	CIMA	DC2_CD1C	0.512797227441929	tested, below threshold	FALSE
+eqtl	S02	CIMA	DC_CSF2RA	0.12145567182927	tested, below threshold	FALSE
+eqtl	S02	CIMA	pDC_IRF4	0.492277148007598	tested, below threshold	FALSE
+eqtl	S02	CIMA	HSPC_CD34	0.0783270905797984	tested, below threshold	FALSE
+eqtl	S02	CIMA	MK_GP9	0.0471023784828842	tested, below threshold	FALSE
+eqtl	S02	OneK1K	B_naive	0.104629661819273	tested, below threshold	FALSE
+eqtl	S02	OneK1K	B_intermediate	0.0989497041165221	tested, below threshold	FALSE
+eqtl	S02	OneK1K	B_memory	0.114168251190378	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD4_Naive	0.0918826203224927	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD4_TCM	0.304622095573413	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD4_TEM	0.14938082284986	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD4_CTL	0.0787989392965821	tested, below threshold	FALSE
+eqtl	S02	OneK1K	Treg	0.0893108683820979	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD8_Naive	0.0839213573552787	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD8_TCM	0.082156716888993	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD8_TEM	0.419538737260271	tested, below threshold	FALSE
+eqtl	S02	OneK1K	MAIT	0.0808748640446855	tested, below threshold	FALSE
+eqtl	S02	OneK1K	gdT	0.0880860392429114	tested, below threshold	FALSE
+eqtl	S02	OneK1K	NK	0.0915044066458729	tested, below threshold	FALSE
+eqtl	S02	OneK1K	NK_CD56bright	0.0781054525868946	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD14_Mono	0.102243036803091	tested, below threshold	FALSE
+eqtl	S02	OneK1K	CD16_Mono	0.0761110496152808	tested, below threshold	FALSE
+eqtl	S02	FUSION	Type_1	0.577400266033988	tested, below threshold	FALSE
+eqtl	S02	FUSION	Type_2a	0.881414916854042	colocalized	FALSE
+eqtl	S02	FUSION	Type_2x	0.142837340463841	tested, below threshold	FALSE
+eqtl	S02	FUSION	Satellite_Cell	0.0880708706753564	tested, below threshold	FALSE
+eqtl	S02	FUSION	FAP	0.595699917649485	tested, below threshold	FALSE
+eqtl	S02	FUSION	Smooth_Muscle	0.115743545874323	tested, below threshold	FALSE
+eqtl	S02	FUSION	Endothelial	0.136673773817128	tested, below threshold	FALSE
+eqtl	S02	FUSION	NMJ	0.24451313736353	tested, below threshold	FALSE
+eqtl	S02	FUSION	Macrophage	0.0665885988702606	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.PBMC	0.14026783742622	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.B	0.0603729783885182	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.CD4_T	0.0751587534128715	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.CD8_T	0.10532195544618	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.other_T	0.0710871659425481	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.NK	0.248113043208904	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.Mono	0.133977565579622	tested, below threshold	FALSE
+eqtl	S02	CASCADE	l1.DC	0.24624212421261	tested, below threshold	FALSE
+caqtl	S02	CIMA	Transitional_B_MME	0.226002447252102	tested, below threshold	FALSE
+caqtl	S02	CIMA	Bn_TCL1A	0.18113010360684	tested, below threshold	FALSE
+caqtl	S02	CIMA	Unswitched_Bm_CD1C	0.395913104516478	tested, below threshold	FALSE
+caqtl	S02	CIMA	pre-Switched_Bm_JAM3	0.219491640442907	tested, below threshold	FALSE
+caqtl	S02	CIMA	Switched_Bm_IGHDneg	0.415019531318546	tested, below threshold	FALSE
+caqtl	S02	CIMA	Switched_Bm_IGHE	0.101228323039163	tested, below threshold	FALSE
+caqtl	S02	CIMA	Switched_activated_Bm_CD86	0.27771141135334	tested, below threshold	FALSE
+caqtl	S02	CIMA	Atypical_Bm_ITGAX	0.100062430753543	tested, below threshold	FALSE
+caqtl	S02	CIMA	Plasma_IGHA1	0.10260334401978	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Tn_CCR7	0.500586895207029	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Tcm_CXCR5	0.0886293280676054	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Tcm_IFI44L	0.169124121188363	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Th_LMNA	0.166224098402739	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Th_TNFRSF11A	0.109033641904962	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Th1-like_GZMK	0.47714789850583	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Th17-like_RORC	0.117250917546655	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Tfh-like_CXCR5	0.139001358111648	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Tem_CCR7neg	0.192401828636119	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_CTL_GZMH	0.274443027108799	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Treg_FOXP3	0.23839142606539	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Treg_FCRL3	0.118547917762655	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD4_Tr1_IL10	0.222965830480883	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD8_Tn_CCR7	0.144845610115064	tested, below threshold	FALSE
+caqtl	S02	CIMA	CD8_Tem_CCR7neg	0.953748521768557	colocalized	FALSE
+caqtl	S02	CIMA	CD8_CTL_GZMB	0.513735477819565	tested, below threshold	FALSE
+caqtl	S02	CIMA	MAIT_SLC4A10	0.844895076656759	colocalized	FALSE
+caqtl	S02	CIMA	gdT2_GZMH	0.186653560383882	tested, below threshold	FALSE
+caqtl	S02	CIMA	gdT2_IL12RB2	0.124640219203926	tested, below threshold	FALSE
+caqtl	S02	CIMA	NKT_NCR1	0.367281715664176	tested, below threshold	FALSE
+caqtl	S02	CIMA	Proliferative_T_MKI67	0.0877600835924542	tested, below threshold	FALSE
+caqtl	S02	CIMA	NK_bright_XCL1	0.159446845792323	tested, below threshold	FALSE
+caqtl	S02	CIMA	Transitional_NK_GZMK	0.582961074458476	tested, below threshold	FALSE
+caqtl	S02	CIMA	Mature_NK_dim_FCGR3A	0.425891964946093	tested, below threshold	FALSE
+caqtl	S02	CIMA	cMono_CD14	0.58544616941197	tested, below threshold	FALSE
+caqtl	S02	CIMA	cMono_IL1B	0.0915574898157012	tested, below threshold	FALSE
+caqtl	S02	CIMA	cMono_IFI44L	0.112308911165294	tested, below threshold	FALSE
+caqtl	S02	CIMA	intMono_GFRA2	0.729097329808823	tested, below threshold	FALSE
+caqtl	S02	CIMA	ncMono_FCGR3A	0.612521551249447	tested, below threshold	FALSE
+caqtl	S02	CIMA	ncMono_C1QA	0.881270694319658	colocalized	FALSE
+caqtl	S02	CIMA	DC2_CD1C	0.49813234441318	tested, below threshold	FALSE
+caqtl	S02	CIMA	pDC_IRF4	0.194126189293642	tested, below threshold	FALSE
+caqtl	S02	CIMA	MK_GP9	0.133120417355789	tested, below threshold	FALSE
+caqtl	S02	FUSION	Type_1	0.762623490205541	tested, below threshold	FALSE
+caqtl	S02	FUSION	Type_2a	0.644614604483667	tested, below threshold	FALSE
+caqtl	S02	FUSION	Type_2x	0.902725413536128	colocalized	FALSE
+caqtl	S02	FUSION	Satellite_Cell	0.522498466589953	tested, below threshold	FALSE
+caqtl	S02	FUSION	FAP	0.812515355215151	colocalized	FALSE
+caqtl	S02	FUSION	Adipocyte	0.54431551136895	tested, below threshold	FALSE
+caqtl	S02	FUSION	Smooth_Muscle	0.516274893628118	tested, below threshold	FALSE
+caqtl	S02	FUSION	Endothelial	0.629539069849474	tested, below threshold	FALSE
+caqtl	S02	FUSION	NMJ	0.395445210023816	tested, below threshold	FALSE
+caqtl	S02	FUSION	Neuronal	0.476400197706091	tested, below threshold	FALSE
+caqtl	S02	FUSION	Macrophage	0.372044762047857	tested, below threshold	FALSE
+caqtl	S02	FUSION	T_cell	0.385029535457035	tested, below threshold	FALSE
+caqtl	S02	CASCADE	l1.PBMC	0.990112202252453	colocalized	FALSE
+caqtl	S02	CASCADE	l1.B	0.987817382786494	colocalized	FALSE
+caqtl	S02	CASCADE	l1.CD4_T	0.896179462265351	colocalized	FALSE
+caqtl	S02	CASCADE	l1.CD8_T	0.901303694033534	colocalized	FALSE
+caqtl	S02	CASCADE	l1.other_T	0.244410592538249	tested, below threshold	FALSE
+caqtl	S02	CASCADE	l1.NK	0.821964828042107	colocalized	FALSE
+caqtl	S02	CASCADE	l1.Mono	0.991305845847133	colocalized	FALSE
+caqtl	S02	CASCADE	l1.DC	0.992677321295798	colocalized	FALSE
+target	S03	FUSION	Type_1		no target found	FALSE
+target	S03	FUSION	Type_2a		no colocalization	FALSE
+target	S03	FUSION	Type_2x		target with a functional link	FALSE
+target	S03	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S03	FUSION	FAP		no colocalization	FALSE
+target	S03	FUSION	Adipocyte		no colocalization	FALSE
+target	S03	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S03	FUSION	Endothelial		no colocalization	FALSE
+target	S03	FUSION	NMJ		no colocalization	FALSE
+target	S03	FUSION	Neuronal		no colocalization	FALSE
+target	S03	FUSION	Macrophage		no colocalization	FALSE
+target	S03	FUSION	T_cell		no colocalization	FALSE
+target	S03	CASCADE	l1.PBMC		target by promoter proximity only	FALSE
+target	S03	CASCADE	l1.B		target by promoter proximity only	FALSE
+target	S03	CASCADE	l1.CD4_T		target with a functional link	FALSE
+target	S03	CASCADE	l1.CD8_T		target with a functional link	FALSE
+target	S03	CASCADE	l1.other_T		target search not possible	FALSE
+target	S03	CASCADE	l1.NK		target search not possible	FALSE
+target	S03	CASCADE	l1.Mono		target with a functional link	FALSE
+target	S03	CASCADE	l1.DC		target search not possible	FALSE
+eqtl	S03	CIMA	Transitional_B_MME		no data	FALSE
+eqtl	S03	CIMA	Bn_TCL1A		no data	FALSE
+eqtl	S03	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S03	CIMA	Bn_IL6		no data	FALSE
+eqtl	S03	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+eqtl	S03	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S03	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+eqtl	S03	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+eqtl	S03	CIMA	Switched_Bm_IGHE		no data	FALSE
+eqtl	S03	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+eqtl	S03	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+eqtl	S03	CIMA	Plasmablast_MKI67		no data	FALSE
+eqtl	S03	CIMA	Plasma_IGHA1		no data	FALSE
+eqtl	S03	CIMA	Plasma_IGHG1		no data	FALSE
+eqtl	S03	CIMA	CD4_Tn_CCR7		no data	FALSE
+eqtl	S03	CIMA	CD4_Tn_CXCR5		no data	FALSE
+eqtl	S03	CIMA	CD4_Tn_LIMS1		no data	FALSE
+eqtl	S03	CIMA	CD4_Tn_SOX4		no data	FALSE
+eqtl	S03	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+eqtl	S03	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+eqtl	S03	CIMA	CD4_Th_CCR4		no data	FALSE
+eqtl	S03	CIMA	CD4_Th_CR1		no data	FALSE
+eqtl	S03	CIMA	CD4_Th_LMNA		no data	FALSE
+eqtl	S03	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+eqtl	S03	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+eqtl	S03	CIMA	CD4_Th17-like_RORC		no data	FALSE
+eqtl	S03	CIMA	CD4_Th22-like_CCR10		no data	FALSE
+eqtl	S03	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+eqtl	S03	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+eqtl	S03	CIMA	CD4_CTL_GZMH		no data	FALSE
+eqtl	S03	CIMA	CD4_Treg_FOXP3		no data	FALSE
+eqtl	S03	CIMA	CD4_Treg_FCRL3		no data	FALSE
+eqtl	S03	CIMA	CD4_Tr1_IL10		no data	FALSE
+eqtl	S03	CIMA	CD8_Tn_CCR7		no data	FALSE
+eqtl	S03	CIMA	CD8_Tn_SOX4		no data	FALSE
+eqtl	S03	CIMA	CD8_Tcm_IFI44L		no data	FALSE
+eqtl	S03	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+eqtl	S03	CIMA	CD8_CTL_GZMK		no data	FALSE
+eqtl	S03	CIMA	CD8_CTL_GZMB		no data	FALSE
+eqtl	S03	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S03	CIMA	MAIT_SLC4A10		no data	FALSE
+eqtl	S03	CIMA	gdT1_TRDV1		no data	FALSE
+eqtl	S03	CIMA	gdT2_GZMK		no data	FALSE
+eqtl	S03	CIMA	gdT2_GZMH		no data	FALSE
+eqtl	S03	CIMA	gdT2_IL12RB2		no data	FALSE
+eqtl	S03	CIMA	NKT_NCR1		no data	FALSE
+eqtl	S03	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S03	CIMA	Immature_T_CABP4		no data	FALSE
+eqtl	S03	CIMA	Proliferative_T_MKI67		no data	FALSE
+eqtl	S03	CIMA	NK_bright_XCL1		no data	FALSE
+eqtl	S03	CIMA	Transitional_NK_GZMK		no data	FALSE
+eqtl	S03	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+eqtl	S03	CIMA	Terminal_NK_dim_CD160neg		no data	FALSE
+eqtl	S03	CIMA	Proliferative_NK_MKI67		no data	FALSE
+eqtl	S03	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S03	CIMA	cMono_CD14		no data	FALSE
+eqtl	S03	CIMA	cMono_IL1B		no data	FALSE
+eqtl	S03	CIMA	cMono_IFI44L		no data	FALSE
+eqtl	S03	CIMA	cMono_CXCL10		no data	FALSE
+eqtl	S03	CIMA	intMono_GFRA2		no data	FALSE
+eqtl	S03	CIMA	ncMono_FCGR3A		no data	FALSE
+eqtl	S03	CIMA	ncMono_C1QA		no data	FALSE
+eqtl	S03	CIMA	ncMono_IFIT1		no data	FALSE
+eqtl	S03	CIMA	DC1_CLEC9A		no data	FALSE
+eqtl	S03	CIMA	DC2_CD1C		no data	FALSE
+eqtl	S03	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S03	CIMA	pDC_IRF4		no data	FALSE
+eqtl	S03	CIMA	HSPC_CD34		no data	FALSE
+eqtl	S03	CIMA	MK_GP9		no data	FALSE
+eqtl	S03	OneK1K	B_naive	0.0995257395931039	tested, below threshold	FALSE
+eqtl	S03	OneK1K	B_intermediate	0.121723205688493	tested, below threshold	FALSE
+eqtl	S03	OneK1K	B_memory	0.639938081354657	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD4_Naive	0.727377127677598	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD4_TCM	0.118033192689507	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD4_TEM	0.291680246972411	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD4_CTL	0.0812072768566334	tested, below threshold	FALSE
+eqtl	S03	OneK1K	Treg	0.148050022710843	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD8_Naive	0.108216207368383	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD8_TCM	0.242190098784126	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD8_TEM	0.143227028199541	tested, below threshold	FALSE
+eqtl	S03	OneK1K	MAIT	0.129404255374993	tested, below threshold	FALSE
+eqtl	S03	OneK1K	gdT	0.202118600615283	tested, below threshold	FALSE
+eqtl	S03	OneK1K	NK	0.100318480136802	tested, below threshold	FALSE
+eqtl	S03	OneK1K	NK_CD56bright	0.061856990978455	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD14_Mono	0.133778177648411	tested, below threshold	FALSE
+eqtl	S03	OneK1K	CD16_Mono	0.0852336075036759	tested, below threshold	FALSE
+eqtl	S03	FUSION	Type_1	0.134674125097565	tested, below threshold	FALSE
+eqtl	S03	FUSION	Type_2a	0.210474923444756	tested, below threshold	FALSE
+eqtl	S03	FUSION	Type_2x	0.174280234238853	tested, below threshold	FALSE
+eqtl	S03	FUSION	Satellite_Cell	0.181634374263213	tested, below threshold	FALSE
+eqtl	S03	FUSION	FAP	0.150572136035998	tested, below threshold	FALSE
+eqtl	S03	FUSION	Smooth_Muscle	0.117248862782627	tested, below threshold	FALSE
+eqtl	S03	FUSION	Endothelial	0.24148080070653	tested, below threshold	FALSE
+eqtl	S03	FUSION	NMJ	0.254399429860044	tested, below threshold	FALSE
+eqtl	S03	FUSION	Macrophage	0.165750695419229	tested, below threshold	FALSE
+eqtl	S03	CASCADE	l1.PBMC		no data	FALSE
+eqtl	S03	CASCADE	l1.B		no data	FALSE
+eqtl	S03	CASCADE	l1.CD4_T		no data	FALSE
+eqtl	S03	CASCADE	l1.CD8_T		no data	FALSE
+eqtl	S03	CASCADE	l1.other_T		no data	FALSE
+eqtl	S03	CASCADE	l1.NK		no data	FALSE
+eqtl	S03	CASCADE	l1.Mono		no data	FALSE
+eqtl	S03	CASCADE	l1.DC		no data	FALSE
+caqtl	S03	CIMA	Transitional_B_MME		no data	FALSE
+caqtl	S03	CIMA	Bn_TCL1A		no data	FALSE
+caqtl	S03	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+caqtl	S03	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+caqtl	S03	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+caqtl	S03	CIMA	Switched_Bm_IGHE		no data	FALSE
+caqtl	S03	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+caqtl	S03	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+caqtl	S03	CIMA	Plasma_IGHA1		no data	FALSE
+caqtl	S03	CIMA	CD4_Tn_CCR7		no data	FALSE
+caqtl	S03	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+caqtl	S03	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+caqtl	S03	CIMA	CD4_Th_LMNA		no data	FALSE
+caqtl	S03	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+caqtl	S03	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+caqtl	S03	CIMA	CD4_Th17-like_RORC		no data	FALSE
+caqtl	S03	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+caqtl	S03	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+caqtl	S03	CIMA	CD4_CTL_GZMH		no data	FALSE
+caqtl	S03	CIMA	CD4_Treg_FOXP3		no data	FALSE
+caqtl	S03	CIMA	CD4_Treg_FCRL3		no data	FALSE
+caqtl	S03	CIMA	CD4_Tr1_IL10		no data	FALSE
+caqtl	S03	CIMA	CD8_Tn_CCR7		no data	FALSE
+caqtl	S03	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+caqtl	S03	CIMA	CD8_CTL_GZMB		no data	FALSE
+caqtl	S03	CIMA	MAIT_SLC4A10		no data	FALSE
+caqtl	S03	CIMA	gdT2_GZMH		no data	FALSE
+caqtl	S03	CIMA	gdT2_IL12RB2		no data	FALSE
+caqtl	S03	CIMA	NKT_NCR1		no data	FALSE
+caqtl	S03	CIMA	Proliferative_T_MKI67		no data	FALSE
+caqtl	S03	CIMA	NK_bright_XCL1		no data	FALSE
+caqtl	S03	CIMA	Transitional_NK_GZMK		no data	FALSE
+caqtl	S03	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+caqtl	S03	CIMA	cMono_CD14		no data	FALSE
+caqtl	S03	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S03	CIMA	cMono_IFI44L		no data	FALSE
+caqtl	S03	CIMA	intMono_GFRA2		no data	FALSE
+caqtl	S03	CIMA	ncMono_FCGR3A		no data	FALSE
+caqtl	S03	CIMA	ncMono_C1QA		no data	FALSE
+caqtl	S03	CIMA	DC2_CD1C		no data	FALSE
+caqtl	S03	CIMA	pDC_IRF4		no data	FALSE
+caqtl	S03	CIMA	MK_GP9		no data	FALSE
+caqtl	S03	FUSION	Type_1	0.892711827379585	colocalized	FALSE
+caqtl	S03	FUSION	Type_2a	0.6093030308938	tested, below threshold	FALSE
+caqtl	S03	FUSION	Type_2x	0.819567086404277	colocalized	FALSE
+caqtl	S03	FUSION	Satellite_Cell	0.408563026392089	tested, below threshold	FALSE
+caqtl	S03	FUSION	FAP	0.235140679242067	tested, below threshold	FALSE
+caqtl	S03	FUSION	Adipocyte	0.264124007022218	tested, below threshold	FALSE
+caqtl	S03	FUSION	Smooth_Muscle	0.227817276601174	tested, below threshold	FALSE
+caqtl	S03	FUSION	Endothelial	0.383323919681157	tested, below threshold	FALSE
+caqtl	S03	FUSION	NMJ	0.397666785701023	tested, below threshold	FALSE
+caqtl	S03	FUSION	Neuronal	0.337054907252981	tested, below threshold	FALSE
+caqtl	S03	FUSION	Macrophage	0.169270789813245	tested, below threshold	FALSE
+caqtl	S03	FUSION	T_cell	0.213636709691517	tested, below threshold	FALSE
+caqtl	S03	CASCADE	l1.PBMC	0.983437814566064	colocalized	FALSE
+caqtl	S03	CASCADE	l1.B	0.945170727625871	colocalized	FALSE
+caqtl	S03	CASCADE	l1.CD4_T	0.928487253554219	colocalized	FALSE
+caqtl	S03	CASCADE	l1.CD8_T	0.92024509558103	colocalized	FALSE
+caqtl	S03	CASCADE	l1.other_T	0.946125751230713	colocalized	FALSE
+caqtl	S03	CASCADE	l1.NK	0.938287307894347	colocalized	FALSE
+caqtl	S03	CASCADE	l1.Mono	0.948890538136565	colocalized	FALSE
+caqtl	S03	CASCADE	l1.DC	0.907319643128318	colocalized	FALSE
+target	S04	FUSION	Type_1		target with a functional link	TRUE
+target	S04	FUSION	Type_2a		target with a functional link	TRUE
+target	S04	FUSION	Type_2x		target search not possible	FALSE
+target	S04	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S04	FUSION	FAP		no colocalization	FALSE
+target	S04	FUSION	Adipocyte		target with a functional link	FALSE
+target	S04	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S04	FUSION	Endothelial		target with a functional link	TRUE
+target	S04	FUSION	NMJ		no colocalization	FALSE
+target	S04	FUSION	Neuronal		no colocalization	FALSE
+target	S04	FUSION	Macrophage		no colocalization	FALSE
+target	S04	FUSION	T_cell		no colocalization	FALSE
+target	S04	CASCADE	l1.PBMC		target with a functional link	FALSE
+target	S04	CASCADE	l1.B		target with a functional link	FALSE
+target	S04	CASCADE	l1.CD4_T		target with a functional link	FALSE
+target	S04	CASCADE	l1.CD8_T		target with a functional link	FALSE
+target	S04	CASCADE	l1.other_T		target by promoter proximity only	FALSE
+target	S04	CASCADE	l1.NK		target with a functional link	FALSE
+target	S04	CASCADE	l1.Mono		target with a functional link	FALSE
+target	S04	CASCADE	l1.DC		target with a functional link	FALSE
+eqtl	S04	CIMA	Transitional_B_MME		no data	FALSE
+eqtl	S04	CIMA	Bn_TCL1A		no data	FALSE
+eqtl	S04	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S04	CIMA	Bn_IL6		no data	FALSE
+eqtl	S04	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+eqtl	S04	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S04	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+eqtl	S04	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+eqtl	S04	CIMA	Switched_Bm_IGHE		no data	FALSE
+eqtl	S04	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+eqtl	S04	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+eqtl	S04	CIMA	Plasmablast_MKI67		no data	FALSE
+eqtl	S04	CIMA	Plasma_IGHA1		no data	FALSE
+eqtl	S04	CIMA	Plasma_IGHG1		no data	FALSE
+eqtl	S04	CIMA	CD4_Tn_CCR7		no data	FALSE
+eqtl	S04	CIMA	CD4_Tn_CXCR5		no data	FALSE
+eqtl	S04	CIMA	CD4_Tn_LIMS1		no data	FALSE
+eqtl	S04	CIMA	CD4_Tn_SOX4		no data	FALSE
+eqtl	S04	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+eqtl	S04	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+eqtl	S04	CIMA	CD4_Th_CCR4		no data	FALSE
+eqtl	S04	CIMA	CD4_Th_CR1		no data	FALSE
+eqtl	S04	CIMA	CD4_Th_LMNA		no data	FALSE
+eqtl	S04	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+eqtl	S04	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+eqtl	S04	CIMA	CD4_Th17-like_RORC		no data	FALSE
+eqtl	S04	CIMA	CD4_Th22-like_CCR10		no data	FALSE
+eqtl	S04	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+eqtl	S04	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+eqtl	S04	CIMA	CD4_CTL_GZMH		no data	FALSE
+eqtl	S04	CIMA	CD4_Treg_FOXP3		no data	FALSE
+eqtl	S04	CIMA	CD4_Treg_FCRL3		no data	FALSE
+eqtl	S04	CIMA	CD4_Tr1_IL10		no data	FALSE
+eqtl	S04	CIMA	CD8_Tn_CCR7		no data	FALSE
+eqtl	S04	CIMA	CD8_Tn_SOX4		no data	FALSE
+eqtl	S04	CIMA	CD8_Tcm_IFI44L		no data	FALSE
+eqtl	S04	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+eqtl	S04	CIMA	CD8_CTL_GZMK		no data	FALSE
+eqtl	S04	CIMA	CD8_CTL_GZMB		no data	FALSE
+eqtl	S04	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S04	CIMA	MAIT_SLC4A10		no data	FALSE
+eqtl	S04	CIMA	gdT1_TRDV1		no data	FALSE
+eqtl	S04	CIMA	gdT2_GZMK		no data	FALSE
+eqtl	S04	CIMA	gdT2_GZMH		no data	FALSE
+eqtl	S04	CIMA	gdT2_IL12RB2		no data	FALSE
+eqtl	S04	CIMA	NKT_NCR1		no data	FALSE
+eqtl	S04	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S04	CIMA	Immature_T_CABP4		no data	FALSE
+eqtl	S04	CIMA	Proliferative_T_MKI67		no data	FALSE
+eqtl	S04	CIMA	NK_bright_XCL1		no data	FALSE
+eqtl	S04	CIMA	Transitional_NK_GZMK		no data	FALSE
+eqtl	S04	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+eqtl	S04	CIMA	Terminal_NK_dim_CD160neg		no data	FALSE
+eqtl	S04	CIMA	Proliferative_NK_MKI67		no data	FALSE
+eqtl	S04	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S04	CIMA	cMono_CD14		no data	FALSE
+eqtl	S04	CIMA	cMono_IL1B		no data	FALSE
+eqtl	S04	CIMA	cMono_IFI44L		no data	FALSE
+eqtl	S04	CIMA	cMono_CXCL10		no data	FALSE
+eqtl	S04	CIMA	intMono_GFRA2		no data	FALSE
+eqtl	S04	CIMA	ncMono_FCGR3A		no data	FALSE
+eqtl	S04	CIMA	ncMono_C1QA		no data	FALSE
+eqtl	S04	CIMA	ncMono_IFIT1		no data	FALSE
+eqtl	S04	CIMA	DC1_CLEC9A		no data	FALSE
+eqtl	S04	CIMA	DC2_CD1C		no data	FALSE
+eqtl	S04	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S04	CIMA	pDC_IRF4		no data	FALSE
+eqtl	S04	CIMA	HSPC_CD34		no data	FALSE
+eqtl	S04	CIMA	MK_GP9		no data	FALSE
+eqtl	S04	OneK1K	B_naive	0.249447099533093	tested, below threshold	FALSE
+eqtl	S04	OneK1K	B_intermediate	0.182908772293164	tested, below threshold	FALSE
+eqtl	S04	OneK1K	B_memory	0.293527134321896	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD4_Naive	0.232585929209326	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD4_TCM	0.293344630308588	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD4_TEM	0.300772068136409	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD4_CTL	0.204360980347747	tested, below threshold	FALSE
+eqtl	S04	OneK1K	Treg	0.15573318935546	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD8_Naive	0.193465413064994	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD8_TCM	0.261072199828379	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD8_TEM	0.375334781684804	tested, below threshold	FALSE
+eqtl	S04	OneK1K	MAIT	0.141047163888343	tested, below threshold	FALSE
+eqtl	S04	OneK1K	gdT	0.214319864333138	tested, below threshold	FALSE
+eqtl	S04	OneK1K	NK	0.503116751902063	tested, below threshold	FALSE
+eqtl	S04	OneK1K	NK_CD56bright	0.106725784149328	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD14_Mono	0.376234466226567	tested, below threshold	FALSE
+eqtl	S04	OneK1K	CD16_Mono	0.203302349275958	tested, below threshold	FALSE
+eqtl	S04	FUSION	Type_1	0.639762362437119	tested, below threshold	FALSE
+eqtl	S04	FUSION	Type_2a	0.302575474335871	tested, below threshold	FALSE
+eqtl	S04	FUSION	Type_2x	0.129492840078641	tested, below threshold	FALSE
+eqtl	S04	FUSION	Satellite_Cell	0.502667893414271	tested, below threshold	FALSE
+eqtl	S04	FUSION	FAP	0.418198762485221	tested, below threshold	FALSE
+eqtl	S04	FUSION	Smooth_Muscle	0.422383507872025	tested, below threshold	FALSE
+eqtl	S04	FUSION	Endothelial	0.342309323573038	tested, below threshold	FALSE
+eqtl	S04	FUSION	NMJ	0.152055933555282	tested, below threshold	FALSE
+eqtl	S04	FUSION	Macrophage	0.221386764076179	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.PBMC	0.443869016962521	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.B	0.32972339840601	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.CD4_T	0.431665909828925	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.CD8_T	0.632777604307093	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.other_T	0.377539786021152	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.NK	0.806362554246982	colocalized	FALSE
+eqtl	S04	CASCADE	l1.Mono	0.614905555658779	tested, below threshold	FALSE
+eqtl	S04	CASCADE	l1.DC	0.225008413729225	tested, below threshold	FALSE
+caqtl	S04	CIMA	Transitional_B_MME		no data	FALSE
+caqtl	S04	CIMA	Bn_TCL1A		no data	FALSE
+caqtl	S04	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+caqtl	S04	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+caqtl	S04	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+caqtl	S04	CIMA	Switched_Bm_IGHE		no data	FALSE
+caqtl	S04	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+caqtl	S04	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+caqtl	S04	CIMA	Plasma_IGHA1		no data	FALSE
+caqtl	S04	CIMA	CD4_Tn_CCR7		no data	FALSE
+caqtl	S04	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+caqtl	S04	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+caqtl	S04	CIMA	CD4_Th_LMNA		no data	FALSE
+caqtl	S04	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+caqtl	S04	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+caqtl	S04	CIMA	CD4_Th17-like_RORC		no data	FALSE
+caqtl	S04	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+caqtl	S04	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+caqtl	S04	CIMA	CD4_CTL_GZMH		no data	FALSE
+caqtl	S04	CIMA	CD4_Treg_FOXP3		no data	FALSE
+caqtl	S04	CIMA	CD4_Treg_FCRL3		no data	FALSE
+caqtl	S04	CIMA	CD4_Tr1_IL10		no data	FALSE
+caqtl	S04	CIMA	CD8_Tn_CCR7		no data	FALSE
+caqtl	S04	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+caqtl	S04	CIMA	CD8_CTL_GZMB		no data	FALSE
+caqtl	S04	CIMA	MAIT_SLC4A10		no data	FALSE
+caqtl	S04	CIMA	gdT2_GZMH		no data	FALSE
+caqtl	S04	CIMA	gdT2_IL12RB2		no data	FALSE
+caqtl	S04	CIMA	NKT_NCR1		no data	FALSE
+caqtl	S04	CIMA	Proliferative_T_MKI67		no data	FALSE
+caqtl	S04	CIMA	NK_bright_XCL1		no data	FALSE
+caqtl	S04	CIMA	Transitional_NK_GZMK		no data	FALSE
+caqtl	S04	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+caqtl	S04	CIMA	cMono_CD14		no data	FALSE
+caqtl	S04	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S04	CIMA	cMono_IFI44L		no data	FALSE
+caqtl	S04	CIMA	intMono_GFRA2		no data	FALSE
+caqtl	S04	CIMA	ncMono_FCGR3A		no data	FALSE
+caqtl	S04	CIMA	ncMono_C1QA		no data	FALSE
+caqtl	S04	CIMA	DC2_CD1C		no data	FALSE
+caqtl	S04	CIMA	pDC_IRF4		no data	FALSE
+caqtl	S04	CIMA	MK_GP9		no data	FALSE
+caqtl	S04	FUSION	Type_1	0.89063611468811	colocalized	FALSE
+caqtl	S04	FUSION	Type_2a	0.931803512370232	colocalized	FALSE
+caqtl	S04	FUSION	Type_2x	0.954744913745071	colocalized	FALSE
+caqtl	S04	FUSION	Satellite_Cell	0.630926166374659	tested, below threshold	FALSE
+caqtl	S04	FUSION	FAP	0.611498772716916	tested, below threshold	FALSE
+caqtl	S04	FUSION	Adipocyte	0.846884182940901	colocalized	FALSE
+caqtl	S04	FUSION	Smooth_Muscle	0.305512942754634	tested, below threshold	FALSE
+caqtl	S04	FUSION	Endothelial	0.840762305831849	colocalized	FALSE
+caqtl	S04	FUSION	NMJ	0.515124870091081	tested, below threshold	FALSE
+caqtl	S04	FUSION	Neuronal	0.320561375220918	tested, below threshold	FALSE
+caqtl	S04	FUSION	Macrophage	0.425743170361261	tested, below threshold	FALSE
+caqtl	S04	FUSION	T_cell	0.276396125481683	tested, below threshold	FALSE
+caqtl	S04	CASCADE	l1.PBMC	0.990313442190319	colocalized	FALSE
+caqtl	S04	CASCADE	l1.B	0.986651657027897	colocalized	FALSE
+caqtl	S04	CASCADE	l1.CD4_T	0.995336815791031	colocalized	FALSE
+caqtl	S04	CASCADE	l1.CD8_T	0.985495961343943	colocalized	FALSE
+caqtl	S04	CASCADE	l1.other_T	0.98228578753199	colocalized	FALSE
+caqtl	S04	CASCADE	l1.NK	0.997974817602704	colocalized	FALSE
+caqtl	S04	CASCADE	l1.Mono	0.983460218066246	colocalized	FALSE
+caqtl	S04	CASCADE	l1.DC	0.98758543042681	colocalized	FALSE
+target	S05	FUSION	Type_1		no colocalization	FALSE
+target	S05	FUSION	Type_2a		no colocalization	FALSE
+target	S05	FUSION	Type_2x		no colocalization	FALSE
+target	S05	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S05	FUSION	FAP		no colocalization	FALSE
+target	S05	FUSION	Adipocyte		no colocalization	FALSE
+target	S05	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S05	FUSION	Endothelial		no colocalization	FALSE
+target	S05	FUSION	NMJ		no colocalization	FALSE
+target	S05	FUSION	Neuronal		no colocalization	FALSE
+target	S05	FUSION	Macrophage		no colocalization	FALSE
+target	S05	FUSION	T_cell		no colocalization	FALSE
+target	S05	CASCADE	l1.PBMC		no data	FALSE
+target	S05	CASCADE	l1.B		no data	FALSE
+target	S05	CASCADE	l1.CD4_T		no data	FALSE
+target	S05	CASCADE	l1.CD8_T		no data	FALSE
+target	S05	CASCADE	l1.other_T		no data	FALSE
+target	S05	CASCADE	l1.NK		no data	FALSE
+target	S05	CASCADE	l1.Mono		no data	FALSE
+target	S05	CASCADE	l1.DC		no data	FALSE
+eqtl	S05	CIMA	Transitional_B_MME		no data	FALSE
+eqtl	S05	CIMA	Bn_TCL1A	0.0058196001868109	tested, below threshold	FALSE
+eqtl	S05	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S05	CIMA	Bn_IL6		no data	FALSE
+eqtl	S05	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+eqtl	S05	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S05	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+eqtl	S05	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+eqtl	S05	CIMA	Switched_Bm_IGHE		no data	FALSE
+eqtl	S05	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+eqtl	S05	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+eqtl	S05	CIMA	Plasmablast_MKI67		no data	FALSE
+eqtl	S05	CIMA	Plasma_IGHA1		no data	FALSE
+eqtl	S05	CIMA	Plasma_IGHG1		no data	FALSE
+eqtl	S05	CIMA	CD4_Tn_CCR7		no data	FALSE
+eqtl	S05	CIMA	CD4_Tn_CXCR5		no data	FALSE
+eqtl	S05	CIMA	CD4_Tn_LIMS1		no data	FALSE
+eqtl	S05	CIMA	CD4_Tn_SOX4		no data	FALSE
+eqtl	S05	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+eqtl	S05	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+eqtl	S05	CIMA	CD4_Th_CCR4		no data	FALSE
+eqtl	S05	CIMA	CD4_Th_CR1		no data	FALSE
+eqtl	S05	CIMA	CD4_Th_LMNA		no data	FALSE
+eqtl	S05	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+eqtl	S05	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+eqtl	S05	CIMA	CD4_Th17-like_RORC		no data	FALSE
+eqtl	S05	CIMA	CD4_Th22-like_CCR10		no data	FALSE
+eqtl	S05	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+eqtl	S05	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+eqtl	S05	CIMA	CD4_CTL_GZMH		no data	FALSE
+eqtl	S05	CIMA	CD4_Treg_FOXP3		no data	FALSE
+eqtl	S05	CIMA	CD4_Treg_FCRL3		no data	FALSE
+eqtl	S05	CIMA	CD4_Tr1_IL10		no data	FALSE
+eqtl	S05	CIMA	CD8_Tn_CCR7		no data	FALSE
+eqtl	S05	CIMA	CD8_Tn_SOX4		no data	FALSE
+eqtl	S05	CIMA	CD8_Tcm_IFI44L		no data	FALSE
+eqtl	S05	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+eqtl	S05	CIMA	CD8_CTL_GZMK		no data	FALSE
+eqtl	S05	CIMA	CD8_CTL_GZMB		no data	FALSE
+eqtl	S05	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S05	CIMA	MAIT_SLC4A10		no data	FALSE
+eqtl	S05	CIMA	gdT1_TRDV1		no data	FALSE
+eqtl	S05	CIMA	gdT2_GZMK		no data	FALSE
+eqtl	S05	CIMA	gdT2_GZMH		no data	FALSE
+eqtl	S05	CIMA	gdT2_IL12RB2		no data	FALSE
+eqtl	S05	CIMA	NKT_NCR1		no data	FALSE
+eqtl	S05	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S05	CIMA	Immature_T_CABP4		no data	FALSE
+eqtl	S05	CIMA	Proliferative_T_MKI67		no data	FALSE
+eqtl	S05	CIMA	NK_bright_XCL1		no data	FALSE
+eqtl	S05	CIMA	Transitional_NK_GZMK		no data	FALSE
+eqtl	S05	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+eqtl	S05	CIMA	Terminal_NK_dim_CD160neg		no data	FALSE
+eqtl	S05	CIMA	Proliferative_NK_MKI67		no data	FALSE
+eqtl	S05	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S05	CIMA	cMono_CD14		no data	FALSE
+eqtl	S05	CIMA	cMono_IL1B		no data	FALSE
+eqtl	S05	CIMA	cMono_IFI44L		no data	FALSE
+eqtl	S05	CIMA	cMono_CXCL10		no data	FALSE
+eqtl	S05	CIMA	intMono_GFRA2		no data	FALSE
+eqtl	S05	CIMA	ncMono_FCGR3A		no data	FALSE
+eqtl	S05	CIMA	ncMono_C1QA		no data	FALSE
+eqtl	S05	CIMA	ncMono_IFIT1		no data	FALSE
+eqtl	S05	CIMA	DC1_CLEC9A		no data	FALSE
+eqtl	S05	CIMA	DC2_CD1C		no data	FALSE
+eqtl	S05	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S05	CIMA	pDC_IRF4		no data	FALSE
+eqtl	S05	CIMA	HSPC_CD34		no data	FALSE
+eqtl	S05	CIMA	MK_GP9		no data	FALSE
+eqtl	S05	OneK1K	B_naive	0.0429849822268051	tested, below threshold	FALSE
+eqtl	S05	OneK1K	B_intermediate	0.0063372995253401	tested, below threshold	FALSE
+eqtl	S05	OneK1K	B_memory	0.0108406756533848	tested, below threshold	FALSE
+eqtl	S05	OneK1K	CD4_Naive	0.0195098948395055	tested, below threshold	FALSE
+eqtl	S05	OneK1K	CD4_TCM	0.0117042572267035	tested, below threshold	FALSE
+eqtl	S05	OneK1K	CD4_TEM	0.0085839792384345	tested, below threshold	FALSE
+eqtl	S05	OneK1K	CD4_CTL		no data	FALSE
+eqtl	S05	OneK1K	Treg		no data	FALSE
+eqtl	S05	OneK1K	CD8_Naive	0.008731350327491	tested, below threshold	FALSE
+eqtl	S05	OneK1K	CD8_TCM		no data	FALSE
+eqtl	S05	OneK1K	CD8_TEM	0.0092411690966896	tested, below threshold	FALSE
+eqtl	S05	OneK1K	MAIT		no data	FALSE
+eqtl	S05	OneK1K	gdT		no data	FALSE
+eqtl	S05	OneK1K	NK	0.0082667596041483	tested, below threshold	FALSE
+eqtl	S05	OneK1K	NK_CD56bright		no data	FALSE
+eqtl	S05	OneK1K	CD14_Mono	0.0129963194869738	tested, below threshold	FALSE
+eqtl	S05	OneK1K	CD16_Mono		no data	FALSE
+eqtl	S05	FUSION	Type_1	0.0440058817154311	tested, below threshold	FALSE
+eqtl	S05	FUSION	Type_2a	0.0631015883673477	tested, below threshold	FALSE
+eqtl	S05	FUSION	Type_2x	0.0173359749007039	tested, below threshold	FALSE
+eqtl	S05	FUSION	Satellite_Cell	0.0143072201092612	tested, below threshold	FALSE
+eqtl	S05	FUSION	FAP	0.0101033925436948	tested, below threshold	FALSE
+eqtl	S05	FUSION	Smooth_Muscle	0.0127276385782005	tested, below threshold	FALSE
+eqtl	S05	FUSION	Endothelial	0.0113765867270614	tested, below threshold	FALSE
+eqtl	S05	FUSION	NMJ	0.0102972091822942	tested, below threshold	FALSE
+eqtl	S05	FUSION	Macrophage		no data	FALSE
+eqtl	S05	CASCADE	l1.PBMC	0.0091754948287045	tested, below threshold	FALSE
+eqtl	S05	CASCADE	l1.B	0.0134758242977175	tested, below threshold	FALSE
+eqtl	S05	CASCADE	l1.CD4_T	0.0075951950636834	tested, below threshold	FALSE
+eqtl	S05	CASCADE	l1.CD8_T	0.0088869997945383	tested, below threshold	FALSE
+eqtl	S05	CASCADE	l1.other_T		no data	FALSE
+eqtl	S05	CASCADE	l1.NK	0.0116694552698307	tested, below threshold	FALSE
+eqtl	S05	CASCADE	l1.Mono	0.0118399774365393	tested, below threshold	FALSE
+eqtl	S05	CASCADE	l1.DC		no data	FALSE
+caqtl	S05	CIMA	Transitional_B_MME		no data	FALSE
+caqtl	S05	CIMA	Bn_TCL1A	0.0153488582569308	tested, below threshold	FALSE
+caqtl	S05	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+caqtl	S05	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+caqtl	S05	CIMA	Switched_Bm_IGHDneg	0.005845965305452	tested, below threshold	FALSE
+caqtl	S05	CIMA	Switched_Bm_IGHE		no data	FALSE
+caqtl	S05	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+caqtl	S05	CIMA	Atypical_Bm_ITGAX	0.0061741043501367	tested, below threshold	FALSE
+caqtl	S05	CIMA	Plasma_IGHA1		no data	FALSE
+caqtl	S05	CIMA	CD4_Tn_CCR7		no data	FALSE
+caqtl	S05	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+caqtl	S05	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+caqtl	S05	CIMA	CD4_Th_LMNA		no data	FALSE
+caqtl	S05	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+caqtl	S05	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+caqtl	S05	CIMA	CD4_Th17-like_RORC		no data	FALSE
+caqtl	S05	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+caqtl	S05	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+caqtl	S05	CIMA	CD4_CTL_GZMH		no data	FALSE
+caqtl	S05	CIMA	CD4_Treg_FOXP3		no data	FALSE
+caqtl	S05	CIMA	CD4_Treg_FCRL3		no data	FALSE
+caqtl	S05	CIMA	CD4_Tr1_IL10		no data	FALSE
+caqtl	S05	CIMA	CD8_Tn_CCR7		no data	FALSE
+caqtl	S05	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+caqtl	S05	CIMA	CD8_CTL_GZMB		no data	FALSE
+caqtl	S05	CIMA	MAIT_SLC4A10		no data	FALSE
+caqtl	S05	CIMA	gdT2_GZMH		no data	FALSE
+caqtl	S05	CIMA	gdT2_IL12RB2		no data	FALSE
+caqtl	S05	CIMA	NKT_NCR1	0.0050053161958846	tested, below threshold	FALSE
+caqtl	S05	CIMA	Proliferative_T_MKI67		no data	FALSE
+caqtl	S05	CIMA	NK_bright_XCL1		no data	FALSE
+caqtl	S05	CIMA	Transitional_NK_GZMK		no data	FALSE
+caqtl	S05	CIMA	Mature_NK_dim_FCGR3A	0.0062279448117735	tested, below threshold	FALSE
+caqtl	S05	CIMA	cMono_CD14	0.0053992275536009	tested, below threshold	FALSE
+caqtl	S05	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S05	CIMA	cMono_IFI44L		no data	FALSE
+caqtl	S05	CIMA	intMono_GFRA2		no data	FALSE
+caqtl	S05	CIMA	ncMono_FCGR3A	0.0060427247969008	tested, below threshold	FALSE
+caqtl	S05	CIMA	ncMono_C1QA		no data	FALSE
+caqtl	S05	CIMA	DC2_CD1C	0.0106126882835364	tested, below threshold	FALSE
+caqtl	S05	CIMA	pDC_IRF4	0.0064351016218836	tested, below threshold	FALSE
+caqtl	S05	CIMA	MK_GP9		no data	FALSE
+caqtl	S05	FUSION	Type_1	0.444771673669959	tested, below threshold	FALSE
+caqtl	S05	FUSION	Type_2a	0.120162901120167	tested, below threshold	FALSE
+caqtl	S05	FUSION	Type_2x	0.0904200002633452	tested, below threshold	FALSE
+caqtl	S05	FUSION	Satellite_Cell	0.0224952476489905	tested, below threshold	FALSE
+caqtl	S05	FUSION	FAP	0.0368646635456649	tested, below threshold	FALSE
+caqtl	S05	FUSION	Adipocyte	0.0701257627672917	tested, below threshold	FALSE
+caqtl	S05	FUSION	Smooth_Muscle	0.0246256044301896	tested, below threshold	FALSE
+caqtl	S05	FUSION	Endothelial	0.0305461582297163	tested, below threshold	FALSE
+caqtl	S05	FUSION	NMJ	0.0215386960034411	tested, below threshold	FALSE
+caqtl	S05	FUSION	Neuronal	0.013439381709616	tested, below threshold	FALSE
+caqtl	S05	FUSION	Macrophage	0.0148051542291097	tested, below threshold	FALSE
+caqtl	S05	FUSION	T_cell	0.0171197466692978	tested, below threshold	FALSE
+caqtl	S05	CASCADE	l1.PBMC		no data	FALSE
+caqtl	S05	CASCADE	l1.B		no data	FALSE
+caqtl	S05	CASCADE	l1.CD4_T		no data	FALSE
+caqtl	S05	CASCADE	l1.CD8_T		no data	FALSE
+caqtl	S05	CASCADE	l1.other_T		no data	FALSE
+caqtl	S05	CASCADE	l1.NK		no data	FALSE
+caqtl	S05	CASCADE	l1.Mono		no data	FALSE
+caqtl	S05	CASCADE	l1.DC		no data	FALSE
+target	S06	FUSION	Type_1		no colocalization	FALSE
+target	S06	FUSION	Type_2a		target with a functional link	FALSE
+target	S06	FUSION	Type_2x		no colocalization	FALSE
+target	S06	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S06	FUSION	FAP		no colocalization	FALSE
+target	S06	FUSION	Adipocyte		no colocalization	FALSE
+target	S06	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S06	FUSION	Endothelial		no colocalization	FALSE
+target	S06	FUSION	NMJ		no colocalization	FALSE
+target	S06	FUSION	Neuronal		no colocalization	FALSE
+target	S06	FUSION	Macrophage		no colocalization	FALSE
+target	S06	FUSION	T_cell		no colocalization	FALSE
+target	S06	CASCADE	l1.PBMC		target with a functional link	FALSE
+target	S06	CASCADE	l1.B		no colocalization	FALSE
+target	S06	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S06	CASCADE	l1.CD8_T		target search not possible	FALSE
+target	S06	CASCADE	l1.other_T		no colocalization	FALSE
+target	S06	CASCADE	l1.NK		no colocalization	FALSE
+target	S06	CASCADE	l1.Mono		no colocalization	FALSE
+target	S06	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S06	CIMA	Transitional_B_MME	0.0776200153263166	tested, below threshold	FALSE
+eqtl	S06	CIMA	Bn_TCL1A	0.113776689422292	tested, below threshold	FALSE
+eqtl	S06	CIMA	Bn_IFIT3	0.0534514166782584	tested, below threshold	FALSE
+eqtl	S06	CIMA	Bn_IL6	0.0708151794270889	tested, below threshold	FALSE
+eqtl	S06	CIMA	Unswitched_Bm_CD1C	0.0864661098943533	tested, below threshold	FALSE
+eqtl	S06	CIMA	Unswitched_Bm_IL6	0.0460132594400552	tested, below threshold	FALSE
+eqtl	S06	CIMA	pre-Switched_Bm_JAM3	0.0432676134325887	tested, below threshold	FALSE
+eqtl	S06	CIMA	Switched_Bm_IGHDneg	0.472892406312774	tested, below threshold	FALSE
+eqtl	S06	CIMA	Switched_Bm_IGHE	0.100387791230648	tested, below threshold	FALSE
+eqtl	S06	CIMA	Switched_activated_Bm_CD86	0.05084636138775	tested, below threshold	FALSE
+eqtl	S06	CIMA	Atypical_Bm_ITGAX	0.0397438369584762	tested, below threshold	FALSE
+eqtl	S06	CIMA	Plasmablast_MKI67	0.0608322255003191	tested, below threshold	FALSE
+eqtl	S06	CIMA	Plasma_IGHA1	0.0566486664680789	tested, below threshold	FALSE
+eqtl	S06	CIMA	Plasma_IGHG1	0.108284629803202	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tn_CCR7	0.11051681583841	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tn_CXCR5	0.0586228262089239	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tn_LIMS1	0.0699359008951208	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tn_SOX4	0.146510382632033	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tcm_CXCR5	0.0462316007443983	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tcm_IFI44L	0.098252032279071	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th_CCR4	0.0662761903010638	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th_CR1	0.0735061860565806	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th_LMNA	0.111310683581224	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th_TNFRSF11A	0.136786008485533	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th1-like_GZMK	0.730095575919986	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th17-like_RORC	0.0432392003466169	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Th22-like_CCR10	0.0366741768879121	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tfh-like_CXCR5	0.176736105411724	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tem_CCR7neg	0.0597173661052423	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_CTL_GZMH	0.0717315058090332	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Treg_FOXP3	0.0778331377094493	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Treg_FCRL3	0.10375909638842	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD4_Tr1_IL10	0.0413170516238776	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_Tn_CCR7	0.0569281384324448	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_Tn_SOX4	0.0804375701053787	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_Tcm_IFI44L	0.0969563361039698	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_Tem_CCR7neg	0.135958091174284	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_CTL_GZMK	0.041369501108798	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_CTL_GZMB	0.0401837863168775	tested, below threshold	FALSE
+eqtl	S06	CIMA	CD8_CTL_IFI44L	0.0759898197490179	tested, below threshold	FALSE
+eqtl	S06	CIMA	MAIT_SLC4A10	0.0795304075784901	tested, below threshold	FALSE
+eqtl	S06	CIMA	gdT1_TRDV1	0.0478390755544266	tested, below threshold	FALSE
+eqtl	S06	CIMA	gdT2_GZMK	0.291210557522751	tested, below threshold	FALSE
+eqtl	S06	CIMA	gdT2_GZMH	0.0410382571831105	tested, below threshold	FALSE
+eqtl	S06	CIMA	gdT2_IL12RB2	0.0750345282878023	tested, below threshold	FALSE
+eqtl	S06	CIMA	NKT_NCR1	0.0861487169560952	tested, below threshold	FALSE
+eqtl	S06	CIMA	NKT_IFNG	0.0493662138807596	tested, below threshold	FALSE
+eqtl	S06	CIMA	Immature_T_CABP4	0.0639795725578666	tested, below threshold	FALSE
+eqtl	S06	CIMA	Proliferative_T_MKI67	0.0539749393597455	tested, below threshold	FALSE
+eqtl	S06	CIMA	NK_bright_XCL1	0.0392534683712125	tested, below threshold	FALSE
+eqtl	S06	CIMA	Transitional_NK_GZMK	0.0512122020346709	tested, below threshold	FALSE
+eqtl	S06	CIMA	Mature_NK_dim_FCGR3A	0.215356185591556	tested, below threshold	FALSE
+eqtl	S06	CIMA	Terminal_NK_dim_CD160neg	0.0436900514291485	tested, below threshold	FALSE
+eqtl	S06	CIMA	Proliferative_NK_MKI67	0.0589789932695533	tested, below threshold	FALSE
+eqtl	S06	CIMA	ILC2_IL2RA	0.0552835068104865	tested, below threshold	FALSE
+eqtl	S06	CIMA	cMono_CD14	0.0346633440408741	tested, below threshold	FALSE
+eqtl	S06	CIMA	cMono_IL1B	0.0372320432037341	tested, below threshold	FALSE
+eqtl	S06	CIMA	cMono_IFI44L	0.0853933556368882	tested, below threshold	FALSE
+eqtl	S06	CIMA	cMono_CXCL10	0.071089330373875	tested, below threshold	FALSE
+eqtl	S06	CIMA	intMono_GFRA2	0.0377375930127361	tested, below threshold	FALSE
+eqtl	S06	CIMA	ncMono_FCGR3A	0.0650719236582328	tested, below threshold	FALSE
+eqtl	S06	CIMA	ncMono_C1QA	0.0786733441286193	tested, below threshold	FALSE
+eqtl	S06	CIMA	ncMono_IFIT1	0.042845094396447	tested, below threshold	FALSE
+eqtl	S06	CIMA	DC1_CLEC9A	0.0813490723190492	tested, below threshold	FALSE
+eqtl	S06	CIMA	DC2_CD1C	0.113453968309277	tested, below threshold	FALSE
+eqtl	S06	CIMA	DC_CSF2RA	0.0525986788534208	tested, below threshold	FALSE
+eqtl	S06	CIMA	pDC_IRF4	0.0471588510583774	tested, below threshold	FALSE
+eqtl	S06	CIMA	HSPC_CD34	0.0550874922077328	tested, below threshold	FALSE
+eqtl	S06	CIMA	MK_GP9	0.040601390624509	tested, below threshold	FALSE
+eqtl	S06	OneK1K	B_naive	0.0616774586708423	tested, below threshold	FALSE
+eqtl	S06	OneK1K	B_intermediate	0.0760248762297149	tested, below threshold	FALSE
+eqtl	S06	OneK1K	B_memory	0.0309101265272352	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD4_Naive	0.0827125869033917	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD4_TCM	0.114284366410542	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD4_TEM	0.0881577643470237	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD4_CTL	0.0651954521027145	tested, below threshold	FALSE
+eqtl	S06	OneK1K	Treg	0.0351208140349114	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD8_Naive	0.0308851507279275	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD8_TCM	0.0401780103655671	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD8_TEM	0.150757778045053	tested, below threshold	FALSE
+eqtl	S06	OneK1K	MAIT	0.08823323698398	tested, below threshold	FALSE
+eqtl	S06	OneK1K	gdT	0.0427365141353456	tested, below threshold	FALSE
+eqtl	S06	OneK1K	NK	0.147180815531737	tested, below threshold	FALSE
+eqtl	S06	OneK1K	NK_CD56bright	0.0923357024814963	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD14_Mono	0.0761661270278775	tested, below threshold	FALSE
+eqtl	S06	OneK1K	CD16_Mono	0.0564284050907472	tested, below threshold	FALSE
+eqtl	S06	FUSION	Type_1	0.159066701111329	tested, below threshold	FALSE
+eqtl	S06	FUSION	Type_2a	0.0460044444875855	tested, below threshold	FALSE
+eqtl	S06	FUSION	Type_2x	0.154872714895255	tested, below threshold	FALSE
+eqtl	S06	FUSION	Satellite_Cell	0.0837616616596391	tested, below threshold	FALSE
+eqtl	S06	FUSION	FAP	0.0566436657588262	tested, below threshold	FALSE
+eqtl	S06	FUSION	Smooth_Muscle	0.0861948087627933	tested, below threshold	FALSE
+eqtl	S06	FUSION	Endothelial	0.223905991079762	tested, below threshold	FALSE
+eqtl	S06	FUSION	NMJ	0.0745574036350057	tested, below threshold	FALSE
+eqtl	S06	FUSION	Macrophage	0.046272778147049	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.PBMC	0.0825618456604076	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.B	0.21064913481393	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.CD4_T	0.153592725412387	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.CD8_T	0.0446744205487447	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.other_T	0.0265698559444869	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.NK	0.0215746400127698	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.Mono	0.0346221504923041	tested, below threshold	FALSE
+eqtl	S06	CASCADE	l1.DC	0.0286148319879462	tested, below threshold	FALSE
+caqtl	S06	CIMA	Transitional_B_MME	0.0940503165137438	tested, below threshold	FALSE
+caqtl	S06	CIMA	Bn_TCL1A	0.099583208435457	tested, below threshold	FALSE
+caqtl	S06	CIMA	Unswitched_Bm_CD1C	0.258040723472641	tested, below threshold	FALSE
+caqtl	S06	CIMA	pre-Switched_Bm_JAM3	0.242516029125709	tested, below threshold	FALSE
+caqtl	S06	CIMA	Switched_Bm_IGHDneg	0.127090196687509	tested, below threshold	FALSE
+caqtl	S06	CIMA	Switched_Bm_IGHE	0.0495398780044314	tested, below threshold	FALSE
+caqtl	S06	CIMA	Switched_activated_Bm_CD86	0.0593610229323076	tested, below threshold	FALSE
+caqtl	S06	CIMA	Atypical_Bm_ITGAX	0.563112517157019	tested, below threshold	FALSE
+caqtl	S06	CIMA	Plasma_IGHA1	0.0652271621988466	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Tn_CCR7	0.107561495213142	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Tcm_CXCR5	0.109044414870101	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Tcm_IFI44L	0.0657314651759548	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Th_LMNA	0.0997972787831142	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Th_TNFRSF11A	0.094852093017278	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Th1-like_GZMK	0.163272281307421	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Th17-like_RORC	0.0805893229236805	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Tfh-like_CXCR5	0.0754255581495707	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Tem_CCR7neg	0.0530582733867481	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_CTL_GZMH	0.0703936264667092	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Treg_FOXP3	0.11336551007894	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Treg_FCRL3	0.125227984633292	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD4_Tr1_IL10	0.259924263181304	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD8_Tn_CCR7	0.0863772705344956	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD8_Tem_CCR7neg	0.11673868526834	tested, below threshold	FALSE
+caqtl	S06	CIMA	CD8_CTL_GZMB	0.0648386830153326	tested, below threshold	FALSE
+caqtl	S06	CIMA	MAIT_SLC4A10	0.173216231923033	tested, below threshold	FALSE
+caqtl	S06	CIMA	gdT2_GZMH	0.071548020684703	tested, below threshold	FALSE
+caqtl	S06	CIMA	gdT2_IL12RB2	0.0870775325910645	tested, below threshold	FALSE
+caqtl	S06	CIMA	NKT_NCR1	0.120799354435963	tested, below threshold	FALSE
+caqtl	S06	CIMA	Proliferative_T_MKI67	0.0534735728671545	tested, below threshold	FALSE
+caqtl	S06	CIMA	NK_bright_XCL1	0.0570985430478235	tested, below threshold	FALSE
+caqtl	S06	CIMA	Transitional_NK_GZMK	0.104011289529381	tested, below threshold	FALSE
+caqtl	S06	CIMA	Mature_NK_dim_FCGR3A	0.404513425867575	tested, below threshold	FALSE
+caqtl	S06	CIMA	cMono_CD14	0.397673686376704	tested, below threshold	FALSE
+caqtl	S06	CIMA	cMono_IL1B	0.067542223183744	tested, below threshold	FALSE
+caqtl	S06	CIMA	cMono_IFI44L	0.210151635702825	tested, below threshold	FALSE
+caqtl	S06	CIMA	intMono_GFRA2	0.0715955480786858	tested, below threshold	FALSE
+caqtl	S06	CIMA	ncMono_FCGR3A	0.480355250852498	tested, below threshold	FALSE
+caqtl	S06	CIMA	ncMono_C1QA	0.208320763917406	tested, below threshold	FALSE
+caqtl	S06	CIMA	DC2_CD1C	0.317036557460656	tested, below threshold	FALSE
+caqtl	S06	CIMA	pDC_IRF4	0.0764054867757277	tested, below threshold	FALSE
+caqtl	S06	CIMA	MK_GP9	0.059286167160343	tested, below threshold	FALSE
+caqtl	S06	FUSION	Type_1	0.409333701030335	tested, below threshold	FALSE
+caqtl	S06	FUSION	Type_2a	0.906077486452971	colocalized	FALSE
+caqtl	S06	FUSION	Type_2x	0.403595735950523	tested, below threshold	FALSE
+caqtl	S06	FUSION	Satellite_Cell	0.622938859186908	tested, below threshold	FALSE
+caqtl	S06	FUSION	FAP	0.285699307816972	tested, below threshold	FALSE
+caqtl	S06	FUSION	Adipocyte	0.490037020960874	tested, below threshold	FALSE
+caqtl	S06	FUSION	Smooth_Muscle	0.201967080420057	tested, below threshold	FALSE
+caqtl	S06	FUSION	Endothelial	0.378916544337069	tested, below threshold	FALSE
+caqtl	S06	FUSION	NMJ	0.323314495249942	tested, below threshold	FALSE
+caqtl	S06	FUSION	Neuronal	0.350156618071322	tested, below threshold	FALSE
+caqtl	S06	FUSION	Macrophage	0.160080744516782	tested, below threshold	FALSE
+caqtl	S06	FUSION	T_cell	0.128231610891861	tested, below threshold	FALSE
+caqtl	S06	CASCADE	l1.PBMC	0.827230070278312	colocalized	FALSE
+caqtl	S06	CASCADE	l1.B	0.125183590229703	tested, below threshold	FALSE
+caqtl	S06	CASCADE	l1.CD4_T	0.791016104486935	tested, below threshold	FALSE
+caqtl	S06	CASCADE	l1.CD8_T	0.812049476120293	colocalized	FALSE
+caqtl	S06	CASCADE	l1.other_T	0.106610017898472	tested, below threshold	FALSE
+caqtl	S06	CASCADE	l1.NK	0.0952702668580888	tested, below threshold	FALSE
+caqtl	S06	CASCADE	l1.Mono	0.236665977456848	tested, below threshold	FALSE
+caqtl	S06	CASCADE	l1.DC	0.184421304369228	tested, below threshold	FALSE
+target	S07	FUSION	Type_1		no colocalization	FALSE
+target	S07	FUSION	Type_2a		no colocalization	FALSE
+target	S07	FUSION	Type_2x		no colocalization	FALSE
+target	S07	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S07	FUSION	FAP		no colocalization	FALSE
+target	S07	FUSION	Adipocyte		no colocalization	FALSE
+target	S07	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S07	FUSION	Endothelial		no colocalization	FALSE
+target	S07	FUSION	NMJ		no colocalization	FALSE
+target	S07	FUSION	Neuronal		no colocalization	FALSE
+target	S07	FUSION	Macrophage		no colocalization	FALSE
+target	S07	FUSION	T_cell		no colocalization	FALSE
+target	S07	CASCADE	l1.PBMC		no colocalization	FALSE
+target	S07	CASCADE	l1.B		no colocalization	FALSE
+target	S07	CASCADE	l1.CD4_T		target by promoter proximity only	FALSE
+target	S07	CASCADE	l1.CD8_T		no colocalization	FALSE
+target	S07	CASCADE	l1.other_T		no colocalization	FALSE
+target	S07	CASCADE	l1.NK		no colocalization	FALSE
+target	S07	CASCADE	l1.Mono		no colocalization	FALSE
+target	S07	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S07	CIMA	Transitional_B_MME	0.0664143539891997	tested, below threshold	FALSE
+eqtl	S07	CIMA	Bn_TCL1A	0.0365813301869396	tested, below threshold	FALSE
+eqtl	S07	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S07	CIMA	Bn_IL6	0.0307507683082015	tested, below threshold	FALSE
+eqtl	S07	CIMA	Unswitched_Bm_CD1C	0.0593872706571572	tested, below threshold	FALSE
+eqtl	S07	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S07	CIMA	pre-Switched_Bm_JAM3	0.0494855734010386	tested, below threshold	FALSE
+eqtl	S07	CIMA	Switched_Bm_IGHDneg	0.095116978710413	tested, below threshold	FALSE
+eqtl	S07	CIMA	Switched_Bm_IGHE	0.0644086657985618	tested, below threshold	FALSE
+eqtl	S07	CIMA	Switched_activated_Bm_CD86	0.0388011061581061	tested, below threshold	FALSE
+eqtl	S07	CIMA	Atypical_Bm_ITGAX	0.0407873615651718	tested, below threshold	FALSE
+eqtl	S07	CIMA	Plasmablast_MKI67	0.0810102746706423	tested, below threshold	FALSE
+eqtl	S07	CIMA	Plasma_IGHA1	0.0996349057230951	tested, below threshold	FALSE
+eqtl	S07	CIMA	Plasma_IGHG1	0.0824989737607261	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tn_CCR7	0.0469554876732471	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tn_CXCR5	0.0478612063407701	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tn_LIMS1	0.0645171025278331	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tn_SOX4	0.0345642732266024	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tcm_CXCR5	0.100336964221542	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tcm_IFI44L	0.054579635832696	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th_CCR4	0.0317019298725037	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th_CR1	0.0364647726007016	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th_LMNA	0.0719313090175909	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th_TNFRSF11A	0.0653621234164048	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th1-like_GZMK	0.331263952902906	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th17-like_RORC	0.162253724449428	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Th22-like_CCR10	0.0424027957104626	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tfh-like_CXCR5	0.253847623554924	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tem_CCR7neg	0.396494328888414	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_CTL_GZMH	0.109441277728767	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Treg_FOXP3	0.0537581082770959	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Treg_FCRL3	0.03903940175393	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD4_Tr1_IL10	0.0584458283312455	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_Tn_CCR7	0.08870816412852	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_Tn_SOX4	0.0481574897002408	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_Tcm_IFI44L	0.0629277512216759	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_Tem_CCR7neg	0.151920662823951	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_CTL_GZMK	0.358111777794972	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_CTL_GZMB	0.0410216881627788	tested, below threshold	FALSE
+eqtl	S07	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S07	CIMA	MAIT_SLC4A10	0.140738327537121	tested, below threshold	FALSE
+eqtl	S07	CIMA	gdT1_TRDV1	0.0453200434496624	tested, below threshold	FALSE
+eqtl	S07	CIMA	gdT2_GZMK	0.0576150703194988	tested, below threshold	FALSE
+eqtl	S07	CIMA	gdT2_GZMH	0.0760428175536212	tested, below threshold	FALSE
+eqtl	S07	CIMA	gdT2_IL12RB2	0.0432661874908594	tested, below threshold	FALSE
+eqtl	S07	CIMA	NKT_NCR1	0.0955383880631522	tested, below threshold	FALSE
+eqtl	S07	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S07	CIMA	Immature_T_CABP4	0.0586858743971547	tested, below threshold	FALSE
+eqtl	S07	CIMA	Proliferative_T_MKI67	0.0780200484448442	tested, below threshold	FALSE
+eqtl	S07	CIMA	NK_bright_XCL1	0.0397146276087413	tested, below threshold	FALSE
+eqtl	S07	CIMA	Transitional_NK_GZMK	0.0886811319565719	tested, below threshold	FALSE
+eqtl	S07	CIMA	Mature_NK_dim_FCGR3A	0.0369242198499882	tested, below threshold	FALSE
+eqtl	S07	CIMA	Terminal_NK_dim_CD160neg	0.0542168384744262	tested, below threshold	FALSE
+eqtl	S07	CIMA	Proliferative_NK_MKI67	0.0524314204074371	tested, below threshold	FALSE
+eqtl	S07	CIMA	ILC2_IL2RA	0.0351161763484412	tested, below threshold	FALSE
+eqtl	S07	CIMA	cMono_CD14	0.050412001183066	tested, below threshold	FALSE
+eqtl	S07	CIMA	cMono_IL1B	0.0324390018649329	tested, below threshold	FALSE
+eqtl	S07	CIMA	cMono_IFI44L	0.0705589658152007	tested, below threshold	FALSE
+eqtl	S07	CIMA	cMono_CXCL10	0.0330652418444176	tested, below threshold	FALSE
+eqtl	S07	CIMA	intMono_GFRA2	0.0813595294127813	tested, below threshold	FALSE
+eqtl	S07	CIMA	ncMono_FCGR3A	0.134026974662071	tested, below threshold	FALSE
+eqtl	S07	CIMA	ncMono_C1QA	0.108493101164637	tested, below threshold	FALSE
+eqtl	S07	CIMA	ncMono_IFIT1	0.057406971181013	tested, below threshold	FALSE
+eqtl	S07	CIMA	DC1_CLEC9A	0.051198406291933	tested, below threshold	FALSE
+eqtl	S07	CIMA	DC2_CD1C	0.0647699380604844	tested, below threshold	FALSE
+eqtl	S07	CIMA	DC_CSF2RA	0.0557857272735056	tested, below threshold	FALSE
+eqtl	S07	CIMA	pDC_IRF4	0.035327792109109	tested, below threshold	FALSE
+eqtl	S07	CIMA	HSPC_CD34	0.0461871251813969	tested, below threshold	FALSE
+eqtl	S07	CIMA	MK_GP9	0.0272610314244539	tested, below threshold	FALSE
+eqtl	S07	OneK1K	B_naive	0.13186388492893	tested, below threshold	FALSE
+eqtl	S07	OneK1K	B_intermediate	0.152089943454436	tested, below threshold	FALSE
+eqtl	S07	OneK1K	B_memory	0.0643059172280158	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD4_Naive	0.101682958464241	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD4_TCM	0.763144881729896	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD4_TEM	0.0531203793858374	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD4_CTL	0.0510230081564737	tested, below threshold	FALSE
+eqtl	S07	OneK1K	Treg	0.0532178532539787	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD8_Naive	0.132274261709393	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD8_TCM	0.190466655342763	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD8_TEM	0.0608485890866027	tested, below threshold	FALSE
+eqtl	S07	OneK1K	MAIT		no data	FALSE
+eqtl	S07	OneK1K	gdT	0.0445784627320992	tested, below threshold	FALSE
+eqtl	S07	OneK1K	NK	0.224506864571705	tested, below threshold	FALSE
+eqtl	S07	OneK1K	NK_CD56bright	0.120293849667009	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD14_Mono	0.155004419600195	tested, below threshold	FALSE
+eqtl	S07	OneK1K	CD16_Mono	0.0572617604539497	tested, below threshold	FALSE
+eqtl	S07	FUSION	Type_1	0.143138666356014	tested, below threshold	FALSE
+eqtl	S07	FUSION	Type_2a	0.0952716728470962	tested, below threshold	FALSE
+eqtl	S07	FUSION	Type_2x	0.0602844729659854	tested, below threshold	FALSE
+eqtl	S07	FUSION	Satellite_Cell	0.0754501390967083	tested, below threshold	FALSE
+eqtl	S07	FUSION	FAP	0.0790008632468661	tested, below threshold	FALSE
+eqtl	S07	FUSION	Smooth_Muscle	0.092981956957463	tested, below threshold	FALSE
+eqtl	S07	FUSION	Endothelial	0.0653302124154735	tested, below threshold	FALSE
+eqtl	S07	FUSION	NMJ	0.0597152810869877	tested, below threshold	FALSE
+eqtl	S07	FUSION	Macrophage	0.0437644456731951	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.PBMC	0.264309577841614	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.B	0.0803023664655042	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.CD4_T	0.189440804151546	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.CD8_T	0.269232484984765	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.other_T	0.0628628237610318	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.NK	0.205316788407416	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.Mono	0.211164935646888	tested, below threshold	FALSE
+eqtl	S07	CASCADE	l1.DC	0.0334333751724609	tested, below threshold	FALSE
+caqtl	S07	CIMA	Transitional_B_MME	0.111072355257384	tested, below threshold	FALSE
+caqtl	S07	CIMA	Bn_TCL1A	0.325253460071838	tested, below threshold	FALSE
+caqtl	S07	CIMA	Unswitched_Bm_CD1C	0.30355203473969	tested, below threshold	FALSE
+caqtl	S07	CIMA	pre-Switched_Bm_JAM3	0.110277369239947	tested, below threshold	FALSE
+caqtl	S07	CIMA	Switched_Bm_IGHDneg	0.104132403810735	tested, below threshold	FALSE
+caqtl	S07	CIMA	Switched_Bm_IGHE	0.0799813256787872	tested, below threshold	FALSE
+caqtl	S07	CIMA	Switched_activated_Bm_CD86	0.0560880956560158	tested, below threshold	FALSE
+caqtl	S07	CIMA	Atypical_Bm_ITGAX	0.0675363964397154	tested, below threshold	FALSE
+caqtl	S07	CIMA	Plasma_IGHA1	0.0498121500199712	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Tn_CCR7	0.242948024483669	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Tcm_CXCR5	0.0542894148454869	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Tcm_IFI44L	0.0667418791005966	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Th_LMNA	0.0777549753360113	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Th_TNFRSF11A	0.0521504838059576	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Th1-like_GZMK	0.158077140725662	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Th17-like_RORC	0.328333517421363	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Tfh-like_CXCR5	0.136167523853061	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Tem_CCR7neg	0.13864783388834	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_CTL_GZMH	0.114757579795932	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Treg_FOXP3	0.0575845269462524	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Treg_FCRL3	0.0411797710193829	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD4_Tr1_IL10	0.0752963080097608	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD8_Tn_CCR7	0.376943358434372	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD8_Tem_CCR7neg	0.181513208179021	tested, below threshold	FALSE
+caqtl	S07	CIMA	CD8_CTL_GZMB	0.279242349061704	tested, below threshold	FALSE
+caqtl	S07	CIMA	MAIT_SLC4A10	0.181067759404496	tested, below threshold	FALSE
+caqtl	S07	CIMA	gdT2_GZMH	0.0568848492469333	tested, below threshold	FALSE
+caqtl	S07	CIMA	gdT2_IL12RB2	0.148871591680539	tested, below threshold	FALSE
+caqtl	S07	CIMA	NKT_NCR1	0.22489095113212	tested, below threshold	FALSE
+caqtl	S07	CIMA	Proliferative_T_MKI67	0.054246826326387	tested, below threshold	FALSE
+caqtl	S07	CIMA	NK_bright_XCL1	0.0348626229960376	tested, below threshold	FALSE
+caqtl	S07	CIMA	Transitional_NK_GZMK	0.128823738693889	tested, below threshold	FALSE
+caqtl	S07	CIMA	Mature_NK_dim_FCGR3A	0.141393976399606	tested, below threshold	FALSE
+caqtl	S07	CIMA	cMono_CD14	0.279235904650996	tested, below threshold	FALSE
+caqtl	S07	CIMA	cMono_IL1B	0.0486243278962009	tested, below threshold	FALSE
+caqtl	S07	CIMA	cMono_IFI44L	0.0639320955756661	tested, below threshold	FALSE
+caqtl	S07	CIMA	intMono_GFRA2	0.22073210916257	tested, below threshold	FALSE
+caqtl	S07	CIMA	ncMono_FCGR3A	0.233085280901288	tested, below threshold	FALSE
+caqtl	S07	CIMA	ncMono_C1QA	0.152635248076655	tested, below threshold	FALSE
+caqtl	S07	CIMA	DC2_CD1C	0.0828561074366087	tested, below threshold	FALSE
+caqtl	S07	CIMA	pDC_IRF4	0.0775214759014875	tested, below threshold	FALSE
+caqtl	S07	CIMA	MK_GP9	0.0399576796025235	tested, below threshold	FALSE
+caqtl	S07	FUSION	Type_1	0.232655723708543	tested, below threshold	FALSE
+caqtl	S07	FUSION	Type_2a	0.770790786840666	tested, below threshold	FALSE
+caqtl	S07	FUSION	Type_2x	0.342484224032281	tested, below threshold	FALSE
+caqtl	S07	FUSION	Satellite_Cell	0.240938077267088	tested, below threshold	FALSE
+caqtl	S07	FUSION	FAP	0.473796180073411	tested, below threshold	FALSE
+caqtl	S07	FUSION	Adipocyte	0.0986880459754001	tested, below threshold	FALSE
+caqtl	S07	FUSION	Smooth_Muscle	0.216246942725085	tested, below threshold	FALSE
+caqtl	S07	FUSION	Endothelial	0.602395774563725	tested, below threshold	FALSE
+caqtl	S07	FUSION	NMJ	0.112963377038192	tested, below threshold	FALSE
+caqtl	S07	FUSION	Neuronal	0.0955520294652773	tested, below threshold	FALSE
+caqtl	S07	FUSION	Macrophage	0.0954833257460646	tested, below threshold	FALSE
+caqtl	S07	FUSION	T_cell	0.241270727343442	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.PBMC	0.561991141549172	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.B	0.594754149347394	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.CD4_T	0.93481770715034	colocalized	FALSE
+caqtl	S07	CASCADE	l1.CD8_T	0.285635499097906	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.other_T	0.238733875142309	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.NK	0.254133047173759	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.Mono	0.642372812952129	tested, below threshold	FALSE
+caqtl	S07	CASCADE	l1.DC	0.5901637592852	tested, below threshold	FALSE
+target	S08	FUSION	Type_1		no colocalization	FALSE
+target	S08	FUSION	Type_2a		no colocalization	FALSE
+target	S08	FUSION	Type_2x		no colocalization	FALSE
+target	S08	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S08	FUSION	FAP		no colocalization	FALSE
+target	S08	FUSION	Adipocyte		no colocalization	FALSE
+target	S08	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S08	FUSION	Endothelial		no colocalization	FALSE
+target	S08	FUSION	NMJ		no colocalization	FALSE
+target	S08	FUSION	Neuronal		no colocalization	FALSE
+target	S08	FUSION	Macrophage		no colocalization	FALSE
+target	S08	FUSION	T_cell		no colocalization	FALSE
+target	S08	CASCADE	l1.PBMC		target search not possible	FALSE
+target	S08	CASCADE	l1.B		no colocalization	FALSE
+target	S08	CASCADE	l1.CD4_T		target search not possible	FALSE
+target	S08	CASCADE	l1.CD8_T		target search not possible	FALSE
+target	S08	CASCADE	l1.other_T		no colocalization	FALSE
+target	S08	CASCADE	l1.NK		target search not possible	FALSE
+target	S08	CASCADE	l1.Mono		no colocalization	FALSE
+target	S08	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S08	CIMA	Transitional_B_MME	0.233252017875981	tested, below threshold	FALSE
+eqtl	S08	CIMA	Bn_TCL1A	0.161598171282727	tested, below threshold	FALSE
+eqtl	S08	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S08	CIMA	Bn_IL6	0.115355351780857	tested, below threshold	FALSE
+eqtl	S08	CIMA	Unswitched_Bm_CD1C	0.0927057297006864	tested, below threshold	FALSE
+eqtl	S08	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S08	CIMA	pre-Switched_Bm_JAM3	0.0512221118210148	tested, below threshold	FALSE
+eqtl	S08	CIMA	Switched_Bm_IGHDneg	0.0642542887598592	tested, below threshold	FALSE
+eqtl	S08	CIMA	Switched_Bm_IGHE	0.0457779745845202	tested, below threshold	FALSE
+eqtl	S08	CIMA	Switched_activated_Bm_CD86	0.284575280292315	tested, below threshold	FALSE
+eqtl	S08	CIMA	Atypical_Bm_ITGAX	0.050420240048166	tested, below threshold	FALSE
+eqtl	S08	CIMA	Plasmablast_MKI67	0.0732462889819326	tested, below threshold	FALSE
+eqtl	S08	CIMA	Plasma_IGHA1	0.0341625665028625	tested, below threshold	FALSE
+eqtl	S08	CIMA	Plasma_IGHG1	0.0715068055800815	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tn_CCR7	0.082846940788848	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tn_CXCR5	0.0803281394776773	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tn_LIMS1	0.0360197358311177	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tn_SOX4	0.107676900461372	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tcm_CXCR5	0.0697804739704648	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tcm_IFI44L	0.0500844438462153	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th_CCR4	0.0488117212819752	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th_CR1	0.0376139255417675	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th_LMNA	0.0776305759093888	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th_TNFRSF11A	0.102456521063217	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th1-like_GZMK	0.163028947909565	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th17-like_RORC	0.148835941359146	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Th22-like_CCR10	0.07895643672221	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tfh-like_CXCR5	0.0868953020947995	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tem_CCR7neg	0.280316732938034	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_CTL_GZMH	0.198018124231498	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Treg_FOXP3	0.0483146759359285	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Treg_FCRL3	0.051879625984542	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD4_Tr1_IL10	0.0619561771918482	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_Tn_CCR7	0.098242518430335	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_Tn_SOX4	0.0648827691166128	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_Tcm_IFI44L	0.0473999925277191	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_Tem_CCR7neg	0.110650520454776	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_CTL_GZMK	0.0427292078806836	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_CTL_GZMB	0.103300628496277	tested, below threshold	FALSE
+eqtl	S08	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S08	CIMA	MAIT_SLC4A10	0.0998137397568683	tested, below threshold	FALSE
+eqtl	S08	CIMA	gdT1_TRDV1	0.0382662022011701	tested, below threshold	FALSE
+eqtl	S08	CIMA	gdT2_GZMK	0.0539225681314011	tested, below threshold	FALSE
+eqtl	S08	CIMA	gdT2_GZMH	0.0413704624826019	tested, below threshold	FALSE
+eqtl	S08	CIMA	gdT2_IL12RB2	0.24213611937303	tested, below threshold	FALSE
+eqtl	S08	CIMA	NKT_NCR1	0.0827681575614266	tested, below threshold	FALSE
+eqtl	S08	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S08	CIMA	Immature_T_CABP4	0.0401518537217197	tested, below threshold	FALSE
+eqtl	S08	CIMA	Proliferative_T_MKI67	0.0436475768394738	tested, below threshold	FALSE
+eqtl	S08	CIMA	NK_bright_XCL1	0.0398479719552393	tested, below threshold	FALSE
+eqtl	S08	CIMA	Transitional_NK_GZMK	0.0777112239314131	tested, below threshold	FALSE
+eqtl	S08	CIMA	Mature_NK_dim_FCGR3A	0.0694470093612637	tested, below threshold	FALSE
+eqtl	S08	CIMA	Terminal_NK_dim_CD160neg	0.0510359148860235	tested, below threshold	FALSE
+eqtl	S08	CIMA	Proliferative_NK_MKI67	0.0721067735217235	tested, below threshold	FALSE
+eqtl	S08	CIMA	ILC2_IL2RA	0.0510135212243775	tested, below threshold	FALSE
+eqtl	S08	CIMA	cMono_CD14	0.0551532832236312	tested, below threshold	FALSE
+eqtl	S08	CIMA	cMono_IL1B	0.047671581170341	tested, below threshold	FALSE
+eqtl	S08	CIMA	cMono_IFI44L	0.0494443526956729	tested, below threshold	FALSE
+eqtl	S08	CIMA	cMono_CXCL10	0.0451374881160767	tested, below threshold	FALSE
+eqtl	S08	CIMA	intMono_GFRA2	0.0561065752853321	tested, below threshold	FALSE
+eqtl	S08	CIMA	ncMono_FCGR3A	0.111141552662591	tested, below threshold	FALSE
+eqtl	S08	CIMA	ncMono_C1QA	0.0603091084229238	tested, below threshold	FALSE
+eqtl	S08	CIMA	ncMono_IFIT1	0.0479237181976689	tested, below threshold	FALSE
+eqtl	S08	CIMA	DC1_CLEC9A	0.0439714655805944	tested, below threshold	FALSE
+eqtl	S08	CIMA	DC2_CD1C	0.161174261616559	tested, below threshold	FALSE
+eqtl	S08	CIMA	DC_CSF2RA	0.0415920057436742	tested, below threshold	FALSE
+eqtl	S08	CIMA	pDC_IRF4	0.0918965061533747	tested, below threshold	FALSE
+eqtl	S08	CIMA	HSPC_CD34	0.0507609363218193	tested, below threshold	FALSE
+eqtl	S08	CIMA	MK_GP9	0.012223532539098	tested, below threshold	FALSE
+eqtl	S08	OneK1K	B_naive	0.108806557591304	tested, below threshold	FALSE
+eqtl	S08	OneK1K	B_intermediate	0.0785693240638512	tested, below threshold	FALSE
+eqtl	S08	OneK1K	B_memory	0.109859195879911	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD4_Naive	0.128839628255024	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD4_TCM	0.513698506284781	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD4_TEM	0.08802352719435	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD4_CTL	0.0578899545878485	tested, below threshold	FALSE
+eqtl	S08	OneK1K	Treg	0.0685461770900869	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD8_Naive	0.0984076102265651	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD8_TCM	0.379868707471322	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD8_TEM	0.140630510038579	tested, below threshold	FALSE
+eqtl	S08	OneK1K	MAIT	0.0053987120536805	tested, below threshold	FALSE
+eqtl	S08	OneK1K	gdT	0.0504585686576544	tested, below threshold	FALSE
+eqtl	S08	OneK1K	NK	0.38189746755756	tested, below threshold	FALSE
+eqtl	S08	OneK1K	NK_CD56bright	0.0747474592089952	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD14_Mono	0.0513251570676832	tested, below threshold	FALSE
+eqtl	S08	OneK1K	CD16_Mono	0.0523949292211277	tested, below threshold	FALSE
+eqtl	S08	FUSION	Type_1	0.0833749011453773	tested, below threshold	FALSE
+eqtl	S08	FUSION	Type_2a	0.242611756756273	tested, below threshold	FALSE
+eqtl	S08	FUSION	Type_2x	0.0754370355160318	tested, below threshold	FALSE
+eqtl	S08	FUSION	Satellite_Cell	0.0945327399346133	tested, below threshold	FALSE
+eqtl	S08	FUSION	FAP	0.0650739263385193	tested, below threshold	FALSE
+eqtl	S08	FUSION	Smooth_Muscle	0.0858940631308446	tested, below threshold	FALSE
+eqtl	S08	FUSION	Endothelial	0.211308499775117	tested, below threshold	FALSE
+eqtl	S08	FUSION	NMJ	0.0564285051021251	tested, below threshold	FALSE
+eqtl	S08	FUSION	Macrophage	0.0533124146746562	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.PBMC	0.046497990358397	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.B	0.0100447660132544	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.CD4_T	0.0112041755019608	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.CD8_T	0.0670699844092997	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.other_T	0.0105815155292354	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.NK	0.0161818659939505	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.Mono	0.0107485101934283	tested, below threshold	FALSE
+eqtl	S08	CASCADE	l1.DC	0.0406124086066572	tested, below threshold	FALSE
+caqtl	S08	CIMA	Transitional_B_MME	0.226914242701745	tested, below threshold	FALSE
+caqtl	S08	CIMA	Bn_TCL1A	0.233268717928875	tested, below threshold	FALSE
+caqtl	S08	CIMA	Unswitched_Bm_CD1C	0.2365625913404	tested, below threshold	FALSE
+caqtl	S08	CIMA	pre-Switched_Bm_JAM3	0.0543650439601506	tested, below threshold	FALSE
+caqtl	S08	CIMA	Switched_Bm_IGHDneg	0.161794139118592	tested, below threshold	FALSE
+caqtl	S08	CIMA	Switched_Bm_IGHE	0.0735733395529132	tested, below threshold	FALSE
+caqtl	S08	CIMA	Switched_activated_Bm_CD86	0.0813382743012445	tested, below threshold	FALSE
+caqtl	S08	CIMA	Atypical_Bm_ITGAX	0.0655772571440193	tested, below threshold	FALSE
+caqtl	S08	CIMA	Plasma_IGHA1	0.0802147031482347	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Tn_CCR7	0.247066352135027	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Tcm_CXCR5	0.107133364703587	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Tcm_IFI44L	0.0407221537223482	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Th_LMNA	0.0474971211153575	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Th_TNFRSF11A	0.105902665235423	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Th1-like_GZMK	0.262593349606151	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Th17-like_RORC	0.0510749709415132	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Tfh-like_CXCR5	0.178389442047502	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Tem_CCR7neg	0.182402693813757	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_CTL_GZMH	0.0892065715416565	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Treg_FOXP3	0.259420094931345	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Treg_FCRL3	0.0586889645374391	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD4_Tr1_IL10	0.0558651680822026	tested, below threshold	FALSE
+caqtl	S08	CIMA	CD8_Tn_CCR7	0.932492777634544	colocalized	FALSE
+caqtl	S08	CIMA	CD8_Tem_CCR7neg	0.838075396470014	colocalized	FALSE
+caqtl	S08	CIMA	CD8_CTL_GZMB	0.721231695993429	tested, below threshold	FALSE
+caqtl	S08	CIMA	MAIT_SLC4A10	0.858687427605722	colocalized	FALSE
+caqtl	S08	CIMA	gdT2_GZMH	0.104742772222094	tested, below threshold	FALSE
+caqtl	S08	CIMA	gdT2_IL12RB2	0.145913407686612	tested, below threshold	FALSE
+caqtl	S08	CIMA	NKT_NCR1	0.246007327870006	tested, below threshold	FALSE
+caqtl	S08	CIMA	Proliferative_T_MKI67	0.0918076888090601	tested, below threshold	FALSE
+caqtl	S08	CIMA	NK_bright_XCL1	0.0362720695619379	tested, below threshold	FALSE
+caqtl	S08	CIMA	Transitional_NK_GZMK	0.0809653447405811	tested, below threshold	FALSE
+caqtl	S08	CIMA	Mature_NK_dim_FCGR3A	0.984118745740738	colocalized	FALSE
+caqtl	S08	CIMA	cMono_CD14	0.730769113757229	tested, below threshold	FALSE
+caqtl	S08	CIMA	cMono_IL1B	0.0405864339355666	tested, below threshold	FALSE
+caqtl	S08	CIMA	cMono_IFI44L	0.218848240675911	tested, below threshold	FALSE
+caqtl	S08	CIMA	intMono_GFRA2	0.12627139240556	tested, below threshold	FALSE
+caqtl	S08	CIMA	ncMono_FCGR3A	0.195724531412401	tested, below threshold	FALSE
+caqtl	S08	CIMA	ncMono_C1QA	0.0793493987441414	tested, below threshold	FALSE
+caqtl	S08	CIMA	DC2_CD1C	0.209112213303538	tested, below threshold	FALSE
+caqtl	S08	CIMA	pDC_IRF4	0.0429851281007694	tested, below threshold	FALSE
+caqtl	S08	CIMA	MK_GP9	0.0421225177150018	tested, below threshold	FALSE
+caqtl	S08	FUSION	Type_1	0.121605892897604	tested, below threshold	FALSE
+caqtl	S08	FUSION	Type_2a	0.254239249796044	tested, below threshold	FALSE
+caqtl	S08	FUSION	Type_2x	0.362600317367577	tested, below threshold	FALSE
+caqtl	S08	FUSION	Satellite_Cell	0.0972057227470745	tested, below threshold	FALSE
+caqtl	S08	FUSION	FAP	0.143343011279489	tested, below threshold	FALSE
+caqtl	S08	FUSION	Adipocyte	0.180463474057668	tested, below threshold	FALSE
+caqtl	S08	FUSION	Smooth_Muscle	0.233013675241154	tested, below threshold	FALSE
+caqtl	S08	FUSION	Endothelial	0.161437602329788	tested, below threshold	FALSE
+caqtl	S08	FUSION	NMJ	0.20261521549205	tested, below threshold	FALSE
+caqtl	S08	FUSION	Neuronal	0.167040449870111	tested, below threshold	FALSE
+caqtl	S08	FUSION	Macrophage	0.0717080042170057	tested, below threshold	FALSE
+caqtl	S08	FUSION	T_cell	0.112816162377511	tested, below threshold	FALSE
+caqtl	S08	CASCADE	l1.PBMC	0.97190047822995	colocalized	FALSE
+caqtl	S08	CASCADE	l1.B	0.451287532330151	tested, below threshold	FALSE
+caqtl	S08	CASCADE	l1.CD4_T	0.961071088392862	colocalized	FALSE
+caqtl	S08	CASCADE	l1.CD8_T	0.960805182876688	colocalized	FALSE
+caqtl	S08	CASCADE	l1.other_T	0.692786662149397	tested, below threshold	FALSE
+caqtl	S08	CASCADE	l1.NK	0.98982415723948	colocalized	FALSE
+caqtl	S08	CASCADE	l1.Mono	0.68693645405663	tested, below threshold	FALSE
+caqtl	S08	CASCADE	l1.DC	0.434017424664634	tested, below threshold	FALSE
+target	S09	FUSION	Type_1		no colocalization	FALSE
+target	S09	FUSION	Type_2a		no colocalization	FALSE
+target	S09	FUSION	Type_2x		no colocalization	FALSE
+target	S09	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S09	FUSION	FAP		no colocalization	FALSE
+target	S09	FUSION	Adipocyte		no colocalization	FALSE
+target	S09	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S09	FUSION	Endothelial		no colocalization	FALSE
+target	S09	FUSION	NMJ		no colocalization	FALSE
+target	S09	FUSION	Neuronal		no colocalization	FALSE
+target	S09	FUSION	Macrophage		no colocalization	FALSE
+target	S09	FUSION	T_cell		no colocalization	FALSE
+target	S09	CASCADE	l1.PBMC		target search not possible	FALSE
+target	S09	CASCADE	l1.B		target with a functional link	FALSE
+target	S09	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S09	CASCADE	l1.CD8_T		target with a functional link	TRUE
+target	S09	CASCADE	l1.other_T		no colocalization	FALSE
+target	S09	CASCADE	l1.NK		target search not possible	FALSE
+target	S09	CASCADE	l1.Mono		target search not possible	FALSE
+target	S09	CASCADE	l1.DC		target search not possible	FALSE
+eqtl	S09	CIMA	Transitional_B_MME	0.0534203781491322	tested, below threshold	FALSE
+eqtl	S09	CIMA	Bn_TCL1A	0.0534548891772207	tested, below threshold	FALSE
+eqtl	S09	CIMA	Bn_IFIT3	0.0270917102860142	tested, below threshold	FALSE
+eqtl	S09	CIMA	Bn_IL6	0.0273651278795508	tested, below threshold	FALSE
+eqtl	S09	CIMA	Unswitched_Bm_CD1C	0.0607324898748918	tested, below threshold	FALSE
+eqtl	S09	CIMA	Unswitched_Bm_IL6	0.042721726524095	tested, below threshold	FALSE
+eqtl	S09	CIMA	pre-Switched_Bm_JAM3	0.0551589639928481	tested, below threshold	FALSE
+eqtl	S09	CIMA	Switched_Bm_IGHDneg	0.21326822669185	tested, below threshold	FALSE
+eqtl	S09	CIMA	Switched_Bm_IGHE	0.0462479145952832	tested, below threshold	FALSE
+eqtl	S09	CIMA	Switched_activated_Bm_CD86	0.0336586154915093	tested, below threshold	FALSE
+eqtl	S09	CIMA	Atypical_Bm_ITGAX	0.0592308344485019	tested, below threshold	FALSE
+eqtl	S09	CIMA	Plasmablast_MKI67	0.0766960960767047	tested, below threshold	FALSE
+eqtl	S09	CIMA	Plasma_IGHA1	0.0315724640778354	tested, below threshold	FALSE
+eqtl	S09	CIMA	Plasma_IGHG1	0.030536142298161	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tn_CCR7	0.185835505173594	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tn_CXCR5	0.0377545875729417	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tn_LIMS1	0.0129905521834227	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tn_SOX4	0.0203079064854681	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tcm_CXCR5	0.219680794707276	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tcm_IFI44L	0.0127515920191708	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th_CCR4	0.0109488206596941	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th_CR1	0.0187783729829178	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th_LMNA	0.0534830431028122	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th_TNFRSF11A	0.0512906548056447	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th1-like_GZMK	0.0878050273711626	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th17-like_RORC	0.145460344813408	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Th22-like_CCR10	0.036750957782382	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tfh-like_CXCR5	0.204622337187463	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tem_CCR7neg	0.0394154937276005	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_CTL_GZMH	0.0976015065338592	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Treg_FOXP3	0.977751922274539	colocalized	FALSE
+eqtl	S09	CIMA	CD4_Treg_FCRL3	0.0355087585295357	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD4_Tr1_IL10	0.0112745486348841	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_Tn_CCR7	0.177024473833068	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_Tn_SOX4	0.0099282272059795	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_Tcm_IFI44L	0.103159187875964	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_Tem_CCR7neg	0.178163164452336	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_CTL_GZMK	0.182152545476454	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_CTL_GZMB	0.134645902718246	tested, below threshold	FALSE
+eqtl	S09	CIMA	CD8_CTL_IFI44L	0.0194960826206357	tested, below threshold	FALSE
+eqtl	S09	CIMA	MAIT_SLC4A10	0.0982949016083695	tested, below threshold	FALSE
+eqtl	S09	CIMA	gdT1_TRDV1	0.0149363292757845	tested, below threshold	FALSE
+eqtl	S09	CIMA	gdT2_GZMK	0.0250602851842021	tested, below threshold	FALSE
+eqtl	S09	CIMA	gdT2_GZMH	0.0772535252379893	tested, below threshold	FALSE
+eqtl	S09	CIMA	gdT2_IL12RB2	0.0844255906486824	tested, below threshold	FALSE
+eqtl	S09	CIMA	NKT_NCR1	0.35328554912515	tested, below threshold	FALSE
+eqtl	S09	CIMA	NKT_IFNG	0.0111387592050346	tested, below threshold	FALSE
+eqtl	S09	CIMA	Immature_T_CABP4	0.018546121459609	tested, below threshold	FALSE
+eqtl	S09	CIMA	Proliferative_T_MKI67	0.0352100424244129	tested, below threshold	FALSE
+eqtl	S09	CIMA	NK_bright_XCL1	0.020944346405757	tested, below threshold	FALSE
+eqtl	S09	CIMA	Transitional_NK_GZMK	0.0392190934677495	tested, below threshold	FALSE
+eqtl	S09	CIMA	Mature_NK_dim_FCGR3A	0.217153000931347	tested, below threshold	FALSE
+eqtl	S09	CIMA	Terminal_NK_dim_CD160neg	0.0328683483368714	tested, below threshold	FALSE
+eqtl	S09	CIMA	Proliferative_NK_MKI67	0.010313260253168	tested, below threshold	FALSE
+eqtl	S09	CIMA	ILC2_IL2RA	0.0117131376838025	tested, below threshold	FALSE
+eqtl	S09	CIMA	cMono_CD14	0.0456593241313725	tested, below threshold	FALSE
+eqtl	S09	CIMA	cMono_IL1B	0.0265232175097924	tested, below threshold	FALSE
+eqtl	S09	CIMA	cMono_IFI44L	0.0382973974994898	tested, below threshold	FALSE
+eqtl	S09	CIMA	cMono_CXCL10	0.0263826138700315	tested, below threshold	FALSE
+eqtl	S09	CIMA	intMono_GFRA2	0.0280363827581035	tested, below threshold	FALSE
+eqtl	S09	CIMA	ncMono_FCGR3A	0.548517520791654	tested, below threshold	FALSE
+eqtl	S09	CIMA	ncMono_C1QA	0.0326914340829629	tested, below threshold	FALSE
+eqtl	S09	CIMA	ncMono_IFIT1	0.023738121622401	tested, below threshold	FALSE
+eqtl	S09	CIMA	DC1_CLEC9A	0.0533551457020107	tested, below threshold	FALSE
+eqtl	S09	CIMA	DC2_CD1C	0.0794515203700741	tested, below threshold	FALSE
+eqtl	S09	CIMA	DC_CSF2RA	0.0233840605855541	tested, below threshold	FALSE
+eqtl	S09	CIMA	pDC_IRF4	0.0293703774688278	tested, below threshold	FALSE
+eqtl	S09	CIMA	HSPC_CD34	0.0149018908259688	tested, below threshold	FALSE
+eqtl	S09	CIMA	MK_GP9	0.0117436080249742	tested, below threshold	FALSE
+eqtl	S09	OneK1K	B_naive	0.340886320080511	tested, below threshold	FALSE
+eqtl	S09	OneK1K	B_intermediate	0.0281440459780735	tested, below threshold	FALSE
+eqtl	S09	OneK1K	B_memory	0.0528865000573541	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD4_Naive	0.13311919128373	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD4_TCM	0.144292584234452	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD4_TEM	0.0424551302208138	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD4_CTL	0.0250205237786145	tested, below threshold	FALSE
+eqtl	S09	OneK1K	Treg	0.100552998183295	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD8_Naive	0.0663954525669605	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD8_TCM	0.0475798661490941	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD8_TEM	0.103193720870093	tested, below threshold	FALSE
+eqtl	S09	OneK1K	MAIT	0.0337819367184875	tested, below threshold	FALSE
+eqtl	S09	OneK1K	gdT	0.0306827235250173	tested, below threshold	FALSE
+eqtl	S09	OneK1K	NK	0.0582289485186788	tested, below threshold	FALSE
+eqtl	S09	OneK1K	NK_CD56bright	0.0331483196180515	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD14_Mono	0.0308443900183834	tested, below threshold	FALSE
+eqtl	S09	OneK1K	CD16_Mono	0.0941401472163831	tested, below threshold	FALSE
+eqtl	S09	FUSION	Type_1	0.102010327590163	tested, below threshold	FALSE
+eqtl	S09	FUSION	Type_2a	0.333548190869098	tested, below threshold	FALSE
+eqtl	S09	FUSION	Type_2x	0.0863001033679442	tested, below threshold	FALSE
+eqtl	S09	FUSION	Satellite_Cell	0.0638045560834003	tested, below threshold	FALSE
+eqtl	S09	FUSION	FAP	0.0560453985769012	tested, below threshold	FALSE
+eqtl	S09	FUSION	Smooth_Muscle	0.0312002641574057	tested, below threshold	FALSE
+eqtl	S09	FUSION	Endothelial	0.252476381759085	tested, below threshold	FALSE
+eqtl	S09	FUSION	NMJ	0.058380025815512	tested, below threshold	FALSE
+eqtl	S09	FUSION	Macrophage	0.0310372944170373	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.PBMC	0.17019218951341	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.B	0.174987142005598	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.CD4_T	0.245963439084725	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.CD8_T	0.0626244602095318	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.other_T	0.0508905881901192	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.NK	0.396061989795654	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.Mono	0.174836246727337	tested, below threshold	FALSE
+eqtl	S09	CASCADE	l1.DC	0.0801205413699772	tested, below threshold	FALSE
+caqtl	S09	CIMA	Transitional_B_MME	0.0518087316231746	tested, below threshold	FALSE
+caqtl	S09	CIMA	Bn_TCL1A	0.622610777872933	tested, below threshold	FALSE
+caqtl	S09	CIMA	Unswitched_Bm_CD1C	0.128144207064667	tested, below threshold	FALSE
+caqtl	S09	CIMA	pre-Switched_Bm_JAM3	0.0461544158510362	tested, below threshold	FALSE
+caqtl	S09	CIMA	Switched_Bm_IGHDneg	0.043637101473773	tested, below threshold	FALSE
+caqtl	S09	CIMA	Switched_Bm_IGHE	0.05454177649768	tested, below threshold	FALSE
+caqtl	S09	CIMA	Switched_activated_Bm_CD86	0.137550075779839	tested, below threshold	FALSE
+caqtl	S09	CIMA	Atypical_Bm_ITGAX	0.0491919059263919	tested, below threshold	FALSE
+caqtl	S09	CIMA	Plasma_IGHA1	0.0331840179540433	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Tn_CCR7	0.218045010900987	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Tcm_CXCR5	0.058603861201532	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Tcm_IFI44L	0.0414772169392645	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Th_LMNA	0.0315292927167972	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Th_TNFRSF11A	0.114345778868295	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Th1-like_GZMK	0.137494048492293	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Th17-like_RORC	0.1535150676113	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Tfh-like_CXCR5	0.13396653781816	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Tem_CCR7neg	0.0829580576621003	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_CTL_GZMH	0.0393898714425197	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Treg_FOXP3	0.101920019619259	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Treg_FCRL3	0.0266331786082104	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD4_Tr1_IL10	0.0455910383601867	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD8_Tn_CCR7	0.259928610402963	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD8_Tem_CCR7neg	0.0780341717131007	tested, below threshold	FALSE
+caqtl	S09	CIMA	CD8_CTL_GZMB	0.0762706779531521	tested, below threshold	FALSE
+caqtl	S09	CIMA	MAIT_SLC4A10	0.0759515200913357	tested, below threshold	FALSE
+caqtl	S09	CIMA	gdT2_GZMH	0.129153679964546	tested, below threshold	FALSE
+caqtl	S09	CIMA	gdT2_IL12RB2	0.0724757548198605	tested, below threshold	FALSE
+caqtl	S09	CIMA	NKT_NCR1	0.162465168199794	tested, below threshold	FALSE
+caqtl	S09	CIMA	Proliferative_T_MKI67	0.0394560788920217	tested, below threshold	FALSE
+caqtl	S09	CIMA	NK_bright_XCL1	0.0411077521099215	tested, below threshold	FALSE
+caqtl	S09	CIMA	Transitional_NK_GZMK	0.0374492667521463	tested, below threshold	FALSE
+caqtl	S09	CIMA	Mature_NK_dim_FCGR3A	0.090649404489736	tested, below threshold	FALSE
+caqtl	S09	CIMA	cMono_CD14	0.148163267728983	tested, below threshold	FALSE
+caqtl	S09	CIMA	cMono_IL1B	0.0597813280977777	tested, below threshold	FALSE
+caqtl	S09	CIMA	cMono_IFI44L	0.228751330295435	tested, below threshold	FALSE
+caqtl	S09	CIMA	intMono_GFRA2	0.209616680917217	tested, below threshold	FALSE
+caqtl	S09	CIMA	ncMono_FCGR3A	0.15582674480047	tested, below threshold	FALSE
+caqtl	S09	CIMA	ncMono_C1QA	0.0592900751390596	tested, below threshold	FALSE
+caqtl	S09	CIMA	DC2_CD1C	0.343360813057737	tested, below threshold	FALSE
+caqtl	S09	CIMA	pDC_IRF4	0.0335044098672704	tested, below threshold	FALSE
+caqtl	S09	CIMA	MK_GP9	0.0742277378180426	tested, below threshold	FALSE
+caqtl	S09	FUSION	Type_1	0.796455885001529	tested, below threshold	FALSE
+caqtl	S09	FUSION	Type_2a	0.218555495766169	tested, below threshold	FALSE
+caqtl	S09	FUSION	Type_2x	0.725679255194658	tested, below threshold	FALSE
+caqtl	S09	FUSION	Satellite_Cell	0.531131950772092	tested, below threshold	FALSE
+caqtl	S09	FUSION	FAP	0.67435121728149	tested, below threshold	FALSE
+caqtl	S09	FUSION	Adipocyte	0.338239150239073	tested, below threshold	FALSE
+caqtl	S09	FUSION	Smooth_Muscle	0.185955842390143	tested, below threshold	FALSE
+caqtl	S09	FUSION	Endothelial	0.383374849631115	tested, below threshold	FALSE
+caqtl	S09	FUSION	NMJ	0.207240719815088	tested, below threshold	FALSE
+caqtl	S09	FUSION	Neuronal	0.169554508089258	tested, below threshold	FALSE
+caqtl	S09	FUSION	Macrophage	0.785657711591432	tested, below threshold	FALSE
+caqtl	S09	FUSION	T_cell	0.240434209212565	tested, below threshold	FALSE
+caqtl	S09	CASCADE	l1.PBMC	0.970051574910397	colocalized	FALSE
+caqtl	S09	CASCADE	l1.B	0.958015328563895	colocalized	FALSE
+caqtl	S09	CASCADE	l1.CD4_T	0.419500320022889	tested, below threshold	FALSE
+caqtl	S09	CASCADE	l1.CD8_T	0.94502460355595	colocalized	FALSE
+caqtl	S09	CASCADE	l1.other_T	0.13383441023637	tested, below threshold	FALSE
+caqtl	S09	CASCADE	l1.NK	0.800964873615143	colocalized	FALSE
+caqtl	S09	CASCADE	l1.Mono	0.955103994426933	colocalized	FALSE
+caqtl	S09	CASCADE	l1.DC	0.95834315839682	colocalized	FALSE
+target	S10	FUSION	Type_1		no colocalization	FALSE
+target	S10	FUSION	Type_2a		no colocalization	FALSE
+target	S10	FUSION	Type_2x		no colocalization	FALSE
+target	S10	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S10	FUSION	FAP		no colocalization	FALSE
+target	S10	FUSION	Adipocyte		no colocalization	FALSE
+target	S10	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S10	FUSION	Endothelial		target with a functional link	FALSE
+target	S10	FUSION	NMJ		no colocalization	FALSE
+target	S10	FUSION	Neuronal		no colocalization	FALSE
+target	S10	FUSION	Macrophage		no colocalization	FALSE
+target	S10	FUSION	T_cell		target with a functional link	FALSE
+target	S10	CASCADE	l1.PBMC		no colocalization	FALSE
+target	S10	CASCADE	l1.B		no colocalization	FALSE
+target	S10	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S10	CASCADE	l1.CD8_T		no colocalization	FALSE
+target	S10	CASCADE	l1.other_T		no colocalization	FALSE
+target	S10	CASCADE	l1.NK		no colocalization	FALSE
+target	S10	CASCADE	l1.Mono		no colocalization	FALSE
+target	S10	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S10	CIMA	Transitional_B_MME	0.0915761193951441	tested, below threshold	FALSE
+eqtl	S10	CIMA	Bn_TCL1A	0.0764754013531211	tested, below threshold	FALSE
+eqtl	S10	CIMA	Bn_IFIT3	0.100445873096313	tested, below threshold	FALSE
+eqtl	S10	CIMA	Bn_IL6	0.349719183317006	tested, below threshold	FALSE
+eqtl	S10	CIMA	Unswitched_Bm_CD1C	0.225237177713646	tested, below threshold	FALSE
+eqtl	S10	CIMA	Unswitched_Bm_IL6	0.0804770531343278	tested, below threshold	FALSE
+eqtl	S10	CIMA	pre-Switched_Bm_JAM3	0.0689607537181197	tested, below threshold	FALSE
+eqtl	S10	CIMA	Switched_Bm_IGHDneg	0.0624689851702118	tested, below threshold	FALSE
+eqtl	S10	CIMA	Switched_Bm_IGHE	0.443110651410088	tested, below threshold	FALSE
+eqtl	S10	CIMA	Switched_activated_Bm_CD86	0.248698778027326	tested, below threshold	FALSE
+eqtl	S10	CIMA	Atypical_Bm_ITGAX	0.11045309468246	tested, below threshold	FALSE
+eqtl	S10	CIMA	Plasmablast_MKI67	0.0940000659033902	tested, below threshold	FALSE
+eqtl	S10	CIMA	Plasma_IGHA1	0.0400235661406486	tested, below threshold	FALSE
+eqtl	S10	CIMA	Plasma_IGHG1	0.0929234902792248	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tn_CCR7	0.105963145729748	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tn_CXCR5	0.178394696447054	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tn_LIMS1	0.0684147683160927	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tn_SOX4	0.213457247452369	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tcm_CXCR5	0.102386008269417	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tcm_IFI44L	0.0518167066024652	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th_CCR4	0.0886410895973101	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th_CR1	0.0486929762941608	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th_LMNA	0.123141928103562	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th_TNFRSF11A	0.165371579524975	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th1-like_GZMK	0.190676977316408	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th17-like_RORC	0.323430534603581	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Th22-like_CCR10	0.0712899567509315	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tfh-like_CXCR5	0.103606005404315	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tem_CCR7neg	0.25628088822683	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_CTL_GZMH	0.480521450720543	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Treg_FOXP3	0.139120967914433	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Treg_FCRL3	0.261495644197543	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD4_Tr1_IL10	0.0360916648438299	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_Tn_CCR7	0.14465527437928	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_Tn_SOX4	0.0665860197459339	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_Tcm_IFI44L	0.102683827061304	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_Tem_CCR7neg	0.190260787091383	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_CTL_GZMK	0.08593914508459	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_CTL_GZMB	0.0541345685647858	tested, below threshold	FALSE
+eqtl	S10	CIMA	CD8_CTL_IFI44L	0.0557095014786759	tested, below threshold	FALSE
+eqtl	S10	CIMA	MAIT_SLC4A10	0.0775466564599697	tested, below threshold	FALSE
+eqtl	S10	CIMA	gdT1_TRDV1	0.0532587236433657	tested, below threshold	FALSE
+eqtl	S10	CIMA	gdT2_GZMK	0.0360187746398402	tested, below threshold	FALSE
+eqtl	S10	CIMA	gdT2_GZMH	0.247558635488357	tested, below threshold	FALSE
+eqtl	S10	CIMA	gdT2_IL12RB2	0.167472612749382	tested, below threshold	FALSE
+eqtl	S10	CIMA	NKT_NCR1	0.248175750433624	tested, below threshold	FALSE
+eqtl	S10	CIMA	NKT_IFNG	0.0600565417520089	tested, below threshold	FALSE
+eqtl	S10	CIMA	Immature_T_CABP4	0.0459945114610856	tested, below threshold	FALSE
+eqtl	S10	CIMA	Proliferative_T_MKI67	0.120462006931269	tested, below threshold	FALSE
+eqtl	S10	CIMA	NK_bright_XCL1	0.0872276159029453	tested, below threshold	FALSE
+eqtl	S10	CIMA	Transitional_NK_GZMK	0.0841884663555738	tested, below threshold	FALSE
+eqtl	S10	CIMA	Mature_NK_dim_FCGR3A	0.173004870551287	tested, below threshold	FALSE
+eqtl	S10	CIMA	Terminal_NK_dim_CD160neg	0.0529305486885853	tested, below threshold	FALSE
+eqtl	S10	CIMA	Proliferative_NK_MKI67	0.0442874467137433	tested, below threshold	FALSE
+eqtl	S10	CIMA	ILC2_IL2RA	0.0630573738875322	tested, below threshold	FALSE
+eqtl	S10	CIMA	cMono_CD14	0.298534330844977	tested, below threshold	FALSE
+eqtl	S10	CIMA	cMono_IL1B	0.0413252957685611	tested, below threshold	FALSE
+eqtl	S10	CIMA	cMono_IFI44L	0.0682044005367721	tested, below threshold	FALSE
+eqtl	S10	CIMA	cMono_CXCL10	0.218087561101782	tested, below threshold	FALSE
+eqtl	S10	CIMA	intMono_GFRA2	0.0469166026326687	tested, below threshold	FALSE
+eqtl	S10	CIMA	ncMono_FCGR3A	0.220900549585603	tested, below threshold	FALSE
+eqtl	S10	CIMA	ncMono_C1QA	0.152186587164371	tested, below threshold	FALSE
+eqtl	S10	CIMA	ncMono_IFIT1	0.0489969310403094	tested, below threshold	FALSE
+eqtl	S10	CIMA	DC1_CLEC9A	0.0576861000183862	tested, below threshold	FALSE
+eqtl	S10	CIMA	DC2_CD1C	0.0759026445884793	tested, below threshold	FALSE
+eqtl	S10	CIMA	DC_CSF2RA	0.0593715113684227	tested, below threshold	FALSE
+eqtl	S10	CIMA	pDC_IRF4	0.0493716954788372	tested, below threshold	FALSE
+eqtl	S10	CIMA	HSPC_CD34	0.0794657500741458	tested, below threshold	FALSE
+eqtl	S10	CIMA	MK_GP9	0.0580248212286254	tested, below threshold	FALSE
+eqtl	S10	OneK1K	B_naive	0.0553882335004108	tested, below threshold	FALSE
+eqtl	S10	OneK1K	B_intermediate	0.0780988338710453	tested, below threshold	FALSE
+eqtl	S10	OneK1K	B_memory	0.0945275220903114	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD4_Naive	0.26155359743417	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD4_TCM	0.301517441326437	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD4_TEM	0.0696162843387136	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD4_CTL	0.0796790875992911	tested, below threshold	FALSE
+eqtl	S10	OneK1K	Treg	0.111091619381842	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD8_Naive	0.0919880478570314	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD8_TCM	0.245561186160452	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD8_TEM	0.228013818325534	tested, below threshold	FALSE
+eqtl	S10	OneK1K	MAIT	0.142690850761801	tested, below threshold	FALSE
+eqtl	S10	OneK1K	gdT	0.052838344756903	tested, below threshold	FALSE
+eqtl	S10	OneK1K	NK	0.122723501081668	tested, below threshold	FALSE
+eqtl	S10	OneK1K	NK_CD56bright	0.129677814414938	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD14_Mono	0.20359938157711	tested, below threshold	FALSE
+eqtl	S10	OneK1K	CD16_Mono	0.115157191924409	tested, below threshold	FALSE
+eqtl	S10	FUSION	Type_1	0.240816406620156	tested, below threshold	FALSE
+eqtl	S10	FUSION	Type_2a	0.0896115803562032	tested, below threshold	FALSE
+eqtl	S10	FUSION	Type_2x	0.20800984745375	tested, below threshold	FALSE
+eqtl	S10	FUSION	Satellite_Cell	0.0895059551666653	tested, below threshold	FALSE
+eqtl	S10	FUSION	FAP	0.144749256912003	tested, below threshold	FALSE
+eqtl	S10	FUSION	Smooth_Muscle	0.124770792582608	tested, below threshold	FALSE
+eqtl	S10	FUSION	Endothelial	0.305719674785101	tested, below threshold	FALSE
+eqtl	S10	FUSION	NMJ	0.114227947790956	tested, below threshold	FALSE
+eqtl	S10	FUSION	Macrophage	0.0633310568551539	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.PBMC	0.0798719823635606	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.B	0.106327420507912	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.CD4_T	0.215166955071752	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.CD8_T	0.296452401132795	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.other_T	0.0618550564311625	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.NK	0.18109240998086	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.Mono	0.0717227427526797	tested, below threshold	FALSE
+eqtl	S10	CASCADE	l1.DC	0.192800703008817	tested, below threshold	FALSE
+caqtl	S10	CIMA	Transitional_B_MME	0.0849277915393183	tested, below threshold	FALSE
+caqtl	S10	CIMA	Bn_TCL1A	0.368362677774105	tested, below threshold	FALSE
+caqtl	S10	CIMA	Unswitched_Bm_CD1C	0.150415132250768	tested, below threshold	FALSE
+caqtl	S10	CIMA	pre-Switched_Bm_JAM3	0.108462074954321	tested, below threshold	FALSE
+caqtl	S10	CIMA	Switched_Bm_IGHDneg	0.158359098239716	tested, below threshold	FALSE
+caqtl	S10	CIMA	Switched_Bm_IGHE	0.107888325045167	tested, below threshold	FALSE
+caqtl	S10	CIMA	Switched_activated_Bm_CD86	0.070830022433025	tested, below threshold	FALSE
+caqtl	S10	CIMA	Atypical_Bm_ITGAX	0.141700191557751	tested, below threshold	FALSE
+caqtl	S10	CIMA	Plasma_IGHA1	0.340474697812414	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Tn_CCR7	0.135579706963255	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Tcm_CXCR5	0.125836312461198	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Tcm_IFI44L	0.0512570432715983	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Th_LMNA	0.0751683834257843	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Th_TNFRSF11A	0.0639776690941909	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Th1-like_GZMK	0.208184533435548	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Th17-like_RORC	0.646438610299561	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Tfh-like_CXCR5	0.237741632016969	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Tem_CCR7neg	0.12817637556949	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_CTL_GZMH	0.247773334016205	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Treg_FOXP3	0.631569354778638	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Treg_FCRL3	0.0535088355586275	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD4_Tr1_IL10	0.12792768463873	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD8_Tn_CCR7	0.464088445106111	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD8_Tem_CCR7neg	0.134461230958113	tested, below threshold	FALSE
+caqtl	S10	CIMA	CD8_CTL_GZMB	0.442292577270916	tested, below threshold	FALSE
+caqtl	S10	CIMA	MAIT_SLC4A10	0.0950238589530338	tested, below threshold	FALSE
+caqtl	S10	CIMA	gdT2_GZMH	0.16057722482219	tested, below threshold	FALSE
+caqtl	S10	CIMA	gdT2_IL12RB2	0.104283450886622	tested, below threshold	FALSE
+caqtl	S10	CIMA	NKT_NCR1	0.462194536610881	tested, below threshold	FALSE
+caqtl	S10	CIMA	Proliferative_T_MKI67	0.179254986576985	tested, below threshold	FALSE
+caqtl	S10	CIMA	NK_bright_XCL1	0.0840236981922538	tested, below threshold	FALSE
+caqtl	S10	CIMA	Transitional_NK_GZMK	0.354936566334646	tested, below threshold	FALSE
+caqtl	S10	CIMA	Mature_NK_dim_FCGR3A	0.130524545350126	tested, below threshold	FALSE
+caqtl	S10	CIMA	cMono_CD14	0.379298905892777	tested, below threshold	FALSE
+caqtl	S10	CIMA	cMono_IL1B	0.895363928950909	colocalized	FALSE
+caqtl	S10	CIMA	cMono_IFI44L	0.34898682818308	tested, below threshold	FALSE
+caqtl	S10	CIMA	intMono_GFRA2	0.467457748273779	tested, below threshold	FALSE
+caqtl	S10	CIMA	ncMono_FCGR3A	0.464233975105885	tested, below threshold	FALSE
+caqtl	S10	CIMA	ncMono_C1QA	0.325318606238396	tested, below threshold	FALSE
+caqtl	S10	CIMA	DC2_CD1C	0.382587564972536	tested, below threshold	FALSE
+caqtl	S10	CIMA	pDC_IRF4	0.117419563938772	tested, below threshold	FALSE
+caqtl	S10	CIMA	MK_GP9	0.0873879434806926	tested, below threshold	FALSE
+caqtl	S10	FUSION	Type_1	0.682992128230165	tested, below threshold	FALSE
+caqtl	S10	FUSION	Type_2a	0.502685385214644	tested, below threshold	FALSE
+caqtl	S10	FUSION	Type_2x	0.580929916886127	tested, below threshold	FALSE
+caqtl	S10	FUSION	Satellite_Cell	0.343859460361117	tested, below threshold	FALSE
+caqtl	S10	FUSION	FAP	0.265768925776025	tested, below threshold	FALSE
+caqtl	S10	FUSION	Adipocyte	0.423936607664475	tested, below threshold	FALSE
+caqtl	S10	FUSION	Smooth_Muscle	0.248479372049199	tested, below threshold	FALSE
+caqtl	S10	FUSION	Endothelial	0.835557778773469	colocalized	FALSE
+caqtl	S10	FUSION	NMJ	0.284898553038233	tested, below threshold	FALSE
+caqtl	S10	FUSION	Neuronal	0.193293986923497	tested, below threshold	FALSE
+caqtl	S10	FUSION	Macrophage	0.174322197057369	tested, below threshold	FALSE
+caqtl	S10	FUSION	T_cell	0.835037854388451	colocalized	FALSE
+caqtl	S10	CASCADE	l1.PBMC	0.457056779198388	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.B	0.342512319450093	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.CD4_T	0.258876730231416	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.CD8_T	0.216915178888945	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.other_T	0.134810818950188	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.NK	0.316423742228028	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.Mono	0.504424560025325	tested, below threshold	FALSE
+caqtl	S10	CASCADE	l1.DC	0.339739692585682	tested, below threshold	FALSE
+target	S11	FUSION	Type_1		no colocalization	FALSE
+target	S11	FUSION	Type_2a		target by promoter proximity only	FALSE
+target	S11	FUSION	Type_2x		no colocalization	FALSE
+target	S11	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S11	FUSION	FAP		no colocalization	FALSE
+target	S11	FUSION	Adipocyte		no colocalization	FALSE
+target	S11	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S11	FUSION	Endothelial		no colocalization	FALSE
+target	S11	FUSION	NMJ		no colocalization	FALSE
+target	S11	FUSION	Neuronal		no colocalization	FALSE
+target	S11	FUSION	Macrophage		no colocalization	FALSE
+target	S11	FUSION	T_cell		no colocalization	FALSE
+target	S11	CASCADE	l1.PBMC		target with a functional link	TRUE
+target	S11	CASCADE	l1.B		target with a functional link	FALSE
+target	S11	CASCADE	l1.CD4_T		target with a functional link	FALSE
+target	S11	CASCADE	l1.CD8_T		target with a functional link	TRUE
+target	S11	CASCADE	l1.other_T		target with a functional link	FALSE
+target	S11	CASCADE	l1.NK		target with a functional link	FALSE
+target	S11	CASCADE	l1.Mono		target with a functional link	FALSE
+target	S11	CASCADE	l1.DC		target with a functional link	FALSE
+eqtl	S11	CIMA	Transitional_B_MME		no data	FALSE
+eqtl	S11	CIMA	Bn_TCL1A		no data	FALSE
+eqtl	S11	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S11	CIMA	Bn_IL6		no data	FALSE
+eqtl	S11	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+eqtl	S11	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S11	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+eqtl	S11	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+eqtl	S11	CIMA	Switched_Bm_IGHE		no data	FALSE
+eqtl	S11	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+eqtl	S11	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+eqtl	S11	CIMA	Plasmablast_MKI67		no data	FALSE
+eqtl	S11	CIMA	Plasma_IGHA1		no data	FALSE
+eqtl	S11	CIMA	Plasma_IGHG1		no data	FALSE
+eqtl	S11	CIMA	CD4_Tn_CCR7		no data	FALSE
+eqtl	S11	CIMA	CD4_Tn_CXCR5		no data	FALSE
+eqtl	S11	CIMA	CD4_Tn_LIMS1		no data	FALSE
+eqtl	S11	CIMA	CD4_Tn_SOX4		no data	FALSE
+eqtl	S11	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+eqtl	S11	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+eqtl	S11	CIMA	CD4_Th_CCR4		no data	FALSE
+eqtl	S11	CIMA	CD4_Th_CR1		no data	FALSE
+eqtl	S11	CIMA	CD4_Th_LMNA		no data	FALSE
+eqtl	S11	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+eqtl	S11	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+eqtl	S11	CIMA	CD4_Th17-like_RORC		no data	FALSE
+eqtl	S11	CIMA	CD4_Th22-like_CCR10		no data	FALSE
+eqtl	S11	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+eqtl	S11	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+eqtl	S11	CIMA	CD4_CTL_GZMH		no data	FALSE
+eqtl	S11	CIMA	CD4_Treg_FOXP3		no data	FALSE
+eqtl	S11	CIMA	CD4_Treg_FCRL3		no data	FALSE
+eqtl	S11	CIMA	CD4_Tr1_IL10		no data	FALSE
+eqtl	S11	CIMA	CD8_Tn_CCR7		no data	FALSE
+eqtl	S11	CIMA	CD8_Tn_SOX4		no data	FALSE
+eqtl	S11	CIMA	CD8_Tcm_IFI44L		no data	FALSE
+eqtl	S11	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+eqtl	S11	CIMA	CD8_CTL_GZMK		no data	FALSE
+eqtl	S11	CIMA	CD8_CTL_GZMB		no data	FALSE
+eqtl	S11	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S11	CIMA	MAIT_SLC4A10		no data	FALSE
+eqtl	S11	CIMA	gdT1_TRDV1		no data	FALSE
+eqtl	S11	CIMA	gdT2_GZMK		no data	FALSE
+eqtl	S11	CIMA	gdT2_GZMH		no data	FALSE
+eqtl	S11	CIMA	gdT2_IL12RB2		no data	FALSE
+eqtl	S11	CIMA	NKT_NCR1		no data	FALSE
+eqtl	S11	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S11	CIMA	Immature_T_CABP4		no data	FALSE
+eqtl	S11	CIMA	Proliferative_T_MKI67		no data	FALSE
+eqtl	S11	CIMA	NK_bright_XCL1		no data	FALSE
+eqtl	S11	CIMA	Transitional_NK_GZMK		no data	FALSE
+eqtl	S11	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+eqtl	S11	CIMA	Terminal_NK_dim_CD160neg		no data	FALSE
+eqtl	S11	CIMA	Proliferative_NK_MKI67		no data	FALSE
+eqtl	S11	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S11	CIMA	cMono_CD14		no data	FALSE
+eqtl	S11	CIMA	cMono_IL1B		no data	FALSE
+eqtl	S11	CIMA	cMono_IFI44L		no data	FALSE
+eqtl	S11	CIMA	cMono_CXCL10		no data	FALSE
+eqtl	S11	CIMA	intMono_GFRA2		no data	FALSE
+eqtl	S11	CIMA	ncMono_FCGR3A		no data	FALSE
+eqtl	S11	CIMA	ncMono_C1QA		no data	FALSE
+eqtl	S11	CIMA	ncMono_IFIT1		no data	FALSE
+eqtl	S11	CIMA	DC1_CLEC9A		no data	FALSE
+eqtl	S11	CIMA	DC2_CD1C		no data	FALSE
+eqtl	S11	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S11	CIMA	pDC_IRF4		no data	FALSE
+eqtl	S11	CIMA	HSPC_CD34		no data	FALSE
+eqtl	S11	CIMA	MK_GP9		no data	FALSE
+eqtl	S11	OneK1K	B_naive	0.720885958781385	tested, below threshold	FALSE
+eqtl	S11	OneK1K	B_intermediate	0.286567296712974	tested, below threshold	FALSE
+eqtl	S11	OneK1K	B_memory	0.27674835641115	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD4_Naive	0.751032528635691	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD4_TCM	0.646569998392432	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD4_TEM	0.347295367926522	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD4_CTL	0.118773524624018	tested, below threshold	FALSE
+eqtl	S11	OneK1K	Treg	0.21512535340493	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD8_Naive	0.420799074222474	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD8_TCM	0.701675512393933	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD8_TEM	0.652744380601282	tested, below threshold	FALSE
+eqtl	S11	OneK1K	MAIT	0.213135814631172	tested, below threshold	FALSE
+eqtl	S11	OneK1K	gdT	0.576660257428493	tested, below threshold	FALSE
+eqtl	S11	OneK1K	NK	0.311211796482724	tested, below threshold	FALSE
+eqtl	S11	OneK1K	NK_CD56bright	0.321311498392538	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD14_Mono	0.383288460617879	tested, below threshold	FALSE
+eqtl	S11	OneK1K	CD16_Mono	0.339383262750287	tested, below threshold	FALSE
+eqtl	S11	FUSION	Type_1	0.425553574907468	tested, below threshold	FALSE
+eqtl	S11	FUSION	Type_2a	0.161801852318699	tested, below threshold	FALSE
+eqtl	S11	FUSION	Type_2x	0.194135011652478	tested, below threshold	FALSE
+eqtl	S11	FUSION	Satellite_Cell	0.276026435661427	tested, below threshold	FALSE
+eqtl	S11	FUSION	FAP	0.147678861980671	tested, below threshold	FALSE
+eqtl	S11	FUSION	Smooth_Muscle	0.269509034400523	tested, below threshold	FALSE
+eqtl	S11	FUSION	Endothelial	0.354565872177	tested, below threshold	FALSE
+eqtl	S11	FUSION	NMJ	0.3936242766517	tested, below threshold	FALSE
+eqtl	S11	FUSION	Macrophage	0.176994174840147	tested, below threshold	FALSE
+eqtl	S11	CASCADE	l1.PBMC		no data	FALSE
+eqtl	S11	CASCADE	l1.B		no data	FALSE
+eqtl	S11	CASCADE	l1.CD4_T		no data	FALSE
+eqtl	S11	CASCADE	l1.CD8_T		no data	FALSE
+eqtl	S11	CASCADE	l1.other_T		no data	FALSE
+eqtl	S11	CASCADE	l1.NK		no data	FALSE
+eqtl	S11	CASCADE	l1.Mono		no data	FALSE
+eqtl	S11	CASCADE	l1.DC		no data	FALSE
+caqtl	S11	CIMA	Transitional_B_MME		no data	FALSE
+caqtl	S11	CIMA	Bn_TCL1A		no data	FALSE
+caqtl	S11	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+caqtl	S11	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+caqtl	S11	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+caqtl	S11	CIMA	Switched_Bm_IGHE		no data	FALSE
+caqtl	S11	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+caqtl	S11	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+caqtl	S11	CIMA	Plasma_IGHA1		no data	FALSE
+caqtl	S11	CIMA	CD4_Tn_CCR7		no data	FALSE
+caqtl	S11	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+caqtl	S11	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+caqtl	S11	CIMA	CD4_Th_LMNA		no data	FALSE
+caqtl	S11	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+caqtl	S11	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+caqtl	S11	CIMA	CD4_Th17-like_RORC		no data	FALSE
+caqtl	S11	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+caqtl	S11	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+caqtl	S11	CIMA	CD4_CTL_GZMH		no data	FALSE
+caqtl	S11	CIMA	CD4_Treg_FOXP3		no data	FALSE
+caqtl	S11	CIMA	CD4_Treg_FCRL3		no data	FALSE
+caqtl	S11	CIMA	CD4_Tr1_IL10		no data	FALSE
+caqtl	S11	CIMA	CD8_Tn_CCR7		no data	FALSE
+caqtl	S11	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+caqtl	S11	CIMA	CD8_CTL_GZMB		no data	FALSE
+caqtl	S11	CIMA	MAIT_SLC4A10		no data	FALSE
+caqtl	S11	CIMA	gdT2_GZMH		no data	FALSE
+caqtl	S11	CIMA	gdT2_IL12RB2		no data	FALSE
+caqtl	S11	CIMA	NKT_NCR1		no data	FALSE
+caqtl	S11	CIMA	Proliferative_T_MKI67		no data	FALSE
+caqtl	S11	CIMA	NK_bright_XCL1		no data	FALSE
+caqtl	S11	CIMA	Transitional_NK_GZMK		no data	FALSE
+caqtl	S11	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+caqtl	S11	CIMA	cMono_CD14		no data	FALSE
+caqtl	S11	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S11	CIMA	cMono_IFI44L		no data	FALSE
+caqtl	S11	CIMA	intMono_GFRA2		no data	FALSE
+caqtl	S11	CIMA	ncMono_FCGR3A		no data	FALSE
+caqtl	S11	CIMA	ncMono_C1QA		no data	FALSE
+caqtl	S11	CIMA	DC2_CD1C		no data	FALSE
+caqtl	S11	CIMA	pDC_IRF4		no data	FALSE
+caqtl	S11	CIMA	MK_GP9		no data	FALSE
+caqtl	S11	FUSION	Type_1	0.765164549064012	tested, below threshold	FALSE
+caqtl	S11	FUSION	Type_2a	0.883569717011075	colocalized	FALSE
+caqtl	S11	FUSION	Type_2x	0.740632961681832	tested, below threshold	FALSE
+caqtl	S11	FUSION	Satellite_Cell	0.466238679833431	tested, below threshold	FALSE
+caqtl	S11	FUSION	FAP	0.716221451055042	tested, below threshold	FALSE
+caqtl	S11	FUSION	Adipocyte	0.682662670686924	tested, below threshold	FALSE
+caqtl	S11	FUSION	Smooth_Muscle	0.497489945698346	tested, below threshold	FALSE
+caqtl	S11	FUSION	Endothelial	0.618111296533809	tested, below threshold	FALSE
+caqtl	S11	FUSION	NMJ	0.307601124643613	tested, below threshold	FALSE
+caqtl	S11	FUSION	Neuronal	0.258332356761331	tested, below threshold	FALSE
+caqtl	S11	FUSION	Macrophage	0.205478413368231	tested, below threshold	FALSE
+caqtl	S11	FUSION	T_cell	0.409873498507908	tested, below threshold	FALSE
+caqtl	S11	CASCADE	l1.PBMC	0.926197640386344	colocalized	FALSE
+caqtl	S11	CASCADE	l1.B	0.977613639121328	colocalized	FALSE
+caqtl	S11	CASCADE	l1.CD4_T	0.978969597815664	colocalized	FALSE
+caqtl	S11	CASCADE	l1.CD8_T	0.950856569614263	colocalized	FALSE
+caqtl	S11	CASCADE	l1.other_T	0.944965822952551	colocalized	FALSE
+caqtl	S11	CASCADE	l1.NK	0.97818174054995	colocalized	FALSE
+caqtl	S11	CASCADE	l1.Mono	0.800898701313683	colocalized	FALSE
+caqtl	S11	CASCADE	l1.DC	0.905074172049891	colocalized	FALSE
+target	S12	FUSION	Type_1		target by promoter proximity only	FALSE
+target	S12	FUSION	Type_2a		no target found	FALSE
+target	S12	FUSION	Type_2x		no colocalization	FALSE
+target	S12	FUSION	Satellite_Cell		target with a functional link	FALSE
+target	S12	FUSION	FAP		no colocalization	FALSE
+target	S12	FUSION	Adipocyte		no colocalization	FALSE
+target	S12	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S12	FUSION	Endothelial		target with a functional link	FALSE
+target	S12	FUSION	NMJ		target by promoter proximity only	FALSE
+target	S12	FUSION	Neuronal		no colocalization	FALSE
+target	S12	FUSION	Macrophage		no colocalization	FALSE
+target	S12	FUSION	T_cell		no colocalization	FALSE
+target	S12	CASCADE	l1.PBMC		target with a functional link	FALSE
+target	S12	CASCADE	l1.B		target with a functional link	TRUE
+target	S12	CASCADE	l1.CD4_T		target with a functional link	FALSE
+target	S12	CASCADE	l1.CD8_T		target with a functional link	FALSE
+target	S12	CASCADE	l1.other_T		target with a functional link	FALSE
+target	S12	CASCADE	l1.NK		target with a functional link	FALSE
+target	S12	CASCADE	l1.Mono		target with a functional link	FALSE
+target	S12	CASCADE	l1.DC		target with a functional link	TRUE
+eqtl	S12	CIMA	Transitional_B_MME	0.203379313528829	tested, below threshold	FALSE
+eqtl	S12	CIMA	Bn_TCL1A	0.348994213114997	tested, below threshold	FALSE
+eqtl	S12	CIMA	Bn_IFIT3	0.34166581183276	tested, below threshold	FALSE
+eqtl	S12	CIMA	Bn_IL6	0.237837750656935	tested, below threshold	FALSE
+eqtl	S12	CIMA	Unswitched_Bm_CD1C	0.331162601838947	tested, below threshold	FALSE
+eqtl	S12	CIMA	Unswitched_Bm_IL6	0.205548223822955	tested, below threshold	FALSE
+eqtl	S12	CIMA	pre-Switched_Bm_JAM3	0.214755088869393	tested, below threshold	FALSE
+eqtl	S12	CIMA	Switched_Bm_IGHDneg	0.248874266359778	tested, below threshold	FALSE
+eqtl	S12	CIMA	Switched_Bm_IGHE	0.124053618963515	tested, below threshold	FALSE
+eqtl	S12	CIMA	Switched_activated_Bm_CD86	0.447272779493464	tested, below threshold	FALSE
+eqtl	S12	CIMA	Atypical_Bm_ITGAX	0.156921077038915	tested, below threshold	FALSE
+eqtl	S12	CIMA	Plasmablast_MKI67	0.339433119053779	tested, below threshold	FALSE
+eqtl	S12	CIMA	Plasma_IGHA1	0.128447427480157	tested, below threshold	FALSE
+eqtl	S12	CIMA	Plasma_IGHG1	0.262982330208912	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tn_CCR7	0.415648728393741	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tn_CXCR5	0.788297564951235	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tn_LIMS1	0.202552881564122	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tn_SOX4	0.566741481352452	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tcm_CXCR5	0.240720968287162	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tcm_IFI44L	0.267576829525372	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th_CCR4	0.129443556141329	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th_CR1	0.158475688844889	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th_LMNA	0.429877965045229	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th_TNFRSF11A	0.203768201147304	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th1-like_GZMK	0.332227334840426	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th17-like_RORC	0.603730167870652	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Th22-like_CCR10	0.333096212347522	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tfh-like_CXCR5	0.421311342673005	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tem_CCR7neg	0.447903457184969	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_CTL_GZMH	0.222700194744024	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Treg_FOXP3	0.413299248820909	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Treg_FCRL3	0.18652416585267	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD4_Tr1_IL10	0.162923301826444	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_Tn_CCR7	0.39510327317464	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_Tn_SOX4	0.16440203163381	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_Tcm_IFI44L	0.252739033282184	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_Tem_CCR7neg	0.452908049800584	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_CTL_GZMK	0.442752013889935	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_CTL_GZMB	0.750410567901332	tested, below threshold	FALSE
+eqtl	S12	CIMA	CD8_CTL_IFI44L	0.273313290094549	tested, below threshold	FALSE
+eqtl	S12	CIMA	MAIT_SLC4A10	0.352007784865727	tested, below threshold	FALSE
+eqtl	S12	CIMA	gdT1_TRDV1	0.173972190594004	tested, below threshold	FALSE
+eqtl	S12	CIMA	gdT2_GZMK	0.184459473601089	tested, below threshold	FALSE
+eqtl	S12	CIMA	gdT2_GZMH	0.384095095142979	tested, below threshold	FALSE
+eqtl	S12	CIMA	gdT2_IL12RB2	0.553218187210078	tested, below threshold	FALSE
+eqtl	S12	CIMA	NKT_NCR1	0.189524279422016	tested, below threshold	FALSE
+eqtl	S12	CIMA	NKT_IFNG	0.192559998941275	tested, below threshold	FALSE
+eqtl	S12	CIMA	Immature_T_CABP4	0.319153219796167	tested, below threshold	FALSE
+eqtl	S12	CIMA	Proliferative_T_MKI67	0.225141281974534	tested, below threshold	FALSE
+eqtl	S12	CIMA	NK_bright_XCL1	0.159152986621044	tested, below threshold	FALSE
+eqtl	S12	CIMA	Transitional_NK_GZMK	0.146245743338294	tested, below threshold	FALSE
+eqtl	S12	CIMA	Mature_NK_dim_FCGR3A	0.455432225460573	tested, below threshold	FALSE
+eqtl	S12	CIMA	Terminal_NK_dim_CD160neg	0.358752927932804	tested, below threshold	FALSE
+eqtl	S12	CIMA	Proliferative_NK_MKI67	0.19278673590172	tested, below threshold	FALSE
+eqtl	S12	CIMA	ILC2_IL2RA	0.234661259916795	tested, below threshold	FALSE
+eqtl	S12	CIMA	cMono_CD14	0.242838359832131	tested, below threshold	FALSE
+eqtl	S12	CIMA	cMono_IL1B	0.091539475721298	tested, below threshold	FALSE
+eqtl	S12	CIMA	cMono_IFI44L	0.478130986597408	tested, below threshold	FALSE
+eqtl	S12	CIMA	cMono_CXCL10	0.111008907874776	tested, below threshold	FALSE
+eqtl	S12	CIMA	intMono_GFRA2	0.2656860748837	tested, below threshold	FALSE
+eqtl	S12	CIMA	ncMono_FCGR3A	0.209803098079936	tested, below threshold	FALSE
+eqtl	S12	CIMA	ncMono_C1QA	0.432568288267709	tested, below threshold	FALSE
+eqtl	S12	CIMA	ncMono_IFIT1	0.284742450189038	tested, below threshold	FALSE
+eqtl	S12	CIMA	DC1_CLEC9A	0.116982640526094	tested, below threshold	FALSE
+eqtl	S12	CIMA	DC2_CD1C	0.36144947176631	tested, below threshold	FALSE
+eqtl	S12	CIMA	DC_CSF2RA	0.1793451593036	tested, below threshold	FALSE
+eqtl	S12	CIMA	pDC_IRF4	0.370731346070329	tested, below threshold	FALSE
+eqtl	S12	CIMA	HSPC_CD34	0.342596484449233	tested, below threshold	FALSE
+eqtl	S12	CIMA	MK_GP9	0.620648904602506	tested, below threshold	FALSE
+eqtl	S12	OneK1K	B_naive	0.408973324809272	tested, below threshold	FALSE
+eqtl	S12	OneK1K	B_intermediate	0.154033191880121	tested, below threshold	FALSE
+eqtl	S12	OneK1K	B_memory	0.229465338713608	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD4_Naive	0.230765826418354	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD4_TCM	0.205972652079899	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD4_TEM	0.13385764286058	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD4_CTL	0.132947375188098	tested, below threshold	FALSE
+eqtl	S12	OneK1K	Treg	0.163116916646654	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD8_Naive	0.25547401030073	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD8_TCM	0.0955831974893748	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD8_TEM	0.193337820179756	tested, below threshold	FALSE
+eqtl	S12	OneK1K	MAIT	0.199116184512428	tested, below threshold	FALSE
+eqtl	S12	OneK1K	gdT	0.248568520008279	tested, below threshold	FALSE
+eqtl	S12	OneK1K	NK	0.147377548258881	tested, below threshold	FALSE
+eqtl	S12	OneK1K	NK_CD56bright	0.105106351897696	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD14_Mono	0.522523831879388	tested, below threshold	FALSE
+eqtl	S12	OneK1K	CD16_Mono	0.13980832291411	tested, below threshold	FALSE
+eqtl	S12	FUSION	Type_1	0.209462069515942	tested, below threshold	FALSE
+eqtl	S12	FUSION	Type_2a	0.796930260223279	tested, below threshold	FALSE
+eqtl	S12	FUSION	Type_2x	0.314541597846846	tested, below threshold	FALSE
+eqtl	S12	FUSION	Satellite_Cell	0.242924964095171	tested, below threshold	FALSE
+eqtl	S12	FUSION	FAP	0.365030550000266	tested, below threshold	FALSE
+eqtl	S12	FUSION	Smooth_Muscle	0.341469863422841	tested, below threshold	FALSE
+eqtl	S12	FUSION	Endothelial	0.428292954011067	tested, below threshold	FALSE
+eqtl	S12	FUSION	NMJ	0.0857820554425138	tested, below threshold	FALSE
+eqtl	S12	FUSION	Macrophage	0.177473082701022	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.PBMC	0.796043555555393	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.B	0.65778386272226	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.CD4_T	0.530930289872899	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.CD8_T	0.302719302793851	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.other_T	0.462880171022754	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.NK	0.273088719472921	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.Mono	0.549148168263754	tested, below threshold	FALSE
+eqtl	S12	CASCADE	l1.DC	0.166752154155351	tested, below threshold	FALSE
+caqtl	S12	CIMA	Transitional_B_MME	0.372769406922453	tested, below threshold	FALSE
+caqtl	S12	CIMA	Bn_TCL1A	0.652876214914803	tested, below threshold	FALSE
+caqtl	S12	CIMA	Unswitched_Bm_CD1C	0.162106342483977	tested, below threshold	FALSE
+caqtl	S12	CIMA	pre-Switched_Bm_JAM3	0.129628667198711	tested, below threshold	FALSE
+caqtl	S12	CIMA	Switched_Bm_IGHDneg	0.317827175048486	tested, below threshold	FALSE
+caqtl	S12	CIMA	Switched_Bm_IGHE	0.331789767568761	tested, below threshold	FALSE
+caqtl	S12	CIMA	Switched_activated_Bm_CD86	0.180001161248802	tested, below threshold	FALSE
+caqtl	S12	CIMA	Atypical_Bm_ITGAX	0.633308844700778	tested, below threshold	FALSE
+caqtl	S12	CIMA	Plasma_IGHA1	0.106643506126854	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Tn_CCR7	0.78897317833632	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Tcm_CXCR5	0.191887308672407	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Tcm_IFI44L	0.4936693604498	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Th_LMNA	0.321437177999665	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Th_TNFRSF11A	0.098805505460912	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Th1-like_GZMK	0.454580848087515	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Th17-like_RORC	0.281234013945672	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Tfh-like_CXCR5	0.350928748058501	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Tem_CCR7neg	0.265167226077522	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_CTL_GZMH	0.912850894042495	colocalized	FALSE
+caqtl	S12	CIMA	CD4_Treg_FOXP3	0.242125019008227	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Treg_FCRL3	0.222150649474237	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD4_Tr1_IL10	0.178006648033916	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD8_Tn_CCR7	0.380003422311828	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD8_Tem_CCR7neg	0.20553128258249	tested, below threshold	FALSE
+caqtl	S12	CIMA	CD8_CTL_GZMB	0.407587877264214	tested, below threshold	FALSE
+caqtl	S12	CIMA	MAIT_SLC4A10	0.780996880508941	tested, below threshold	FALSE
+caqtl	S12	CIMA	gdT2_GZMH	0.398005461093361	tested, below threshold	FALSE
+caqtl	S12	CIMA	gdT2_IL12RB2	0.54913967044702	tested, below threshold	FALSE
+caqtl	S12	CIMA	NKT_NCR1	0.740151850127443	tested, below threshold	FALSE
+caqtl	S12	CIMA	Proliferative_T_MKI67	0.240203772715948	tested, below threshold	FALSE
+caqtl	S12	CIMA	NK_bright_XCL1	0.6954845638114	tested, below threshold	FALSE
+caqtl	S12	CIMA	Transitional_NK_GZMK	0.288666016856025	tested, below threshold	FALSE
+caqtl	S12	CIMA	Mature_NK_dim_FCGR3A	0.43908884428746	tested, below threshold	FALSE
+caqtl	S12	CIMA	cMono_CD14	0.317873110432512	tested, below threshold	FALSE
+caqtl	S12	CIMA	cMono_IL1B	0.328032893330544	tested, below threshold	FALSE
+caqtl	S12	CIMA	cMono_IFI44L	0.92624459794382	colocalized	FALSE
+caqtl	S12	CIMA	intMono_GFRA2	0.877441656415321	colocalized	FALSE
+caqtl	S12	CIMA	ncMono_FCGR3A	0.280594666076538	tested, below threshold	FALSE
+caqtl	S12	CIMA	ncMono_C1QA	0.155910333442021	tested, below threshold	FALSE
+caqtl	S12	CIMA	DC2_CD1C	0.476967378306479	tested, below threshold	FALSE
+caqtl	S12	CIMA	pDC_IRF4	0.1789770074096	tested, below threshold	FALSE
+caqtl	S12	CIMA	MK_GP9	0.262454374269004	tested, below threshold	FALSE
+caqtl	S12	FUSION	Type_1	0.968635040698457	colocalized	FALSE
+caqtl	S12	FUSION	Type_2a	0.885478890618424	colocalized	FALSE
+caqtl	S12	FUSION	Type_2x	0.576180982408308	tested, below threshold	FALSE
+caqtl	S12	FUSION	Satellite_Cell	0.832498815472715	colocalized	FALSE
+caqtl	S12	FUSION	FAP	0.68518843769459	tested, below threshold	FALSE
+caqtl	S12	FUSION	Adipocyte	0.543833944203373	tested, below threshold	FALSE
+caqtl	S12	FUSION	Smooth_Muscle	0.404800310350207	tested, below threshold	FALSE
+caqtl	S12	FUSION	Endothelial	0.885705951100458	colocalized	FALSE
+caqtl	S12	FUSION	NMJ	0.829543727263977	colocalized	FALSE
+caqtl	S12	FUSION	Neuronal	0.531467437850702	tested, below threshold	FALSE
+caqtl	S12	FUSION	Macrophage	0.401493947597019	tested, below threshold	FALSE
+caqtl	S12	FUSION	T_cell	0.565362329535153	tested, below threshold	FALSE
+caqtl	S12	CASCADE	l1.PBMC	0.986225147904213	colocalized	FALSE
+caqtl	S12	CASCADE	l1.B	0.979399432315238	colocalized	FALSE
+caqtl	S12	CASCADE	l1.CD4_T	0.993049749591852	colocalized	FALSE
+caqtl	S12	CASCADE	l1.CD8_T	0.943339606360572	colocalized	FALSE
+caqtl	S12	CASCADE	l1.other_T	0.877978514923765	colocalized	FALSE
+caqtl	S12	CASCADE	l1.NK	0.96102400136344	colocalized	FALSE
+caqtl	S12	CASCADE	l1.Mono	0.930907839673436	colocalized	FALSE
+caqtl	S12	CASCADE	l1.DC	0.986667822783052	colocalized	FALSE
+target	S13	FUSION	Type_1		no colocalization	FALSE
+target	S13	FUSION	Type_2a		no colocalization	FALSE
+target	S13	FUSION	Type_2x		no colocalization	FALSE
+target	S13	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S13	FUSION	FAP		no colocalization	FALSE
+target	S13	FUSION	Adipocyte		no colocalization	FALSE
+target	S13	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S13	FUSION	Endothelial		no colocalization	FALSE
+target	S13	FUSION	NMJ		no colocalization	FALSE
+target	S13	FUSION	Neuronal		no data	FALSE
+target	S13	FUSION	Macrophage		no colocalization	FALSE
+target	S13	FUSION	T_cell		no colocalization	FALSE
+target	S13	CASCADE	l1.PBMC		no colocalization	FALSE
+target	S13	CASCADE	l1.B		no colocalization	FALSE
+target	S13	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S13	CASCADE	l1.CD8_T		no colocalization	FALSE
+target	S13	CASCADE	l1.other_T		no colocalization	FALSE
+target	S13	CASCADE	l1.NK		no colocalization	FALSE
+target	S13	CASCADE	l1.Mono		no colocalization	FALSE
+target	S13	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S13	CIMA	Transitional_B_MME	0.0103544353355948	tested, below threshold	FALSE
+eqtl	S13	CIMA	Bn_TCL1A	0.0181256840207701	tested, below threshold	FALSE
+eqtl	S13	CIMA	Bn_IFIT3	0.0091075151449649	tested, below threshold	FALSE
+eqtl	S13	CIMA	Bn_IL6	0.0097766100737348	tested, below threshold	FALSE
+eqtl	S13	CIMA	Unswitched_Bm_CD1C	0.0076831590804168	tested, below threshold	FALSE
+eqtl	S13	CIMA	Unswitched_Bm_IL6	0.0087393726453219	tested, below threshold	FALSE
+eqtl	S13	CIMA	pre-Switched_Bm_JAM3	0.014238849059125	tested, below threshold	FALSE
+eqtl	S13	CIMA	Switched_Bm_IGHDneg	0.0075287740578914	tested, below threshold	FALSE
+eqtl	S13	CIMA	Switched_Bm_IGHE	0.0050813804462589	tested, below threshold	FALSE
+eqtl	S13	CIMA	Switched_activated_Bm_CD86	0.0079090297864166	tested, below threshold	FALSE
+eqtl	S13	CIMA	Atypical_Bm_ITGAX	0.0142672281150131	tested, below threshold	FALSE
+eqtl	S13	CIMA	Plasmablast_MKI67	0.0100256452369587	tested, below threshold	FALSE
+eqtl	S13	CIMA	Plasma_IGHA1	0.0309659594490883	tested, below threshold	FALSE
+eqtl	S13	CIMA	Plasma_IGHG1	0.0217859815696496	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tn_CCR7	0.0358654377965578	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tn_CXCR5	0.0103646954246264	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tn_LIMS1	0.0079464894343093	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tn_SOX4	0.0103795994941338	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tcm_CXCR5	0.0075430330097355	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tcm_IFI44L	0.0076342003889896	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th_CCR4	0.0069722986359101	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th_CR1	0.0094982467612969	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th_LMNA	0.0074741777476705	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th_TNFRSF11A	0.010998282763834	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th1-like_GZMK	0.0148503681053493	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th17-like_RORC	0.0148009824275272	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Th22-like_CCR10	0.0064435855251727	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tfh-like_CXCR5	0.0125972083863139	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tem_CCR7neg	0.0058685502675982	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_CTL_GZMH	0.0077951781203596	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Treg_FOXP3	0.0065253897633154	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Treg_FCRL3	0.0112400450649058	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD4_Tr1_IL10	0.0056568286571836	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_Tn_CCR7	0.03481954381256	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_Tn_SOX4	0.0068723080223975	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_Tcm_IFI44L	0.0084245835246324	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_Tem_CCR7neg	0.0203979232624292	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_CTL_GZMK	0.0117359965259353	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_CTL_GZMB	0.035718944540285	tested, below threshold	FALSE
+eqtl	S13	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S13	CIMA	MAIT_SLC4A10	0.0088450177056248	tested, below threshold	FALSE
+eqtl	S13	CIMA	gdT1_TRDV1	0.0053358381890651	tested, below threshold	FALSE
+eqtl	S13	CIMA	gdT2_GZMK	0.0109003708603061	tested, below threshold	FALSE
+eqtl	S13	CIMA	gdT2_GZMH	0.0072802018293262	tested, below threshold	FALSE
+eqtl	S13	CIMA	gdT2_IL12RB2	0.0112577936818373	tested, below threshold	FALSE
+eqtl	S13	CIMA	NKT_NCR1	0.023197114292871	tested, below threshold	FALSE
+eqtl	S13	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S13	CIMA	Immature_T_CABP4	0.0187194876922253	tested, below threshold	FALSE
+eqtl	S13	CIMA	Proliferative_T_MKI67	0.0074703068669752	tested, below threshold	FALSE
+eqtl	S13	CIMA	NK_bright_XCL1	0.0055151796673768	tested, below threshold	FALSE
+eqtl	S13	CIMA	Transitional_NK_GZMK	0.0075798252443846	tested, below threshold	FALSE
+eqtl	S13	CIMA	Mature_NK_dim_FCGR3A	0.0069420718314207	tested, below threshold	FALSE
+eqtl	S13	CIMA	Terminal_NK_dim_CD160neg	0.0201033058290451	tested, below threshold	FALSE
+eqtl	S13	CIMA	Proliferative_NK_MKI67	0.0066043797141828	tested, below threshold	FALSE
+eqtl	S13	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S13	CIMA	cMono_CD14	0.0109576499794174	tested, below threshold	FALSE
+eqtl	S13	CIMA	cMono_IL1B	0.0059441177680099	tested, below threshold	FALSE
+eqtl	S13	CIMA	cMono_IFI44L	0.0141715830117932	tested, below threshold	FALSE
+eqtl	S13	CIMA	cMono_CXCL10	0.0084897056199488	tested, below threshold	FALSE
+eqtl	S13	CIMA	intMono_GFRA2	0.0101413453726833	tested, below threshold	FALSE
+eqtl	S13	CIMA	ncMono_FCGR3A	0.0208363642102605	tested, below threshold	FALSE
+eqtl	S13	CIMA	ncMono_C1QA	0.0071530624634675	tested, below threshold	FALSE
+eqtl	S13	CIMA	ncMono_IFIT1	0.0075832255749346	tested, below threshold	FALSE
+eqtl	S13	CIMA	DC1_CLEC9A	0.0069399489421177	tested, below threshold	FALSE
+eqtl	S13	CIMA	DC2_CD1C	0.006094715293693	tested, below threshold	FALSE
+eqtl	S13	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S13	CIMA	pDC_IRF4	0.0100278622001701	tested, below threshold	FALSE
+eqtl	S13	CIMA	HSPC_CD34	0.0089153835589134	tested, below threshold	FALSE
+eqtl	S13	CIMA	MK_GP9	0.0062823380443162	tested, below threshold	FALSE
+eqtl	S13	OneK1K	B_naive	0.0532553699152847	tested, below threshold	FALSE
+eqtl	S13	OneK1K	B_intermediate	0.0674288664941966	tested, below threshold	FALSE
+eqtl	S13	OneK1K	B_memory	0.207495689509625	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD4_Naive	0.101639800524372	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD4_TCM	0.384935662604563	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD4_TEM	0.136296523016916	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD4_CTL	0.0861691378056874	tested, below threshold	FALSE
+eqtl	S13	OneK1K	Treg	0.0849906620256685	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD8_Naive	0.108624502716201	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD8_TCM	0.365092305934544	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD8_TEM	0.0855621171677516	tested, below threshold	FALSE
+eqtl	S13	OneK1K	MAIT	0.0673181648406933	tested, below threshold	FALSE
+eqtl	S13	OneK1K	gdT	0.0662866995613365	tested, below threshold	FALSE
+eqtl	S13	OneK1K	NK	0.0774143376363601	tested, below threshold	FALSE
+eqtl	S13	OneK1K	NK_CD56bright	0.0921689536082828	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD14_Mono	0.0466606923478521	tested, below threshold	FALSE
+eqtl	S13	OneK1K	CD16_Mono	0.0622602073887069	tested, below threshold	FALSE
+eqtl	S13	FUSION	Type_1	0.0206101235929566	tested, below threshold	FALSE
+eqtl	S13	FUSION	Type_2a	0.0246556281214166	tested, below threshold	FALSE
+eqtl	S13	FUSION	Type_2x	0.0064232676363185	tested, below threshold	FALSE
+eqtl	S13	FUSION	Satellite_Cell	0.0056913690918733	tested, below threshold	FALSE
+eqtl	S13	FUSION	FAP	0.0067128907342205	tested, below threshold	FALSE
+eqtl	S13	FUSION	Smooth_Muscle	0.0085344036621682	tested, below threshold	FALSE
+eqtl	S13	FUSION	Endothelial	0.0084049504962004	tested, below threshold	FALSE
+eqtl	S13	FUSION	NMJ	0.0090853875964181	tested, below threshold	FALSE
+eqtl	S13	FUSION	Macrophage	0.0096274527861936	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.PBMC	0.0419126853603752	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.B	0.0204361978391351	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.CD4_T	0.0307559883665112	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.CD8_T	0.0374683786667948	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.other_T	0.0306175220631847	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.NK	0.0338016701949222	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.Mono	0.0501334878624415	tested, below threshold	FALSE
+eqtl	S13	CASCADE	l1.DC	0.0328328018778424	tested, below threshold	FALSE
+caqtl	S13	CIMA	Transitional_B_MME	0.0447036100468259	tested, below threshold	FALSE
+caqtl	S13	CIMA	Bn_TCL1A	0.0342692409294336	tested, below threshold	FALSE
+caqtl	S13	CIMA	Unswitched_Bm_CD1C	0.0385849866178936	tested, below threshold	FALSE
+caqtl	S13	CIMA	pre-Switched_Bm_JAM3	0.0300001592163485	tested, below threshold	FALSE
+caqtl	S13	CIMA	Switched_Bm_IGHDneg	0.0396562644989831	tested, below threshold	FALSE
+caqtl	S13	CIMA	Switched_Bm_IGHE	0.0310460944329341	tested, below threshold	FALSE
+caqtl	S13	CIMA	Switched_activated_Bm_CD86	0.0361576329971692	tested, below threshold	FALSE
+caqtl	S13	CIMA	Atypical_Bm_ITGAX	0.0327093918522953	tested, below threshold	FALSE
+caqtl	S13	CIMA	Plasma_IGHA1	0.0325265977598785	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Tn_CCR7	0.0505353235451171	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Tcm_CXCR5	0.0198986533121805	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Tcm_IFI44L	0.0344353180474587	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Th_LMNA	0.0295066667505445	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Th_TNFRSF11A	0.0311775771643656	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Th1-like_GZMK	0.0326991095964446	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Th17-like_RORC	0.0387400100743973	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Tfh-like_CXCR5	0.0304086789536345	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Tem_CCR7neg	0.0671479359016317	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_CTL_GZMH	0.0331755319096677	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Treg_FOXP3	0.0368389420845331	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Treg_FCRL3	0.0441452783093962	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD4_Tr1_IL10	0.0225887018027122	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD8_Tn_CCR7	0.0318239895415562	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD8_Tem_CCR7neg	0.0501630708394717	tested, below threshold	FALSE
+caqtl	S13	CIMA	CD8_CTL_GZMB	0.0555998610253401	tested, below threshold	FALSE
+caqtl	S13	CIMA	MAIT_SLC4A10	0.0476717655748214	tested, below threshold	FALSE
+caqtl	S13	CIMA	gdT2_GZMH	0.0333491344085065	tested, below threshold	FALSE
+caqtl	S13	CIMA	gdT2_IL12RB2	0.0509841115347525	tested, below threshold	FALSE
+caqtl	S13	CIMA	NKT_NCR1	0.0284812093796494	tested, below threshold	FALSE
+caqtl	S13	CIMA	Proliferative_T_MKI67	0.0252254772081598	tested, below threshold	FALSE
+caqtl	S13	CIMA	NK_bright_XCL1	0.0329088705028975	tested, below threshold	FALSE
+caqtl	S13	CIMA	Transitional_NK_GZMK	0.0352761185500688	tested, below threshold	FALSE
+caqtl	S13	CIMA	Mature_NK_dim_FCGR3A	0.0487706181737298	tested, below threshold	FALSE
+caqtl	S13	CIMA	cMono_CD14	0.0428705217131514	tested, below threshold	FALSE
+caqtl	S13	CIMA	cMono_IL1B	0.0082246224253073	tested, below threshold	FALSE
+caqtl	S13	CIMA	cMono_IFI44L	0.0315304442373134	tested, below threshold	FALSE
+caqtl	S13	CIMA	intMono_GFRA2	0.0304783042354592	tested, below threshold	FALSE
+caqtl	S13	CIMA	ncMono_FCGR3A	0.0349139557456332	tested, below threshold	FALSE
+caqtl	S13	CIMA	ncMono_C1QA	0.0328626103560553	tested, below threshold	FALSE
+caqtl	S13	CIMA	DC2_CD1C	0.0367063061256544	tested, below threshold	FALSE
+caqtl	S13	CIMA	pDC_IRF4	0.0299770942120142	tested, below threshold	FALSE
+caqtl	S13	CIMA	MK_GP9	0.0144481940453302	tested, below threshold	FALSE
+caqtl	S13	FUSION	Type_1	0.0636308720168247	tested, below threshold	FALSE
+caqtl	S13	FUSION	Type_2a	0.0573056192001082	tested, below threshold	FALSE
+caqtl	S13	FUSION	Type_2x	0.0891517934186977	tested, below threshold	FALSE
+caqtl	S13	FUSION	Satellite_Cell	0.0239255939342511	tested, below threshold	FALSE
+caqtl	S13	FUSION	FAP	0.0133129485724904	tested, below threshold	FALSE
+caqtl	S13	FUSION	Adipocyte	0.0104457350058611	tested, below threshold	FALSE
+caqtl	S13	FUSION	Smooth_Muscle	0.0215559160581394	tested, below threshold	FALSE
+caqtl	S13	FUSION	Endothelial	0.0446284254083594	tested, below threshold	FALSE
+caqtl	S13	FUSION	NMJ	0.0109409706260817	tested, below threshold	FALSE
+caqtl	S13	FUSION	Neuronal		no data	FALSE
+caqtl	S13	FUSION	Macrophage	0.0186937399002648	tested, below threshold	FALSE
+caqtl	S13	FUSION	T_cell	0.017158917245762	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.PBMC	0.13730814138561	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.B	0.112281037193072	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.CD4_T	0.125368068403264	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.CD8_T	0.112379032509401	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.other_T	0.0767074112298016	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.NK	0.112368831291173	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.Mono	0.112044693118161	tested, below threshold	FALSE
+caqtl	S13	CASCADE	l1.DC	0.0682896006794994	tested, below threshold	FALSE
+target	S14	FUSION	Type_1		no colocalization	FALSE
+target	S14	FUSION	Type_2a		no colocalization	FALSE
+target	S14	FUSION	Type_2x		no colocalization	FALSE
+target	S14	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S14	FUSION	FAP		no colocalization	FALSE
+target	S14	FUSION	Adipocyte		no colocalization	FALSE
+target	S14	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S14	FUSION	Endothelial		no colocalization	FALSE
+target	S14	FUSION	NMJ		no colocalization	FALSE
+target	S14	FUSION	Neuronal		no colocalization	FALSE
+target	S14	FUSION	Macrophage		no colocalization	FALSE
+target	S14	FUSION	T_cell		no colocalization	FALSE
+target	S14	CASCADE	l1.PBMC		no colocalization	FALSE
+target	S14	CASCADE	l1.B		no colocalization	FALSE
+target	S14	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S14	CASCADE	l1.CD8_T		no colocalization	FALSE
+target	S14	CASCADE	l1.other_T		no colocalization	FALSE
+target	S14	CASCADE	l1.NK		no colocalization	FALSE
+target	S14	CASCADE	l1.Mono		no colocalization	FALSE
+target	S14	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S14	CIMA	Transitional_B_MME	0.0094438868477773	tested, below threshold	FALSE
+eqtl	S14	CIMA	Bn_TCL1A	0.0097996073084803	tested, below threshold	FALSE
+eqtl	S14	CIMA	Bn_IFIT3	0.0064932569561889	tested, below threshold	FALSE
+eqtl	S14	CIMA	Bn_IL6	0.0715145794889017	tested, below threshold	FALSE
+eqtl	S14	CIMA	Unswitched_Bm_CD1C	0.0102296381440405	tested, below threshold	FALSE
+eqtl	S14	CIMA	Unswitched_Bm_IL6	0.0089824348261534	tested, below threshold	FALSE
+eqtl	S14	CIMA	pre-Switched_Bm_JAM3	0.014524279402257	tested, below threshold	FALSE
+eqtl	S14	CIMA	Switched_Bm_IGHDneg	0.007320640094746	tested, below threshold	FALSE
+eqtl	S14	CIMA	Switched_Bm_IGHE	0.0096964823090842	tested, below threshold	FALSE
+eqtl	S14	CIMA	Switched_activated_Bm_CD86	0.0087104730252668	tested, below threshold	FALSE
+eqtl	S14	CIMA	Atypical_Bm_ITGAX	0.0088885415757012	tested, below threshold	FALSE
+eqtl	S14	CIMA	Plasmablast_MKI67	0.0026227690772144	tested, below threshold	FALSE
+eqtl	S14	CIMA	Plasma_IGHA1	0.0086171014879401	tested, below threshold	FALSE
+eqtl	S14	CIMA	Plasma_IGHG1	0.0108285985177753	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tn_CCR7	0.0168555617481997	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tn_CXCR5	0.0089747631826527	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tn_LIMS1	0.0070646139761116	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tn_SOX4	0.0116488072994043	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tcm_CXCR5	0.0077050373082812	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tcm_IFI44L	0.020177118860503	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th_CCR4	0.0113456771205109	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th_CR1	0.009789981261658	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th_LMNA	0.0066804712817017	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th_TNFRSF11A	0.0132714345159846	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th1-like_GZMK	0.0089131888913152	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th17-like_RORC	0.0118755269659306	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Th22-like_CCR10	0.0099828540703305	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tfh-like_CXCR5	0.0078450908769017	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tem_CCR7neg	0.0097475515899871	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_CTL_GZMH	0.0087441699794862	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Treg_FOXP3	0.0102931659707506	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Treg_FCRL3	0.0133105036717334	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD4_Tr1_IL10	0.011848050581258	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_Tn_CCR7	0.01018293420621	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_Tn_SOX4	0.0108391985714893	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_Tcm_IFI44L	0.0085184012221611	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_Tem_CCR7neg	0.0274311740848474	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_CTL_GZMK	0.0087739087582224	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_CTL_GZMB	0.0167229010074276	tested, below threshold	FALSE
+eqtl	S14	CIMA	CD8_CTL_IFI44L	0.0101759422758497	tested, below threshold	FALSE
+eqtl	S14	CIMA	MAIT_SLC4A10	0.008441459103235	tested, below threshold	FALSE
+eqtl	S14	CIMA	gdT1_TRDV1	0.0071198988102229	tested, below threshold	FALSE
+eqtl	S14	CIMA	gdT2_GZMK	0.0096590662481665	tested, below threshold	FALSE
+eqtl	S14	CIMA	gdT2_GZMH	0.008615055588194	tested, below threshold	FALSE
+eqtl	S14	CIMA	gdT2_IL12RB2	0.0156436445449775	tested, below threshold	FALSE
+eqtl	S14	CIMA	NKT_NCR1	0.0340924836143488	tested, below threshold	FALSE
+eqtl	S14	CIMA	NKT_IFNG	0.0081455578295088	tested, below threshold	FALSE
+eqtl	S14	CIMA	Immature_T_CABP4	0.0082210264161834	tested, below threshold	FALSE
+eqtl	S14	CIMA	Proliferative_T_MKI67	0.0076976256610421	tested, below threshold	FALSE
+eqtl	S14	CIMA	NK_bright_XCL1	0.0076662469009545	tested, below threshold	FALSE
+eqtl	S14	CIMA	Transitional_NK_GZMK	0.0102991642289945	tested, below threshold	FALSE
+eqtl	S14	CIMA	Mature_NK_dim_FCGR3A	0.0094746233710812	tested, below threshold	FALSE
+eqtl	S14	CIMA	Terminal_NK_dim_CD160neg	0.0087486308465674	tested, below threshold	FALSE
+eqtl	S14	CIMA	Proliferative_NK_MKI67	0.0140614610776682	tested, below threshold	FALSE
+eqtl	S14	CIMA	ILC2_IL2RA	0.0116106407977403	tested, below threshold	FALSE
+eqtl	S14	CIMA	cMono_CD14	0.0075104768894708	tested, below threshold	FALSE
+eqtl	S14	CIMA	cMono_IL1B	0.0127562552680236	tested, below threshold	FALSE
+eqtl	S14	CIMA	cMono_IFI44L	0.0069155919048583	tested, below threshold	FALSE
+eqtl	S14	CIMA	cMono_CXCL10	0.0088283092250723	tested, below threshold	FALSE
+eqtl	S14	CIMA	intMono_GFRA2	0.00282506831423	tested, below threshold	FALSE
+eqtl	S14	CIMA	ncMono_FCGR3A	0.0089823674814903	tested, below threshold	FALSE
+eqtl	S14	CIMA	ncMono_C1QA	0.0095694903030974	tested, below threshold	FALSE
+eqtl	S14	CIMA	ncMono_IFIT1	0.0027929674911959	tested, below threshold	FALSE
+eqtl	S14	CIMA	DC1_CLEC9A	0.0155996196375407	tested, below threshold	FALSE
+eqtl	S14	CIMA	DC2_CD1C	0.0141487949394604	tested, below threshold	FALSE
+eqtl	S14	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S14	CIMA	pDC_IRF4	0.0105374040858437	tested, below threshold	FALSE
+eqtl	S14	CIMA	HSPC_CD34	0.0133473226555882	tested, below threshold	FALSE
+eqtl	S14	CIMA	MK_GP9	0.0077049796840415	tested, below threshold	FALSE
+eqtl	S14	OneK1K	B_naive	0.0133326759000164	tested, below threshold	FALSE
+eqtl	S14	OneK1K	B_intermediate	0.0100463252480457	tested, below threshold	FALSE
+eqtl	S14	OneK1K	B_memory	0.0082373891604336	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD4_Naive	0.022629764984651	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD4_TCM	0.0301080240217059	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD4_TEM	0.0162878657495513	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD4_CTL	0.0194213114041192	tested, below threshold	FALSE
+eqtl	S14	OneK1K	Treg	0.0115389951812779	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD8_Naive	0.0073942021178557	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD8_TCM	0.0070343207972923	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD8_TEM	0.0125897895527362	tested, below threshold	FALSE
+eqtl	S14	OneK1K	MAIT	0.0101945009926159	tested, below threshold	FALSE
+eqtl	S14	OneK1K	gdT	0.0084001652258738	tested, below threshold	FALSE
+eqtl	S14	OneK1K	NK	0.0283840996711347	tested, below threshold	FALSE
+eqtl	S14	OneK1K	NK_CD56bright	0.0125600273545765	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD14_Mono	0.0468107007905644	tested, below threshold	FALSE
+eqtl	S14	OneK1K	CD16_Mono	0.0056294989465488	tested, below threshold	FALSE
+eqtl	S14	FUSION	Type_1	0.0128531461453515	tested, below threshold	FALSE
+eqtl	S14	FUSION	Type_2a	0.0655763420208391	tested, below threshold	FALSE
+eqtl	S14	FUSION	Type_2x	0.0350711226302342	tested, below threshold	FALSE
+eqtl	S14	FUSION	Satellite_Cell	0.0508981694017641	tested, below threshold	FALSE
+eqtl	S14	FUSION	FAP	0.0105844205779482	tested, below threshold	FALSE
+eqtl	S14	FUSION	Smooth_Muscle	0.0632653765046407	tested, below threshold	FALSE
+eqtl	S14	FUSION	Endothelial	0.0184229819349998	tested, below threshold	FALSE
+eqtl	S14	FUSION	NMJ	0.0715132338981006	tested, below threshold	FALSE
+eqtl	S14	FUSION	Macrophage	0.0083162684446313	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.PBMC	0.0570082150112319	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.B	0.0485410929510809	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.CD4_T	0.0905507462339908	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.CD8_T	0.0793654589697166	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.other_T	0.0344100786515592	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.NK	0.0871804371760774	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.Mono	0.0099535658121078	tested, below threshold	FALSE
+eqtl	S14	CASCADE	l1.DC	0.03343403369862	tested, below threshold	FALSE
+caqtl	S14	CIMA	Transitional_B_MME	0.0101122229938462	tested, below threshold	FALSE
+caqtl	S14	CIMA	Bn_TCL1A	0.0458900542971325	tested, below threshold	FALSE
+caqtl	S14	CIMA	Unswitched_Bm_CD1C	0.0075259268818204	tested, below threshold	FALSE
+caqtl	S14	CIMA	pre-Switched_Bm_JAM3	0.0065496823324251	tested, below threshold	FALSE
+caqtl	S14	CIMA	Switched_Bm_IGHDneg	0.0073493337769595	tested, below threshold	FALSE
+caqtl	S14	CIMA	Switched_Bm_IGHE	0.0055393242886385	tested, below threshold	FALSE
+caqtl	S14	CIMA	Switched_activated_Bm_CD86	0.0081267641511974	tested, below threshold	FALSE
+caqtl	S14	CIMA	Atypical_Bm_ITGAX	0.0080963591620859	tested, below threshold	FALSE
+caqtl	S14	CIMA	Plasma_IGHA1	0.0061576207580791	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Tn_CCR7	0.0170310487684473	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Tcm_CXCR5	0.0151516830230801	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Tcm_IFI44L	0.0086398338290593	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Th_LMNA	0.0062689124177433	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Th_TNFRSF11A	0.0069941901190355	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Th1-like_GZMK	0.0242321589975296	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Th17-like_RORC	0.0108631437771808	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Tfh-like_CXCR5	0.014516420008525	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Tem_CCR7neg	0.0229327167797189	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_CTL_GZMH	0.0086879751979522	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Treg_FOXP3	0.0116849530290761	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Treg_FCRL3	0.0040596013824233	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD4_Tr1_IL10	0.0079210228145423	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD8_Tn_CCR7	0.0073927394450791	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD8_Tem_CCR7neg	0.015757814687448	tested, below threshold	FALSE
+caqtl	S14	CIMA	CD8_CTL_GZMB	0.0150287550231947	tested, below threshold	FALSE
+caqtl	S14	CIMA	MAIT_SLC4A10	0.0204334126347685	tested, below threshold	FALSE
+caqtl	S14	CIMA	gdT2_GZMH	0.0069728550199562	tested, below threshold	FALSE
+caqtl	S14	CIMA	gdT2_IL12RB2	0.0169345562360365	tested, below threshold	FALSE
+caqtl	S14	CIMA	NKT_NCR1	0.0111260860510044	tested, below threshold	FALSE
+caqtl	S14	CIMA	Proliferative_T_MKI67	0.0032567793972713	tested, below threshold	FALSE
+caqtl	S14	CIMA	NK_bright_XCL1	0.01236574800899	tested, below threshold	FALSE
+caqtl	S14	CIMA	Transitional_NK_GZMK	0.0120457736426296	tested, below threshold	FALSE
+caqtl	S14	CIMA	Mature_NK_dim_FCGR3A	0.0187384412260995	tested, below threshold	FALSE
+caqtl	S14	CIMA	cMono_CD14	0.0590588146794198	tested, below threshold	FALSE
+caqtl	S14	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S14	CIMA	cMono_IFI44L	0.0250500094318744	tested, below threshold	FALSE
+caqtl	S14	CIMA	intMono_GFRA2	0.0065572497984748	tested, below threshold	FALSE
+caqtl	S14	CIMA	ncMono_FCGR3A	0.0484027442875123	tested, below threshold	FALSE
+caqtl	S14	CIMA	ncMono_C1QA	0.0073247845686037	tested, below threshold	FALSE
+caqtl	S14	CIMA	DC2_CD1C	0.0436823847695849	tested, below threshold	FALSE
+caqtl	S14	CIMA	pDC_IRF4	0.0101199943875268	tested, below threshold	FALSE
+caqtl	S14	CIMA	MK_GP9	0.0088015942365662	tested, below threshold	FALSE
+caqtl	S14	FUSION	Type_1	0.120266761605921	tested, below threshold	FALSE
+caqtl	S14	FUSION	Type_2a	0.127752271737482	tested, below threshold	FALSE
+caqtl	S14	FUSION	Type_2x	0.136026977272883	tested, below threshold	FALSE
+caqtl	S14	FUSION	Satellite_Cell	0.0326191843110656	tested, below threshold	FALSE
+caqtl	S14	FUSION	FAP	0.0801682005075682	tested, below threshold	FALSE
+caqtl	S14	FUSION	Adipocyte	0.029975480420256	tested, below threshold	FALSE
+caqtl	S14	FUSION	Smooth_Muscle	0.0486377994069896	tested, below threshold	FALSE
+caqtl	S14	FUSION	Endothelial	0.039915848255189	tested, below threshold	FALSE
+caqtl	S14	FUSION	NMJ	0.0968317557137087	tested, below threshold	FALSE
+caqtl	S14	FUSION	Neuronal	0.0212514828280545	tested, below threshold	FALSE
+caqtl	S14	FUSION	Macrophage	0.0095354149171721	tested, below threshold	FALSE
+caqtl	S14	FUSION	T_cell	0.0174654486846113	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.PBMC	0.294637027715839	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.B	0.0824895938209263	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.CD4_T	0.252213932011302	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.CD8_T	0.0915029108237761	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.other_T	0.0358239247472226	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.NK	0.0919622113298624	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.Mono	0.0860854991509946	tested, below threshold	FALSE
+caqtl	S14	CASCADE	l1.DC	0.0874687494726487	tested, below threshold	FALSE
+target	S15	FUSION	Type_1		no colocalization	FALSE
+target	S15	FUSION	Type_2a		no colocalization	FALSE
+target	S15	FUSION	Type_2x		no colocalization	FALSE
+target	S15	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S15	FUSION	FAP		no colocalization	FALSE
+target	S15	FUSION	Adipocyte		no colocalization	FALSE
+target	S15	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S15	FUSION	Endothelial		no colocalization	FALSE
+target	S15	FUSION	NMJ		no colocalization	FALSE
+target	S15	FUSION	Neuronal		no colocalization	FALSE
+target	S15	FUSION	Macrophage		no data	FALSE
+target	S15	FUSION	T_cell		no colocalization	FALSE
+target	S15	CASCADE	l1.PBMC		no data	FALSE
+target	S15	CASCADE	l1.B		no data	FALSE
+target	S15	CASCADE	l1.CD4_T		no data	FALSE
+target	S15	CASCADE	l1.CD8_T		no data	FALSE
+target	S15	CASCADE	l1.other_T		no data	FALSE
+target	S15	CASCADE	l1.NK		no data	FALSE
+target	S15	CASCADE	l1.Mono		no data	FALSE
+target	S15	CASCADE	l1.DC		no data	FALSE
+eqtl	S15	CIMA	Transitional_B_MME		no data	FALSE
+eqtl	S15	CIMA	Bn_TCL1A		no data	FALSE
+eqtl	S15	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S15	CIMA	Bn_IL6		no data	FALSE
+eqtl	S15	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+eqtl	S15	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S15	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+eqtl	S15	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+eqtl	S15	CIMA	Switched_Bm_IGHE		no data	FALSE
+eqtl	S15	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+eqtl	S15	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+eqtl	S15	CIMA	Plasmablast_MKI67		no data	FALSE
+eqtl	S15	CIMA	Plasma_IGHA1		no data	FALSE
+eqtl	S15	CIMA	Plasma_IGHG1		no data	FALSE
+eqtl	S15	CIMA	CD4_Tn_CCR7		no data	FALSE
+eqtl	S15	CIMA	CD4_Tn_CXCR5		no data	FALSE
+eqtl	S15	CIMA	CD4_Tn_LIMS1		no data	FALSE
+eqtl	S15	CIMA	CD4_Tn_SOX4		no data	FALSE
+eqtl	S15	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+eqtl	S15	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+eqtl	S15	CIMA	CD4_Th_CCR4		no data	FALSE
+eqtl	S15	CIMA	CD4_Th_CR1		no data	FALSE
+eqtl	S15	CIMA	CD4_Th_LMNA		no data	FALSE
+eqtl	S15	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+eqtl	S15	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+eqtl	S15	CIMA	CD4_Th17-like_RORC		no data	FALSE
+eqtl	S15	CIMA	CD4_Th22-like_CCR10		no data	FALSE
+eqtl	S15	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+eqtl	S15	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+eqtl	S15	CIMA	CD4_CTL_GZMH		no data	FALSE
+eqtl	S15	CIMA	CD4_Treg_FOXP3		no data	FALSE
+eqtl	S15	CIMA	CD4_Treg_FCRL3		no data	FALSE
+eqtl	S15	CIMA	CD4_Tr1_IL10		no data	FALSE
+eqtl	S15	CIMA	CD8_Tn_CCR7		no data	FALSE
+eqtl	S15	CIMA	CD8_Tn_SOX4		no data	FALSE
+eqtl	S15	CIMA	CD8_Tcm_IFI44L		no data	FALSE
+eqtl	S15	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+eqtl	S15	CIMA	CD8_CTL_GZMK		no data	FALSE
+eqtl	S15	CIMA	CD8_CTL_GZMB		no data	FALSE
+eqtl	S15	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S15	CIMA	MAIT_SLC4A10		no data	FALSE
+eqtl	S15	CIMA	gdT1_TRDV1		no data	FALSE
+eqtl	S15	CIMA	gdT2_GZMK		no data	FALSE
+eqtl	S15	CIMA	gdT2_GZMH		no data	FALSE
+eqtl	S15	CIMA	gdT2_IL12RB2		no data	FALSE
+eqtl	S15	CIMA	NKT_NCR1		no data	FALSE
+eqtl	S15	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S15	CIMA	Immature_T_CABP4		no data	FALSE
+eqtl	S15	CIMA	Proliferative_T_MKI67		no data	FALSE
+eqtl	S15	CIMA	NK_bright_XCL1		no data	FALSE
+eqtl	S15	CIMA	Transitional_NK_GZMK		no data	FALSE
+eqtl	S15	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+eqtl	S15	CIMA	Terminal_NK_dim_CD160neg		no data	FALSE
+eqtl	S15	CIMA	Proliferative_NK_MKI67		no data	FALSE
+eqtl	S15	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S15	CIMA	cMono_CD14		no data	FALSE
+eqtl	S15	CIMA	cMono_IL1B		no data	FALSE
+eqtl	S15	CIMA	cMono_IFI44L		no data	FALSE
+eqtl	S15	CIMA	cMono_CXCL10		no data	FALSE
+eqtl	S15	CIMA	intMono_GFRA2		no data	FALSE
+eqtl	S15	CIMA	ncMono_FCGR3A		no data	FALSE
+eqtl	S15	CIMA	ncMono_C1QA		no data	FALSE
+eqtl	S15	CIMA	ncMono_IFIT1		no data	FALSE
+eqtl	S15	CIMA	DC1_CLEC9A		no data	FALSE
+eqtl	S15	CIMA	DC2_CD1C		no data	FALSE
+eqtl	S15	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S15	CIMA	pDC_IRF4		no data	FALSE
+eqtl	S15	CIMA	HSPC_CD34		no data	FALSE
+eqtl	S15	CIMA	MK_GP9		no data	FALSE
+eqtl	S15	OneK1K	B_naive	0.0493422252702531	tested, below threshold	FALSE
+eqtl	S15	OneK1K	B_intermediate		no data	FALSE
+eqtl	S15	OneK1K	B_memory		no data	FALSE
+eqtl	S15	OneK1K	CD4_Naive	0.0549972430421366	tested, below threshold	FALSE
+eqtl	S15	OneK1K	CD4_TCM	0.0849776083561467	tested, below threshold	FALSE
+eqtl	S15	OneK1K	CD4_TEM	0.0553278900003679	tested, below threshold	FALSE
+eqtl	S15	OneK1K	CD4_CTL		no data	FALSE
+eqtl	S15	OneK1K	Treg		no data	FALSE
+eqtl	S15	OneK1K	CD8_Naive	0.0662063197869644	tested, below threshold	FALSE
+eqtl	S15	OneK1K	CD8_TCM		no data	FALSE
+eqtl	S15	OneK1K	CD8_TEM	0.0655313843259522	tested, below threshold	FALSE
+eqtl	S15	OneK1K	MAIT		no data	FALSE
+eqtl	S15	OneK1K	gdT		no data	FALSE
+eqtl	S15	OneK1K	NK	0.0543496681039073	tested, below threshold	FALSE
+eqtl	S15	OneK1K	NK_CD56bright		no data	FALSE
+eqtl	S15	OneK1K	CD14_Mono	0.0632628590925768	tested, below threshold	FALSE
+eqtl	S15	OneK1K	CD16_Mono		no data	FALSE
+eqtl	S15	FUSION	Type_1	0.0567361998579739	tested, below threshold	FALSE
+eqtl	S15	FUSION	Type_2a	0.022121694874777	tested, below threshold	FALSE
+eqtl	S15	FUSION	Type_2x	0.0343716445997104	tested, below threshold	FALSE
+eqtl	S15	FUSION	Satellite_Cell	0.0334539615385918	tested, below threshold	FALSE
+eqtl	S15	FUSION	FAP	0.024627935054921	tested, below threshold	FALSE
+eqtl	S15	FUSION	Smooth_Muscle	0.020644680600752	tested, below threshold	FALSE
+eqtl	S15	FUSION	Endothelial	0.0225728029917362	tested, below threshold	FALSE
+eqtl	S15	FUSION	NMJ	0.0237394128181806	tested, below threshold	FALSE
+eqtl	S15	FUSION	Macrophage		no data	FALSE
+eqtl	S15	CASCADE	l1.PBMC	0.0577124502481451	tested, below threshold	FALSE
+eqtl	S15	CASCADE	l1.B	0.065583986737794	tested, below threshold	FALSE
+eqtl	S15	CASCADE	l1.CD4_T	0.0581826883314739	tested, below threshold	FALSE
+eqtl	S15	CASCADE	l1.CD8_T	0.0620460607818174	tested, below threshold	FALSE
+eqtl	S15	CASCADE	l1.other_T		no data	FALSE
+eqtl	S15	CASCADE	l1.NK	0.0962239134942835	tested, below threshold	FALSE
+eqtl	S15	CASCADE	l1.Mono	0.0781207684203883	tested, below threshold	FALSE
+eqtl	S15	CASCADE	l1.DC		no data	FALSE
+caqtl	S15	CIMA	Transitional_B_MME		no data	FALSE
+caqtl	S15	CIMA	Bn_TCL1A		no data	FALSE
+caqtl	S15	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+caqtl	S15	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+caqtl	S15	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+caqtl	S15	CIMA	Switched_Bm_IGHE		no data	FALSE
+caqtl	S15	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+caqtl	S15	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+caqtl	S15	CIMA	Plasma_IGHA1		no data	FALSE
+caqtl	S15	CIMA	CD4_Tn_CCR7		no data	FALSE
+caqtl	S15	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+caqtl	S15	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+caqtl	S15	CIMA	CD4_Th_LMNA		no data	FALSE
+caqtl	S15	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+caqtl	S15	CIMA	CD4_Th1-like_GZMK		no data	FALSE
+caqtl	S15	CIMA	CD4_Th17-like_RORC		no data	FALSE
+caqtl	S15	CIMA	CD4_Tfh-like_CXCR5		no data	FALSE
+caqtl	S15	CIMA	CD4_Tem_CCR7neg		no data	FALSE
+caqtl	S15	CIMA	CD4_CTL_GZMH		no data	FALSE
+caqtl	S15	CIMA	CD4_Treg_FOXP3		no data	FALSE
+caqtl	S15	CIMA	CD4_Treg_FCRL3		no data	FALSE
+caqtl	S15	CIMA	CD4_Tr1_IL10		no data	FALSE
+caqtl	S15	CIMA	CD8_Tn_CCR7		no data	FALSE
+caqtl	S15	CIMA	CD8_Tem_CCR7neg		no data	FALSE
+caqtl	S15	CIMA	CD8_CTL_GZMB		no data	FALSE
+caqtl	S15	CIMA	MAIT_SLC4A10		no data	FALSE
+caqtl	S15	CIMA	gdT2_GZMH		no data	FALSE
+caqtl	S15	CIMA	gdT2_IL12RB2		no data	FALSE
+caqtl	S15	CIMA	NKT_NCR1		no data	FALSE
+caqtl	S15	CIMA	Proliferative_T_MKI67		no data	FALSE
+caqtl	S15	CIMA	NK_bright_XCL1		no data	FALSE
+caqtl	S15	CIMA	Transitional_NK_GZMK		no data	FALSE
+caqtl	S15	CIMA	Mature_NK_dim_FCGR3A		no data	FALSE
+caqtl	S15	CIMA	cMono_CD14		no data	FALSE
+caqtl	S15	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S15	CIMA	cMono_IFI44L		no data	FALSE
+caqtl	S15	CIMA	intMono_GFRA2		no data	FALSE
+caqtl	S15	CIMA	ncMono_FCGR3A		no data	FALSE
+caqtl	S15	CIMA	ncMono_C1QA		no data	FALSE
+caqtl	S15	CIMA	DC2_CD1C		no data	FALSE
+caqtl	S15	CIMA	pDC_IRF4		no data	FALSE
+caqtl	S15	CIMA	MK_GP9		no data	FALSE
+caqtl	S15	FUSION	Type_1	0.0917385862122112	tested, below threshold	FALSE
+caqtl	S15	FUSION	Type_2a	0.109159998825881	tested, below threshold	FALSE
+caqtl	S15	FUSION	Type_2x	0.0408062536335933	tested, below threshold	FALSE
+caqtl	S15	FUSION	Satellite_Cell	0.0887192887139329	tested, below threshold	FALSE
+caqtl	S15	FUSION	FAP	0.041946620109595	tested, below threshold	FALSE
+caqtl	S15	FUSION	Adipocyte	0.105169331746959	tested, below threshold	FALSE
+caqtl	S15	FUSION	Smooth_Muscle	0.0321214276456087	tested, below threshold	FALSE
+caqtl	S15	FUSION	Endothelial	0.0574201889609676	tested, below threshold	FALSE
+caqtl	S15	FUSION	NMJ	0.0488859590890229	tested, below threshold	FALSE
+caqtl	S15	FUSION	Neuronal	0.0234005180917333	tested, below threshold	FALSE
+caqtl	S15	FUSION	Macrophage		no data	FALSE
+caqtl	S15	FUSION	T_cell	0.0311257100161767	tested, below threshold	FALSE
+caqtl	S15	CASCADE	l1.PBMC		no data	FALSE
+caqtl	S15	CASCADE	l1.B		no data	FALSE
+caqtl	S15	CASCADE	l1.CD4_T		no data	FALSE
+caqtl	S15	CASCADE	l1.CD8_T		no data	FALSE
+caqtl	S15	CASCADE	l1.other_T		no data	FALSE
+caqtl	S15	CASCADE	l1.NK		no data	FALSE
+caqtl	S15	CASCADE	l1.Mono		no data	FALSE
+caqtl	S15	CASCADE	l1.DC		no data	FALSE
+target	S16	FUSION	Type_1		no colocalization	FALSE
+target	S16	FUSION	Type_2a		no colocalization	FALSE
+target	S16	FUSION	Type_2x		no colocalization	FALSE
+target	S16	FUSION	Satellite_Cell		no colocalization	FALSE
+target	S16	FUSION	FAP		no colocalization	FALSE
+target	S16	FUSION	Adipocyte		no colocalization	FALSE
+target	S16	FUSION	Smooth_Muscle		no colocalization	FALSE
+target	S16	FUSION	Endothelial		no colocalization	FALSE
+target	S16	FUSION	NMJ		no colocalization	FALSE
+target	S16	FUSION	Neuronal		no colocalization	FALSE
+target	S16	FUSION	Macrophage		no colocalization	FALSE
+target	S16	FUSION	T_cell		no colocalization	FALSE
+target	S16	CASCADE	l1.PBMC		no colocalization	FALSE
+target	S16	CASCADE	l1.B		no colocalization	FALSE
+target	S16	CASCADE	l1.CD4_T		no colocalization	FALSE
+target	S16	CASCADE	l1.CD8_T		no colocalization	FALSE
+target	S16	CASCADE	l1.other_T		no data	FALSE
+target	S16	CASCADE	l1.NK		no colocalization	FALSE
+target	S16	CASCADE	l1.Mono		no colocalization	FALSE
+target	S16	CASCADE	l1.DC		no colocalization	FALSE
+eqtl	S16	CIMA	Transitional_B_MME		no data	FALSE
+eqtl	S16	CIMA	Bn_TCL1A	0.033283938636441	tested, below threshold	FALSE
+eqtl	S16	CIMA	Bn_IFIT3		no data	FALSE
+eqtl	S16	CIMA	Bn_IL6		no data	FALSE
+eqtl	S16	CIMA	Unswitched_Bm_CD1C		no data	FALSE
+eqtl	S16	CIMA	Unswitched_Bm_IL6		no data	FALSE
+eqtl	S16	CIMA	pre-Switched_Bm_JAM3		no data	FALSE
+eqtl	S16	CIMA	Switched_Bm_IGHDneg		no data	FALSE
+eqtl	S16	CIMA	Switched_Bm_IGHE		no data	FALSE
+eqtl	S16	CIMA	Switched_activated_Bm_CD86		no data	FALSE
+eqtl	S16	CIMA	Atypical_Bm_ITGAX		no data	FALSE
+eqtl	S16	CIMA	Plasmablast_MKI67		no data	FALSE
+eqtl	S16	CIMA	Plasma_IGHA1		no data	FALSE
+eqtl	S16	CIMA	Plasma_IGHG1		no data	FALSE
+eqtl	S16	CIMA	CD4_Tn_CCR7	0.0002913902401468	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD4_Tn_CXCR5		no data	FALSE
+eqtl	S16	CIMA	CD4_Tn_LIMS1		no data	FALSE
+eqtl	S16	CIMA	CD4_Tn_SOX4		no data	FALSE
+eqtl	S16	CIMA	CD4_Tcm_CXCR5		no data	FALSE
+eqtl	S16	CIMA	CD4_Tcm_IFI44L		no data	FALSE
+eqtl	S16	CIMA	CD4_Th_CCR4		no data	FALSE
+eqtl	S16	CIMA	CD4_Th_CR1		no data	FALSE
+eqtl	S16	CIMA	CD4_Th_LMNA		no data	FALSE
+eqtl	S16	CIMA	CD4_Th_TNFRSF11A		no data	FALSE
+eqtl	S16	CIMA	CD4_Th1-like_GZMK	0.0003273302563489	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD4_Th17-like_RORC	0.0002670373891381	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD4_Th22-like_CCR10		no data	FALSE
+eqtl	S16	CIMA	CD4_Tfh-like_CXCR5	0.0002576344471559	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD4_Tem_CCR7neg	0.0002882749158337	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD4_CTL_GZMH		no data	FALSE
+eqtl	S16	CIMA	CD4_Treg_FOXP3		no data	FALSE
+eqtl	S16	CIMA	CD4_Treg_FCRL3		no data	FALSE
+eqtl	S16	CIMA	CD4_Tr1_IL10		no data	FALSE
+eqtl	S16	CIMA	CD8_Tn_CCR7	0.0002786765073623	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD8_Tn_SOX4		no data	FALSE
+eqtl	S16	CIMA	CD8_Tcm_IFI44L		no data	FALSE
+eqtl	S16	CIMA	CD8_Tem_CCR7neg	0.0008544690237872	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD8_CTL_GZMK		no data	FALSE
+eqtl	S16	CIMA	CD8_CTL_GZMB	0.0002695031029009	tested, below threshold	FALSE
+eqtl	S16	CIMA	CD8_CTL_IFI44L		no data	FALSE
+eqtl	S16	CIMA	MAIT_SLC4A10	0.0003304369959966	tested, below threshold	FALSE
+eqtl	S16	CIMA	gdT1_TRDV1		no data	FALSE
+eqtl	S16	CIMA	gdT2_GZMK		no data	FALSE
+eqtl	S16	CIMA	gdT2_GZMH		no data	FALSE
+eqtl	S16	CIMA	gdT2_IL12RB2		no data	FALSE
+eqtl	S16	CIMA	NKT_NCR1	0.0008050395612515	tested, below threshold	FALSE
+eqtl	S16	CIMA	NKT_IFNG		no data	FALSE
+eqtl	S16	CIMA	Immature_T_CABP4		no data	FALSE
+eqtl	S16	CIMA	Proliferative_T_MKI67		no data	FALSE
+eqtl	S16	CIMA	NK_bright_XCL1		no data	FALSE
+eqtl	S16	CIMA	Transitional_NK_GZMK	0.0003674166449623	tested, below threshold	FALSE
+eqtl	S16	CIMA	Mature_NK_dim_FCGR3A	0.0008049427853624	tested, below threshold	FALSE
+eqtl	S16	CIMA	Terminal_NK_dim_CD160neg	0.0002626259122754	tested, below threshold	FALSE
+eqtl	S16	CIMA	Proliferative_NK_MKI67		no data	FALSE
+eqtl	S16	CIMA	ILC2_IL2RA		no data	FALSE
+eqtl	S16	CIMA	cMono_CD14		no data	FALSE
+eqtl	S16	CIMA	cMono_IL1B		no data	FALSE
+eqtl	S16	CIMA	cMono_IFI44L		no data	FALSE
+eqtl	S16	CIMA	cMono_CXCL10		no data	FALSE
+eqtl	S16	CIMA	intMono_GFRA2		no data	FALSE
+eqtl	S16	CIMA	ncMono_FCGR3A		no data	FALSE
+eqtl	S16	CIMA	ncMono_C1QA		no data	FALSE
+eqtl	S16	CIMA	ncMono_IFIT1		no data	FALSE
+eqtl	S16	CIMA	DC1_CLEC9A		no data	FALSE
+eqtl	S16	CIMA	DC2_CD1C		no data	FALSE
+eqtl	S16	CIMA	DC_CSF2RA		no data	FALSE
+eqtl	S16	CIMA	pDC_IRF4	0.0004760290336997	tested, below threshold	FALSE
+eqtl	S16	CIMA	HSPC_CD34		no data	FALSE
+eqtl	S16	CIMA	MK_GP9		no data	FALSE
+eqtl	S16	OneK1K	B_naive	0.0252577476453413	tested, below threshold	FALSE
+eqtl	S16	OneK1K	B_intermediate	0.0141910861330195	tested, below threshold	FALSE
+eqtl	S16	OneK1K	B_memory	0.019000831902273	tested, below threshold	FALSE
+eqtl	S16	OneK1K	CD4_Naive	0.0121733375510796	tested, below threshold	FALSE
+eqtl	S16	OneK1K	CD4_TCM	0.0101667236670245	tested, below threshold	FALSE
+eqtl	S16	OneK1K	CD4_TEM	0.0079387586382265	tested, below threshold	FALSE
+eqtl	S16	OneK1K	CD4_CTL		no data	FALSE
+eqtl	S16	OneK1K	Treg		no data	FALSE
+eqtl	S16	OneK1K	CD8_Naive	0.0085742516242566	tested, below threshold	FALSE
+eqtl	S16	OneK1K	CD8_TCM		no data	FALSE
+eqtl	S16	OneK1K	CD8_TEM	0.0080000670121511	tested, below threshold	FALSE
+eqtl	S16	OneK1K	MAIT		no data	FALSE
+eqtl	S16	OneK1K	gdT		no data	FALSE
+eqtl	S16	OneK1K	NK	0.105632507527609	tested, below threshold	FALSE
+eqtl	S16	OneK1K	NK_CD56bright		no data	FALSE
+eqtl	S16	OneK1K	CD14_Mono	0.0103683379663385	tested, below threshold	FALSE
+eqtl	S16	OneK1K	CD16_Mono		no data	FALSE
+eqtl	S16	FUSION	Type_1	0.0627582835716788	tested, below threshold	FALSE
+eqtl	S16	FUSION	Type_2a	0.04393822283838	tested, below threshold	FALSE
+eqtl	S16	FUSION	Type_2x	0.0436782346473928	tested, below threshold	FALSE
+eqtl	S16	FUSION	Satellite_Cell	0.0108703597204991	tested, below threshold	FALSE
+eqtl	S16	FUSION	FAP	0.0120673359972367	tested, below threshold	FALSE
+eqtl	S16	FUSION	Smooth_Muscle	0.0139889470335414	tested, below threshold	FALSE
+eqtl	S16	FUSION	Endothelial	0.0148393219873731	tested, below threshold	FALSE
+eqtl	S16	FUSION	NMJ	0.013939640317328	tested, below threshold	FALSE
+eqtl	S16	FUSION	Macrophage		no data	FALSE
+eqtl	S16	CASCADE	l1.PBMC	0.0553403578924876	tested, below threshold	FALSE
+eqtl	S16	CASCADE	l1.B	0.0134695389152498	tested, below threshold	FALSE
+eqtl	S16	CASCADE	l1.CD4_T	0.0167280735745831	tested, below threshold	FALSE
+eqtl	S16	CASCADE	l1.CD8_T	0.151563019594709	tested, below threshold	FALSE
+eqtl	S16	CASCADE	l1.other_T		no data	FALSE
+eqtl	S16	CASCADE	l1.NK	0.0290866603880692	tested, below threshold	FALSE
+eqtl	S16	CASCADE	l1.Mono	0.0943343812835235	tested, below threshold	FALSE
+eqtl	S16	CASCADE	l1.DC	0.0164916961115396	tested, below threshold	FALSE
+caqtl	S16	CIMA	Transitional_B_MME	0.00038411008113	tested, below threshold	FALSE
+caqtl	S16	CIMA	Bn_TCL1A	0.0225220322501796	tested, below threshold	FALSE
+caqtl	S16	CIMA	Unswitched_Bm_CD1C	0.0003244540770904	tested, below threshold	FALSE
+caqtl	S16	CIMA	pre-Switched_Bm_JAM3	0.0005572613268988	tested, below threshold	FALSE
+caqtl	S16	CIMA	Switched_Bm_IGHDneg	0.0381135450043115	tested, below threshold	FALSE
+caqtl	S16	CIMA	Switched_Bm_IGHE	0.0007668396055165	tested, below threshold	FALSE
+caqtl	S16	CIMA	Switched_activated_Bm_CD86	0.0003783990828975	tested, below threshold	FALSE
+caqtl	S16	CIMA	Atypical_Bm_ITGAX	0.0159413109187446	tested, below threshold	FALSE
+caqtl	S16	CIMA	Plasma_IGHA1	0.0012235795877533	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Tn_CCR7	0.000639362517059	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Tcm_CXCR5	0.0008772135677733	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Tcm_IFI44L	0.0003085223824907	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Th_LMNA	0.0004870083006352	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Th_TNFRSF11A	0.0003506956637764	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Th1-like_GZMK	0.0002846691069769	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Th17-like_RORC	0.0002805436651488	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Tfh-like_CXCR5	0.0006999627172872	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Tem_CCR7neg	0.000270153398284	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_CTL_GZMH	0.0002806765967133	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Treg_FOXP3	0.0003160584282768	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Treg_FCRL3	0.0004844910899996	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD4_Tr1_IL10	0.0008409114284981	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD8_Tn_CCR7	0.0002759373472953	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD8_Tem_CCR7neg	0.0002692193735053	tested, below threshold	FALSE
+caqtl	S16	CIMA	CD8_CTL_GZMB	0.0002742257430858	tested, below threshold	FALSE
+caqtl	S16	CIMA	MAIT_SLC4A10	0.0002947435353142	tested, below threshold	FALSE
+caqtl	S16	CIMA	gdT2_GZMH	0.000345944719903	tested, below threshold	FALSE
+caqtl	S16	CIMA	gdT2_IL12RB2	0.0004784438545604	tested, below threshold	FALSE
+caqtl	S16	CIMA	NKT_NCR1	0.0184328903604353	tested, below threshold	FALSE
+caqtl	S16	CIMA	Proliferative_T_MKI67		no data	FALSE
+caqtl	S16	CIMA	NK_bright_XCL1	0.0002729759829171	tested, below threshold	FALSE
+caqtl	S16	CIMA	Transitional_NK_GZMK	0.000282072095798	tested, below threshold	FALSE
+caqtl	S16	CIMA	Mature_NK_dim_FCGR3A	0.0734491267522025	tested, below threshold	FALSE
+caqtl	S16	CIMA	cMono_CD14	0.0667796992915372	tested, below threshold	FALSE
+caqtl	S16	CIMA	cMono_IL1B		no data	FALSE
+caqtl	S16	CIMA	cMono_IFI44L	0.0003548818384439	tested, below threshold	FALSE
+caqtl	S16	CIMA	intMono_GFRA2	0.0004986975765901	tested, below threshold	FALSE
+caqtl	S16	CIMA	ncMono_FCGR3A	0.0951335582523481	tested, below threshold	FALSE
+caqtl	S16	CIMA	ncMono_C1QA	0.0002914139689495	tested, below threshold	FALSE
+caqtl	S16	CIMA	DC2_CD1C	0.0190605721412778	tested, below threshold	FALSE
+caqtl	S16	CIMA	pDC_IRF4	0.0193129012942543	tested, below threshold	FALSE
+caqtl	S16	CIMA	MK_GP9	0.0004009471563571	tested, below threshold	FALSE
+caqtl	S16	FUSION	Type_1	0.183804225411296	tested, below threshold	FALSE
+caqtl	S16	FUSION	Type_2a	0.160371620039132	tested, below threshold	FALSE
+caqtl	S16	FUSION	Type_2x	0.0594110006165212	tested, below threshold	FALSE
+caqtl	S16	FUSION	Satellite_Cell	0.0220476816140431	tested, below threshold	FALSE
+caqtl	S16	FUSION	FAP	0.0811756663962526	tested, below threshold	FALSE
+caqtl	S16	FUSION	Adipocyte	0.0295111374454139	tested, below threshold	FALSE
+caqtl	S16	FUSION	Smooth_Muscle	0.0275957285722325	tested, below threshold	FALSE
+caqtl	S16	FUSION	Endothelial	0.0722334242340662	tested, below threshold	FALSE
+caqtl	S16	FUSION	NMJ	0.0236606515039344	tested, below threshold	FALSE
+caqtl	S16	FUSION	Neuronal	0.011976150126691	tested, below threshold	FALSE
+caqtl	S16	FUSION	Macrophage	0.0170426214634317	tested, below threshold	FALSE
+caqtl	S16	FUSION	T_cell	0.0343597692138439	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.PBMC	0.157600583916472	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.B	0.0643857162334882	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.CD4_T	0.179067374085922	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.CD8_T	0.180102661658392	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.other_T		no data	FALSE
+caqtl	S16	CASCADE	l1.NK	0.164676724326275	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.Mono	0.167394145707649	tested, below threshold	FALSE
+caqtl	S16	CASCADE	l1.DC	0.0172864776212571	tested, below threshold	FALSE
