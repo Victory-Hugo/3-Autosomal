@@ -119,18 +119,20 @@ df1 <- fread(file.path(figure_d_dir, "108-6-matrix_default_prior.tsv"), sep = "\
 df2 <- fread(file.path(figure_d_dir, "108-6-column_default_prior.tsv"), sep = "\t")
 df3 <- fread(file.path(figure_d_dir, "108-6-row_default_prior.tsv"), sep = "\t")
 df4 <- fread(cms_file, sep = "\t")
+#* 文件名前缀为使用该表的绘图步骤编号；common 为步骤 2–6 共用
 inputs <- list(
-  environment_association = out$environment,
-  gwas_association = out$gwas_association, gwas_colocalization = out$gwas_colocalization,
-  qtl_association = out$qtl_association, qtl_colocalization = out$qtl_colocalization,
-  cms_variant = out$cms_variant, cms_clump = out$cms_clump,
-  gene = out$gene, exon = out$exon, link = out$link, peak = out$peak, tss = out$tss,
-  locus = out$locus, candidate_variant = out$candidate,
-  cell_matrix = df1[, .(block, signal_id, dataset_short, cell_type, value, status,
-                        has_nominal_eqtl_support)],
-  cell_column = df2[, .(block, dataset_short, cell_type, cell_type_label)],
-  cell_row = df3[, .(signal_id, column_order, figure_label)],
-  cms_evidence = df4[, .(signal_id, population, geographic_region, evidence_level)])
+  "1-environment_association" = out$environment,
+  "2-gwas_association" = out$gwas_association, "2-gwas_colocalization" = out$gwas_colocalization,
+  "3-qtl_association" = out$qtl_association, "3-qtl_colocalization" = out$qtl_colocalization,
+  "4-cms_variant" = out$cms_variant, "4-cms_clump" = out$cms_clump,
+  "5-gene" = out$gene, "5-exon" = out$exon,
+  "6-cicero_link" = out$link, "6-cicero_peak" = out$peak, "6-cicero_tss" = out$tss,
+  "7-cell_matrix" = df1[, .(block, signal_id, dataset_short, cell_type, value, status,
+                            has_nominal_eqtl_support)],
+  "7-cell_column" = df2[, .(block, dataset_short, cell_type, cell_type_label)],
+  "7-cell_row" = df3[, .(signal_id, column_order, figure_label)],
+  "7-cms_evidence" = df4[, .(signal_id, population, geographic_region, evidence_level)],
+  "common-locus_window" = out$locus, "common-candidate_variant" = out$candidate)
 
 #* =====写出输入=====
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)

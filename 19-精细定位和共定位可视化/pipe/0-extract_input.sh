@@ -19,7 +19,7 @@ LOG=$(resolve_path "$CFG_PATHS_LOG")
 mkdir -p "$TEMP" "$INPUT" "$(dirname "$LOG")"
 
 # input/ 为本仓库只读输入：已存在且不要求重算时直接复用
-if [[ "$CFG_RUNTIME_OVERWRITE" != "true" && -s "$INPUT/cell_matrix.tsv" && -s "$INPUT/environment_association.tsv" ]]; then
+if [[ "$CFG_RUNTIME_OVERWRITE" != "true" && -s "$INPUT/1-environment_association.tsv" && -s "$INPUT/7-cell_matrix.tsv" ]]; then
     echo "[SKIP] $STEP: input/ already extracted"
     exit 0
 fi

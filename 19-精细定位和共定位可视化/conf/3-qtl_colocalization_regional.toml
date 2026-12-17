@@ -3,10 +3,10 @@
 #* ============================================================
 
 [paths]
-qtl_association    = "input/qtl_association.tsv"
-qtl_colocalization = "input/qtl_colocalization.tsv"
-locus              = "input/locus.tsv"
-candidate_variant  = "input/candidate_variant.tsv"
+qtl_association    = "input/3-qtl_association.tsv"
+qtl_colocalization = "input/3-qtl_colocalization.tsv"
+locus              = "input/common-locus_window.tsv"
+candidate_variant  = "input/common-candidate_variant.tsv"
 font_dir           = "font/Arial"
 temp_dir           = "temp/3-qtl_colocalization_regional"
 output_dir         = "output/figure/3-qtl_colocalization_regional"

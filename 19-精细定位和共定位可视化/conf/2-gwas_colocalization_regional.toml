@@ -3,10 +3,10 @@
 #* ============================================================
 
 [paths]
-gwas_association    = "input/gwas_association.tsv"
-gwas_colocalization = "input/gwas_colocalization.tsv"
-locus               = "input/locus.tsv"
-candidate_variant   = "input/candidate_variant.tsv"
+gwas_association    = "input/2-gwas_association.tsv"
+gwas_colocalization = "input/2-gwas_colocalization.tsv"
+locus               = "input/common-locus_window.tsv"
+candidate_variant   = "input/common-candidate_variant.tsv"
 font_dir            = "font/Arial"
 temp_dir            = "temp/2-gwas_colocalization_regional"
 output_dir          = "output/figure/2-gwas_colocalization_regional"

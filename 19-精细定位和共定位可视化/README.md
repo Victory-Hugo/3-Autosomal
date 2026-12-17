@@ -28,39 +28,39 @@ bash pipe/3-qtl_colocalization_regional.sh    # 单个步骤
 
 ## 步骤
 
-| 步骤 | 图 | 模块 | 输入（`input/`） | 输出 | 对应原图 |
+| 步骤 | 图 | 模块 | 专用输入（`input/`，另加 common 表） | 输出 | 对应原图 |
 |---|---|---|---|---|---|
 | 0 | 提取最小输入 | `R/0-1-extract_input.R` | 原项目冻结表 | `input/*.tsv` | — |
-| 1 | 环境关联与精细定位（PIP、LD） | `R/1-1-plot_environment_finemapping.R` | environment_association（137 KB） | `environment_finemapping_regional` | 多组学注释 A、G |
-| 2 | GWAS 表型共定位 | `R/2-1-plot_gwas_colocalization.R` | gwas_association、gwas_colocalization、locus、candidate_variant（44 KB） | `gwas_colocalization_regional` | 多组学注释 B、H |
-| 3 | 单细胞 eQTL / caQTL 共定位 | `R/3-1-plot_qtl_colocalization.R` | qtl_association、qtl_colocalization、locus、candidate_variant（64 KB） | `qtl_colocalization_regional` | 多组学注释 C、I |
-| 4 | CMS 自然选择信号热图 | `R/4-1-plot_cms_selection.R` | cms_variant、cms_clump、locus、candidate_variant（288 KB） | `cms_selection_heatmap` | 多组学注释 D、J |
-| 5 | 基因组结构注释轨道 | `R/5-1-plot_gene_structure.R` | gene、exon、locus、candidate_variant（6 KB） | `gene_structure_track` | 多组学注释 E、K |
-| 6 | Cicero 共可及性弧线 | `R/6-1-plot_cicero_coaccessibility.R` | link、peak、tss、locus、candidate_variant（9 KB） | `cicero_coaccessibility_arc` | 多组学注释 F、L |
-| 7 | 细胞类型共定位与 CMS 综合热图 | `R/7-1-plot_cell_type_colocalization.R` | cell_matrix、cell_column、cell_row、cms_evidence（199 KB） | `cell_type_colocalization_heatmap` | Figure D（label30） |
+| 1 | 环境关联与精细定位（PIP、LD） | `R/1-1-plot_environment_finemapping.R` | `1-environment_association`（137 KB） | `environment_finemapping_regional` | 多组学注释 A、G |
+| 2 | GWAS 表型共定位 | `R/2-1-plot_gwas_colocalization.R` | `2-gwas_association`、`2-gwas_colocalization`（44 KB） | `gwas_colocalization_regional` | 多组学注释 B、H |
+| 3 | 单细胞 eQTL / caQTL 共定位 | `R/3-1-plot_qtl_colocalization.R` | `3-qtl_association`、`3-qtl_colocalization`（64 KB） | `qtl_colocalization_regional` | 多组学注释 C、I |
+| 4 | CMS 自然选择信号热图 | `R/4-1-plot_cms_selection.R` | `4-cms_variant`、`4-cms_clump`（288 KB） | `cms_selection_heatmap` | 多组学注释 D、J |
+| 5 | 基因组结构注释轨道 | `R/5-1-plot_gene_structure.R` | `5-gene`、`5-exon`（6 KB） | `gene_structure_track` | 多组学注释 E、K |
+| 6 | Cicero 共可及性弧线 | `R/6-1-plot_cicero_coaccessibility.R` | `6-cicero_link`、`6-cicero_peak`、`6-cicero_tss`（9 KB） | `cicero_coaccessibility_arc` | 多组学注释 F、L |
+| 7 | 细胞类型共定位与 CMS 综合热图 | `R/7-1-plot_cell_type_colocalization.R` | `7-cell_matrix`、`7-cell_column`、`7-cell_row`、`7-cms_evidence`（199 KB） | `cell_type_colocalization_heatmap` | Figure D（label30） |
 
-`input/` 共 18 张表，合计约 750 KB。常用参数集中在各步 conf 的 `[settings]`：位点顺序 `loci`、列宽比 `column_ratio`、页宽 `page_width`、绘图区高度 `panel_height`、显著性阈值、五项共定位判定标准、重点基因 `highlight_gene`、热图列标签旋转角 `column_rot`、PNG 分辨率。配色、字号等样式常量位于各模块开头的「参数」区。
+`input/` 共 18 张表，合计约 750 KB。文件名前缀即使用它的步骤编号，与 `output/figure/<N>-<name>/` 一一对应；`common-locus_window.tsv`（绘图窗口）与 `common-candidate_variant.tsv`（候选变异虚线）由步骤 2–6 共用。常用参数集中在各步 conf 的 `[settings]`：位点顺序 `loci`、列宽比 `column_ratio`、页宽 `page_width`、绘图区高度 `panel_height`、显著性阈值、五项共定位判定标准、重点基因 `highlight_gene`、热图列标签旋转角 `column_rot`、PNG 分辨率。配色、字号等样式常量位于各模块开头的「参数」区。
 
 ## 输入字段
 
-共用表：
+共用表（步骤 2–6）：
 
-- `locus.tsv`：`locus`（EGLN1 / EPAS1）、`chromosome`、`window_start_GRCh38`、`window_end_GRCh38`（绘图窗口 = 环境关联变异的坐标范围）。
-- `candidate_variant.tsv`：`variant`（rsID，无 rsID 时为 GRCh38 `chr:pos:ref:alt`）、`position_GRCh38`、`role`（`anchor` 锚定变异，`other` 其他候选变异）。
+- `common-locus_window.tsv`：`locus`（EGLN1 / EPAS1）、`chromosome`、`window_start_GRCh38`、`window_end_GRCh38`（绘图窗口 = 环境关联变异的坐标范围）。
+- `common-candidate_variant.tsv`：`variant`（rsID，无 rsID 时为 GRCh38 `chr:pos:ref:alt`）、`position_GRCh38`、`role`（`anchor` 锚定变异，`other` 其他候选变异）。
 
-Step 1 `environment_association.tsv`（EGLN1 697、EPAS1 800 个变异）：`calibrated_p_value` 环境 PC1 关联校准 *p* 值（n = 1,149）；`posterior_inclusion_probability` PIP；`linkage_r_squared` 与锚定变异的 LD *r*<sup>2</sup>（空值 = 缺失）；`marker`（anchor / other / none）；`variant`、`chromosome`、`position_GRCh38`。
+Step 1 `1-environment_association.tsv`（EGLN1 697、EPAS1 800 个变异）：`calibrated_p_value` 环境 PC1 关联校准 *p* 值（n = 1,149）；`posterior_inclusion_probability` PIP；`linkage_r_squared` 与锚定变异的 LD *r*<sup>2</sup>（空值 = 缺失）；`marker`（anchor / other / none）；`variant`、`chromosome`、`position_GRCh38`。
 
-Step 2 `gwas_association.tsv`（672 / 483 行）：`position_GRCh38`、`external_p_value`（GWAS 名义 *p* 值）、`linkage_r_squared`、`marker`。`gwas_colocalization.tsv`：`trait`、`source`、`sample_size`、`PP_H4_custom_prior`、`PP_H4_default_prior`、`SNP_PP_H4`、`shared_variant`、`number_of_shared_variants`。
+Step 2 `2-gwas_association.tsv`（672 / 483 行）：`position_GRCh38`、`external_p_value`（GWAS 名义 *p* 值）、`linkage_r_squared`、`marker`。`2-gwas_colocalization.tsv`：`trait`、`source`、`sample_size`、`PP_H4_custom_prior`、`PP_H4_default_prior`、`SNP_PP_H4`、`shared_variant`、`number_of_shared_variants`。
 
-Step 3 `qtl_association.tsv`（740 / 645 行）：`position_GRCh38`、`nominal_p_value`（CIMA cis-QTL 名义 *p* 值）、`linkage_r_squared`、`marker`。`qtl_colocalization.tsv`：`resource`、`modality`、`molecular_phenotype`、`cell_type`、`sample_size`、两组先验 PP.H4、`SNP_PP_H4`、`shared_variant`、`number_of_shared_variants`，以及判定所需的 `environment_minimum_p_in_the_intersection`、`external_minimum_p_in_the_intersection`（共享变异内两侧最小 *p* 值）和 `fraction_of_the_window_posterior_mass_retained`（共享变异保留的环境精细定位后验质量比例）。
+Step 3 `3-qtl_association.tsv`（740 / 645 行）：`position_GRCh38`、`nominal_p_value`（CIMA cis-QTL 名义 *p* 值）、`linkage_r_squared`、`marker`。`3-qtl_colocalization.tsv`：`resource`、`modality`、`molecular_phenotype`、`cell_type`、`sample_size`、两组先验 PP.H4、`SNP_PP_H4`、`shared_variant`、`number_of_shared_variants`，以及判定所需的 `environment_minimum_p_in_the_intersection`、`external_minimum_p_in_the_intersection`（共享变异内两侧最小 *p* 值）和 `fraction_of_the_window_posterior_mass_retained`（共享变异保留的环境精细定位后验质量比例）。
 
-Step 4 `cms_variant.tsv`（2,748 / 4,104 行）：`population`（TB1、Monba、Yunnan.x8、Han、Tangwang、Pamir）、`position_GRCh38`、`raw_cms_p_value`（未打分为空）、`scored`。`cms_clump.tsv`：`population`、`start_GRCh38`、`end_GRCh38`、`cms_p_value`。
+Step 4 `4-cms_variant.tsv`（2,748 / 4,104 行）：`population`（TB1、Monba、Yunnan.x8、Han、Tangwang、Pamir）、`position_GRCh38`、`raw_cms_p_value`（未打分为空）、`scored`。`4-cms_clump.tsv`：`population`、`start_GRCh38`、`end_GRCh38`、`cms_p_value`。
 
-Step 5 `gene.tsv`（13 / 8 个基因）：`gene_symbol`、`chromosome`、`start`、`end`、`strand`；仅有 Ensembl 编号的基因不绘制。`exon.tsv`（98 / 47 个外显子）：`gene_symbol`、`start`、`end`。
+Step 5 `5-gene.tsv`（13 / 8 个基因）：`gene_symbol`、`chromosome`、`start`、`end`、`strand`；仅有 Ensembl 编号的基因不绘制。`5-exon.tsv`（98 / 47 个外显子）：`gene_symbol`、`start`、`end`。
 
-Step 6 `link.tsv`（47 / 7 条）：`track`（基因, 细胞类型）、`link_id`、`linked_gene`、`distal_peak_midpoint`、`gene_tss_peak_midpoint`、`coaccessibility`（Cicero 共可及性分值）、`emphasis`（`highlighted` = 远端为共定位 caQTL 峰）、`peak_PP_H4`（空值 = 无共定位峰）。`peak.tsv`：`track`、`start`、`end`、`emphasis`（共定位 caQTL 峰或含候选变异的 TSS 峰为 `highlighted`）、`peak_label`。`tss.tsv`：`track`、`gene`、`position_GRCh38`。
+Step 6 `6-cicero_link.tsv`（47 / 7 条）：`track`（基因, 细胞类型）、`link_id`、`linked_gene`、`distal_peak_midpoint`、`gene_tss_peak_midpoint`、`coaccessibility`（Cicero 共可及性分值）、`emphasis`（`highlighted` = 远端为共定位 caQTL 峰）、`peak_PP_H4`（空值 = 无共定位峰）。`6-cicero_peak.tsv`：`track`、`start`、`end`、`emphasis`（共定位 caQTL 峰或含候选变异的 TSS 峰为 `highlighted`）、`peak_label`。`6-cicero_tss.tsv`：`track`、`gene`、`position_GRCh38`。
 
-Step 7 `cell_matrix.tsv`（target 320、caqtl 992、eqtl 1,648 行）：`block`、`signal_id`、`dataset_short`、`cell_type`；`value` 为该细胞类型最大 PP.H4（默认先验）；`status`（`no data` 无数据；`colocalized`、`tested, below threshold` 已检验；target 块为 `target with a functional link`、`target by promoter proximity only`、`no target found`、`target search not possible`、`no colocalization`）；`has_nominal_eqtl_support`（靶基因有名义 eQTL 支持，*p* < 0.05，图中星号）。`cell_column.tsv`：`block`、`dataset_short`、`cell_type`、`cell_type_label`（185 列）。`cell_row.tsv`：`signal_id`、`column_order`、`figure_label`（16 行）。`cms_evidence.tsv`：`signal_id`、`population`、`geographic_region`、`evidence_level`（2 = 候选基因与 CMS 信号重叠，1 = 仅窗口重叠，0 = 无重叠）。
+Step 7 `7-cell_matrix.tsv`（target 320、caqtl 992、eqtl 1,648 行）：`block`、`signal_id`、`dataset_short`、`cell_type`；`value` 为该细胞类型最大 PP.H4（默认先验）；`status`（`no data` 无数据；`colocalized`、`tested, below threshold` 已检验；target 块为 `target with a functional link`、`target by promoter proximity only`、`no target found`、`target search not possible`、`no colocalization`）；`has_nominal_eqtl_support`（靶基因有名义 eQTL 支持，*p* < 0.05，图中星号）。`7-cell_column.tsv`：`block`、`dataset_short`、`cell_type`、`cell_type_label`（185 列）。`7-cell_row.tsv`：`signal_id`、`column_order`、`figure_label`（16 行）。`7-cms_evidence.tsv`：`signal_id`、`population`、`geographic_region`、`evidence_level`（2 = 候选基因与 CMS 信号重叠，1 = 仅窗口重叠，0 = 无重叠）。
 
 ## 数据来源
 

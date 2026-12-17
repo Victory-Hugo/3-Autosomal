@@ -3,10 +3,10 @@
 #* ============================================================
 
 [paths]
-cms_variant       = "input/cms_variant.tsv"
-cms_clump         = "input/cms_clump.tsv"
-locus             = "input/locus.tsv"
-candidate_variant = "input/candidate_variant.tsv"
+cms_variant       = "input/4-cms_variant.tsv"
+cms_clump         = "input/4-cms_clump.tsv"
+locus             = "input/common-locus_window.tsv"
+candidate_variant = "input/common-candidate_variant.tsv"
 font_dir          = "font/Arial"
 temp_dir          = "temp/4-cms_selection_heatmap"
 output_dir        = "output/figure/4-cms_selection_heatmap"

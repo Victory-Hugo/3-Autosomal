@@ -3,7 +3,7 @@
 #* ============================================================
 
 [paths]
-environment_association = "input/environment_association.tsv"
+environment_association = "input/1-environment_association.tsv"
 font_dir                = "font/Arial"
 temp_dir                = "temp/1-environment_finemapping_regional"
 output_dir              = "output/figure/1-environment_finemapping_regional"

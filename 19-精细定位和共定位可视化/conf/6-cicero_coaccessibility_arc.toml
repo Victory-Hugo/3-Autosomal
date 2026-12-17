@@ -3,11 +3,11 @@
 #* ============================================================
 
 [paths]
-link              = "input/link.tsv"
-peak              = "input/peak.tsv"
-tss               = "input/tss.tsv"
-locus             = "input/locus.tsv"
-candidate_variant = "input/candidate_variant.tsv"
+link              = "input/6-cicero_link.tsv"
+peak              = "input/6-cicero_peak.tsv"
+tss               = "input/6-cicero_tss.tsv"
+locus             = "input/common-locus_window.tsv"
+candidate_variant = "input/common-candidate_variant.tsv"
 font_dir          = "font/Arial"
 temp_dir          = "temp/6-cicero_coaccessibility_arc"
 output_dir        = "output/figure/6-cicero_coaccessibility_arc"

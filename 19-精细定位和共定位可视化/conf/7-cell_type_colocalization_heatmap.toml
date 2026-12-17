@@ -3,10 +3,10 @@
 #* ============================================================
 
 [paths]
-matrix     = "input/cell_matrix.tsv"
-column     = "input/cell_column.tsv"
-row        = "input/cell_row.tsv"
-cms        = "input/cms_evidence.tsv"
+matrix     = "input/7-cell_matrix.tsv"
+column     = "input/7-cell_column.tsv"
+row        = "input/7-cell_row.tsv"
+cms        = "input/7-cms_evidence.tsv"
 font_dir   = "font/Arial"
 temp_dir   = "temp/7-cell_type_colocalization_heatmap"
 output_dir = "output/figure/7-cell_type_colocalization_heatmap"
