@@ -1,0 +1,26 @@
+#* ============================================================
+#* Step 4. CMS 自然选择信号热图
+#* ============================================================
+
+[paths]
+cms_variant       = "input/cms_variant.tsv"
+cms_clump         = "input/cms_clump.tsv"
+locus             = "input/locus.tsv"
+candidate_variant = "input/candidate_variant.tsv"
+font_dir          = "font/Arial"
+temp_dir          = "temp/4-cms_selection_heatmap"
+output_dir        = "output/figure/4-cms_selection_heatmap"
+log               = "log/4-cms_selection_heatmap.log"
+
+[tools]
+rscript_bin  = "Rscript"
+pdftoppm_bin = "pdftoppm"
+module_4_1   = "R/4-1-plot_cms_selection.R"
+
+[settings]
+figure_name    = "cms_selection_heatmap"
+loci           = "EGLN1,EPAS1"   # 从左到右的列
+column_ratio   = "7.4,7.0"       # 两列宽度比
+page_width     = 8.268           # A4 宽度（英寸）
+panel_height   = 0.63            # 单个绘图区高度（英寸）
+png_resolution = 600

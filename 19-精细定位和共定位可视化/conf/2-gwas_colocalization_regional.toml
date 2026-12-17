@@ -1,0 +1,27 @@
+#* ============================================================
+#* Step 2. GWAS 表型共定位区域关联图
+#* ============================================================
+
+[paths]
+gwas_association    = "input/gwas_association.tsv"
+gwas_colocalization = "input/gwas_colocalization.tsv"
+locus               = "input/locus.tsv"
+candidate_variant   = "input/candidate_variant.tsv"
+font_dir            = "font/Arial"
+temp_dir            = "temp/2-gwas_colocalization_regional"
+output_dir          = "output/figure/2-gwas_colocalization_regional"
+log                 = "log/2-gwas_colocalization_regional.log"
+
+[tools]
+rscript_bin  = "Rscript"
+pdftoppm_bin = "pdftoppm"
+module_2_1   = "R/2-1-plot_gwas_colocalization.R"
+
+[settings]
+figure_name    = "gwas_colocalization_regional"
+loci           = "EGLN1,EPAS1"   # 从左到右的列
+column_ratio   = "7.4,7.0"       # 两列宽度比
+page_width     = 8.268           # A4 宽度（英寸）
+panel_height   = 0.6            # 单个绘图区高度（英寸）
+threshold      = 5e-8
+png_resolution = 600

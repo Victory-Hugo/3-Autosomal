@@ -1,0 +1,24 @@
+#* ============================================================
+#* Step 1. 环境关联与精细定位区域关联图（PIP、LD）
+#* ============================================================
+
+[paths]
+environment_association = "input/environment_association.tsv"
+font_dir                = "font/Arial"
+temp_dir                = "temp/1-environment_finemapping_regional"
+output_dir              = "output/figure/1-environment_finemapping_regional"
+log                     = "log/1-environment_finemapping_regional.log"
+
+[tools]
+rscript_bin  = "Rscript"
+pdftoppm_bin = "pdftoppm"
+module_1_1   = "R/1-1-plot_environment_finemapping.R"
+
+[settings]
+figure_name    = "environment_finemapping_regional"
+loci           = "EGLN1,EPAS1"   # 从左到右的列
+column_ratio   = "7.4,7.0"       # 两列宽度比
+page_width     = 8.268           # A4 宽度（英寸）
+panel_height   = 0.72            # 单个绘图区高度（英寸）
+threshold      = 5e-8
+png_resolution = 600

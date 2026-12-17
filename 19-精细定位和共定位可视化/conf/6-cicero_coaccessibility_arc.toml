@@ -1,0 +1,27 @@
+#* ============================================================
+#* Step 6. Cicero 染色质共可及性弧线图
+#* ============================================================
+
+[paths]
+link              = "input/link.tsv"
+peak              = "input/peak.tsv"
+tss               = "input/tss.tsv"
+locus             = "input/locus.tsv"
+candidate_variant = "input/candidate_variant.tsv"
+font_dir          = "font/Arial"
+temp_dir          = "temp/6-cicero_coaccessibility_arc"
+output_dir        = "output/figure/6-cicero_coaccessibility_arc"
+log               = "log/6-cicero_coaccessibility_arc.log"
+
+[tools]
+rscript_bin  = "Rscript"
+pdftoppm_bin = "pdftoppm"
+module_6_1   = "R/6-1-plot_cicero_coaccessibility.R"
+
+[settings]
+figure_name    = "cicero_coaccessibility_arc"
+loci           = "EGLN1,EPAS1"   # 从左到右的列
+column_ratio   = "7.4,7.0"       # 两列宽度比
+page_width     = 8.268           # A4 宽度（英寸）
+panel_height   = 0.85            # 单个绘图区高度（英寸）
+png_resolution = 600

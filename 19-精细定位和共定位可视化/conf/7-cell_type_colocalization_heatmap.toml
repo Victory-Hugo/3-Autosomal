@@ -1,0 +1,23 @@
+#* ============================================================
+#* Step 7. 细胞类型特异性调控靶基因、caQTL / eQTL 共定位及 CMS 综合热图
+#* ============================================================
+
+[paths]
+matrix     = "input/cell_matrix.tsv"
+column     = "input/cell_column.tsv"
+row        = "input/cell_row.tsv"
+cms        = "input/cms_evidence.tsv"
+font_dir   = "font/Arial"
+temp_dir   = "temp/7-cell_type_colocalization_heatmap"
+output_dir = "output/figure/7-cell_type_colocalization_heatmap"
+log        = "log/7-cell_type_colocalization_heatmap.log"
+
+[tools]
+rscript_bin  = "Rscript"
+pdftoppm_bin = "pdftoppm"
+module_7_1   = "R/7-1-plot_cell_type_colocalization.R"
+
+[settings]
+figure_name    = "cell_type_colocalization_heatmap"
+column_rot     = 30
+png_resolution = 600
