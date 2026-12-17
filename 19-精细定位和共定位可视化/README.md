@@ -1,7 +1,7 @@
 # README
 本仓库使用精细定位和共定位得到的结果进行复杂的可视化。
 
-流程按生物信息学 pipeline 规范组织：step 0 从原项目冻结结果中提取最小输入，step 1–7 各绘制一种图。步骤 1–6 每页左列 EGLN1（chr1q42）、右列 EPAS1（chr2p21），共用 GRCh38 坐标与候选变异虚线；step 7 为 16 个环境适应信号的细胞类型综合热图。
+流程按生物信息学 pipeline 规范组织，目录自包含：只读取本目录 `input/` 中的最小绘图数据，不依赖原项目或外部数据库。step 1–7 各绘制一种图。步骤 1–6 每页左列 EGLN1（chr1q42）、右列 EPAS1（chr2p21），共用 GRCh38 坐标与候选变异虚线；step 7 为 16 个环境适应信号的细胞类型综合热图。
 
 ## 目录
 
@@ -11,7 +11,7 @@ pipe/           每步总控脚本；00-run_all.sh 依次运行全部步骤
 R/              业务模块 <N>-1-*.R，只接收命名 CLI 参数，不读 conf
 script/         load_config.sh / load_config.py（解析 conf 为 CFG_<SECTION>_<KEY>）
 font/Arial/     Arial AFM 字体度量（PDF 输出可逐标签编辑的 Type 1 文本）
-input/          step 0 提取的最小绘图输入（只读）
+input/          最小绘图输入（只读）
 output/figure/  <N>-<name>/ 下的 PDF 与 600 dpi PNG
 temp/、log/     中间文件与运行日志（不入库）
 src/            打包重要代码的辅助脚本
@@ -24,13 +24,12 @@ bash pipe/00-run_all.sh                       # 全部步骤
 bash pipe/3-qtl_colocalization_regional.sh    # 单个步骤
 ```
 
-每个绘图步骤先在 `temp/<N>-<name>/` 写出 PDF 并转换 PNG，成功后移入 `output/figure/<N>-<name>/`，日志写入 `log/<N>-<name>.log`。Step 0 在 `input/` 已完整时跳过；需重新提取时把 `conf/0-extract_input.toml` 的 `runtime.overwrite` 设为 `true`（需能访问原项目目录）。
+每个绘图步骤先在 `temp/<N>-<name>/` 写出 PDF 并转换 PNG，成功后移入 `output/figure/<N>-<name>/`，日志写入 `log/<N>-<name>.log`。
 
 ## 步骤
 
 | 步骤 | 图 | 模块 | 专用输入（`input/`，另加 common 表） | 输出 | 对应原图 |
 |---|---|---|---|---|---|
-| 0 | 提取最小输入 | `R/0-1-extract_input.R` | 原项目冻结表 | `input/*.tsv` | — |
 | 1 | 环境关联与精细定位（PIP、LD） | `R/1-1-plot_environment_finemapping.R` | `1-environment_association`（137 KB） | `environment_finemapping_regional` | 多组学注释 A、G |
 | 2 | GWAS 表型共定位 | `R/2-1-plot_gwas_colocalization.R` | `2-gwas_association`、`2-gwas_colocalization`（44 KB） | `gwas_colocalization_regional` | 多组学注释 B、H |
 | 3 | 单细胞 eQTL / caQTL 共定位 | `R/3-1-plot_qtl_colocalization.R` | `3-qtl_association`、`3-qtl_colocalization`（64 KB） | `qtl_colocalization_regional` | 多组学注释 C、I |
@@ -64,7 +63,7 @@ Step 7 `7-cell_matrix.tsv`（target 320、caqtl 992、eqtl 1,648 行）：`block
 
 ## 数据来源
 
-Step 0 只读以下原项目文件（路径见 `conf/0-extract_input.toml`），保留目标位点、性状、细胞类型的全部绘图行，只删去无关列：
+`input/` 提取自原项目 `P7-临时项目-OLQ-环青藏高原/8-QTL` 的以下冻结结果，保留目标位点、性状、细胞类型的全部绘图行，只删去无关列：
 
 - `8-QTL/output/result/111-figure_abc_extended/case/{A1_EGLN1,A2_EPAS1}-*.tsv`：多组学注释图的冻结案例表。
 - `8-QTL/output/result/108-figure_d_cima/108-6-{matrix,column,row}_default_prior.tsv` 与 `107-figure_d_v2/107-1-cms_annotation.tsv`：Figure D 矩阵。
@@ -103,7 +102,6 @@ R 4.6.0（`/usr/bin/Rscript`，与原项目绘图所用版本相同）；data.ta
 ## 复现验证
 
 - 原始脚本基线：在临时目录重跑 `112-1-figure_mentor.R` 与 `108-9-figure_D_cima_layout.R`，文字与原 PDF 完全一致。
-- Step 0：以 `overwrite = true` 重新提取，18 张表与入库的 `input/` 逐字节一致。
 - Step 1–6：统计量文字（PIP、*p* 值、PP.H4、SNP.PP.H4、共享变异数、判定结果、色标端点、轨道标签）与 `多组学注释.pdf` 逐条一致，散点、色带、基因模型与弧线目视一致。
 - Step 7：文字与原 PDF 除图例“Nominal eQTL”一行外完全一致，热图格子与聚类顺序目视一致。
 - 字体：全部 PDF 的 BaseFont 仅为 Arial、Arial-Italic 与 Symbol（plotmath 符号），每个 BT…ET 最多一个 Tj。
